@@ -1,0 +1,51 @@
+TactileBand - Harmonium sounds
+==============================
+Files: 25 OGG Vorbis (q6), harmonium_C3.ogg .. harmonium_Cs5.ogg
+Range: C3-Cs5 chromatic EXCEPT Fs4 (missing in starter set - see GAPS)
+Durations: 7.2-12.1 seconds each, real recorded harmonium, sustain-friendly.
+App use: loop a middle sustain section with crossfade for key-hold; for Fs4
+and notes outside range, pitch-shift nearest sample in the sampler at runtime
+(e.g. F4/G4 -> Fs4) - do NOT ship a pitch-shifted file labelled as original.
+
+SOURCE / LICENSE (verified 2026-12-25)
+--------------------------------------
+Original recording: "harmonium samples all keys and drones" by donyaquick,
+  Yale Euterpea Studio. Freesound sound #330410.
+  Reported CC0 1.0 (public domain) on Freesound / in downstream credits.
+Distribution copy used here: tonejs-instruments by Nicholaus Brosowsky
+  (nbrosowsky), https://github.com/nbrosowsky/tonejs-instruments
+  Repo README (checked 2026-12-25): "Code: MIT License. Samples: CC-by 3.0"
+  https://creativecommons.org/licenses/by/3.0/
+Starter file used: ~/workspace/your_files/harmonium-sounds-cc.zip
+  (25 MP3 + CREDITS.txt, 4.3 MB) - converted MP3 -> OGG with ffmpeg
+  libvorbis q6, renamed only, no pitch/content change. This is a change
+  of format, stated here per CC BY.
+
+ATTRIBUTION TO SHOW IN APP (About/Credits screen)
+-------------------------------------------------
+"Harmonium samples: donyaquick (Yale Euterpea Studio), Freesound #330410,
+ via tonejs-instruments by Nicholaus Brosowsky, licensed CC BY 3.0
+ (https://creativecommons.org/licenses/by/3.0/). Converted MP3 to OGG."
+Credit both names even though the original is reported CC0 - safest reading
+of the distribution license. Commercial use is allowed under CC BY 3.0
+with this attribution. No NC, SA, ND or GPL material is included.
+
+GAPS / HONEST NOTES
+-------------------
+- Fs4 is missing from the starter set; no other CC0/CC-BY harmonium set
+  with a verified direct download was found in this pass to fill/expand it.
+  Expansion attempt via cloning the tonejs-instruments repo was stopped
+  after a runtime execution-risk check on the clone result; the clone was
+  killed and deleted, and no files were taken from it. Coordinator may
+  re-fetch Fs4 (and any C2/D5+ notes the repo holds) through a browser
+  agent / manual download, under the same CC BY 3.0 attribution above.
+- E4 and G4 MP3s had identical size/duration but different MD5 hashes;
+  kept as-is, not verified by ear.
+- No CC-BY-NC / CC-BY-SA / GPL / unclear-license harmonium sources were
+  included (Looperman, Noiiz, commercial libraries etc. were excluded).
+
+UPDATE v1.1 (2026-12-25): harmonium_Fs4.ogg ADDED - DERIVED, NOT ORIGINAL.
+Created by pitch-shifting harmonium_F4.ogg up 1 semitone (ffmpeg
+asetrate x1.059463 + atempo correction, duration preserved).
+Same source/license/attribution as above (CC BY 3.0, donyaquick /
+tonejs-instruments). Range now complete C3-Cs5 chromatic, 26 notes.

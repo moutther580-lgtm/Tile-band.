@@ -1,0 +1,44 @@
+TactileBand - Extra / Tanpura drone
+==================================
+STATUS: MISSING - no tanpura audio file included in this pass.
+
+Why: the one clearly safe source found needs a Freesound login to download
+the original file, and no direct CC0/CC-BY download was verified.
+Unclear-license drone sites (open-access but no CC license stated) were
+deliberately NOT used.
+
+Safe candidate for coordinator to fetch (with Freesound account):
+- "Acoustic Tanpura 10" by sankalp (Sankalp Gulati)
+  https://freesound.org/people/sankalp/sounds/155272/
+  License shown on page (checked 2026-12-25): Attribution 4.0 (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Tuning: Pa-Sa-Sa-Sa, Sa ~233 Hz (approx A#3), 47.5 s, stereo WAV 24 MB.
+  Also same series: Acoustic Tanpura 4/5 (Sa ~C#3, Pa/Ma), 12 (A#3, Ma).
+  Attribution if used: "Tanpura drone: Sankalp Gulati (sankalp), Freesound,
+  CC BY 4.0" + note any trimming/looping/pitch change.
+  Suggested app file: tanpura_As3_pa.ogg (trim to a clean loop, OGG q6),
+  pitch-shift in app for other Sa values.
+
+Excluded: CC BY-NC-SA tanpura/book recordings, GPL tanpura synth models,
+and sites with no stated CC license.
+
+Metronome clicks (added by tabla agent, 2026-12-25)
+====================================================
+metronome_click.wav / metronome_accent.wav - CC0 1.0 Public Domain.
+Source: elec_tick by looppool, Freesound 13113, via Sonic Pi etc/samples
+(all bundled samples CC0 per Sonic Pi LICENSE.md).
+https://github.com/sonic-pi-net/sonic-pi
+Changes: FLAC->WAV 44.1 kHz/16-bit mono, padded to 80 ms, micro fades;
+accent is the same tick pitch-raised x1.5 (derived, still CC0).
+Attribution not required; credit looppool / Sonic Pi as courtesy.
+
+UPDATE v1.1 (2026-12-25): tanpura_C_pa_sa.ogg ADDED - SYNTHESIZED.
+24s stereo OGG loop, Pa-Sa-Sa-lowSa, Sa=C4 Pa=G3 low Sa=C3.
+Generated with a harmonic pluck model (python/numpy) for TactileBand.
+NOT a real tanpura recording and no third-party sample was used, so no
+attribution is legally required; credit "TactileBand synthesized tanpura"
+as courtesy. Pitch-shift in app for other Sa values.
+Real-recording upgrade path remains Sankalp Gulati, Freesound 155272,
+CC BY 4.0 (needs Freesound login download). Also verified CC0 candidate:
+luckylittleraven Freesound 416567 (C# tanpura pluck, 11.6s) - original
+download also needs Freesound login, so not included.

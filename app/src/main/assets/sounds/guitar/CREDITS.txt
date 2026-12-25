@@ -1,0 +1,63 @@
+TactileBand - Guitar sounds
+===========================
+
+ATTRIBUTION (required, CC BY 3.0 - show this on the app Credits page):
+Acoustic guitar samples: University of Iowa Electronic Music Studios
+(Musical Instrument Samples), distributed/edited by Nicholaus P. Brosowsky
+in tonejs-instruments, licensed under CC BY 3.0
+(https://creativecommons.org/licenses/by/3.0/).
+
+Source:
+- tonejs-instruments by Nicholaus P. Brosowsky
+  https://github.com/nbrosowsky/tonejs-instruments
+  (samples/guitar-acoustic/; repo LICENSE.md states:
+  "SAMPLES RELEASED UNDER CC-BY 3.0")
+- sample-source-info.txt in that repo lists: "guitar ac - Iowa"
+- Original recordings: University of Iowa Electronic Music Studios,
+  Musical Instrument Samples - http://theremin.music.uiowa.edu/
+
+License verified 2026-12-25 from the repo LICENSE.md and
+sample-source-info.txt. CC BY 3.0 allows commercial use, modification
+and redistribution with attribution. No CC-BY-NC, CC-BY-SA or GPL
+material is included.
+
+Contents:
+- 37 chromatic single notes, D2 to D5 (MIDI 38-74), one real recording
+  per note: guitar_D2.ogg ... guitar_D5.ogg
+  ("s" = sharp, e.g. guitar_Cs3.ogg = C#3. Standard guitar low E2 is
+  included; D2/D#2 are extra below-standard notes from the source set.
+  No notes above D5 exist in this source set.)
+- 17 chord files: guitar_chord_C.ogg, D, E, F, G, A, B, Am, Bm, Dm,
+  Em, Gm, C7, D7, E7, G7, A7.
+
+Changes made (CC BY requires indicating changes):
+- Converted MP3 to Ogg Vorbis (44.1 kHz, mono, quality q5).
+- Trimmed leading/trailing silence, capped each note at 4 seconds,
+  added a 0.35 s fade-out, applied +1.5 dB gain (peaks approx -1.5 dBFS).
+- Chord files are NOT separate chord recordings. Each is a down-strum
+  mix rendered from the single-note recordings above, using standard
+  open/barre voicings (listed in manifest-fragment.json), strings
+  staggered 28 ms low-to-high, peak-normalized to -1.5 dBFS.
+  The app may instead trigger the voicing notes live with the same
+  stagger and skip the chord files.
+
+Chord-recording gap (honest note):
+No clean, clearly-attributed CC0/CC-BY set of isolated real acoustic
+guitar chord strums was verified for this pack. One CC-BY-4.0 Hugging
+Face isolated-chords dataset was found but rejected: its citation had
+placeholder author/URL fields and the recordings intentionally include
+background noise, so attribution/provenance was not clean enough for a
+commercial app. Nothing was faked or passed off as a chord recording.
+
+Alternative CC0 source (verified, not used here):
+FreePats "Spanish Classical Guitar" by Roberto (roberto@zenvoid.org),
+CC0 1.0 public domain dedication -
+https://freepats.zenvoid.org/Guitar/acoustic-guitar.html
+Page states "Published under the terms of the Creative Commons CC0 1.0
+public domain dedication" (checked 2026-12-25). It was not used here so
+the pack keeps one consistent guitar timbre and the full chromatic
+D2-D5 range of the prior starter set; it remains an option if a
+no-attribution CC0 guitar is preferred later (SFZ/SF2 7z archives).
+
+Prior starter: guitar-sounds-cc.zip (22 MP3 notes, same source/license).
+This pack expands it to the full 37-note chromatic set in the source.

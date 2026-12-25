@@ -1,0 +1,282 @@
+{
+  "instrument": "tabla",
+  "format": "WAV 44.1kHz 16-bit, bols mono, loops stereo",
+  "credits_file": "CREDITS.txt",
+  "attribution_required": "Tabla strokes by ajaysm, Freesound, CC BY 4.0 (for *_ajaysm.wav files only; all other files CC0)",
+  "bols": {
+    "na": {
+      "file": "tabla_na.wav",
+      "variants": [
+        "tabla_na_open.wav",
+        "tabla_na_sharp.wav",
+        "tabla_na_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 0.72
+    },
+    "ta": {
+      "file": "tabla_na_sharp.wav",
+      "alias_of": "na",
+      "note": "sharp na/rim variant",
+      "license": "CC0-1.0",
+      "duration_s": 0.236
+    },
+    "tin": {
+      "file": "tabla_tin_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "note": "only authenticated tin; mmiron tun2 is a close ringing substitute",
+      "duration_s": 0.319
+    },
+    "tun": {
+      "file": "tabla_tun.wav",
+      "variants": [
+        "tabla_tun2.wav",
+        "tabla_tun3.wav",
+        "tabla_tun_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 2.339
+    },
+    "te": {
+      "file": "tabla_te.wav",
+      "variants": [
+        "tabla_te2.wav",
+        "tabla_te_m.wav",
+        "tabla_te_ne.wav",
+        "tabla_te_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 0.178
+    },
+    "ti": {
+      "file": "tabla_te2.wav",
+      "variants": [
+        "tabla_tit_ajaysm.wav"
+      ],
+      "alias_of": "te",
+      "license": "CC0-1.0",
+      "duration_s": 0.332
+    },
+    "tit": {
+      "file": "tabla_tit_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "duration_s": 0.114
+    },
+    "tak": {
+      "file": "tabla_tak_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "duration_s": 0.126
+    },
+    "re": {
+      "file": "tabla_re.wav",
+      "variants": [
+        "tabla_re_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 0.282
+    },
+    "ne": {
+      "file": "tabla_ne_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "variants": [
+        "tabla_te_ne.wav"
+      ],
+      "duration_s": 0.209
+    },
+    "tas": {
+      "file": "tabla_tas.wav",
+      "variants": [
+        "tabla_tas2.wav",
+        "tabla_tas3.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 1.112
+    },
+    "ke": {
+      "file": "tabla_ke.wav",
+      "variants": [
+        "tabla_ke2.wav",
+        "tabla_ke3.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 0.043
+    },
+    "ka": {
+      "file": "tabla_ka_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "variants": [
+        "tabla_ke.wav",
+        "tabla_ke2.wav"
+      ],
+      "duration_s": 0.096
+    },
+    "kat": {
+      "file": "tabla_kat_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "duration_s": 0.19
+    },
+    "ghe": {
+      "file": "tabla_ghe.wav",
+      "variants": [
+        "tabla_ghe1.wav",
+        "tabla_ghe2.wav",
+        "tabla_ghe3.wav",
+        "tabla_ghe4.wav",
+        "tabla_ghe5.wav",
+        "tabla_ghe6.wav",
+        "tabla_ghe7.wav",
+        "tabla_ghe8.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 2.391
+    },
+    "ge": {
+      "file": "tabla_ghe.wav",
+      "alias_of": "ghe",
+      "variants": [
+        "tabla_ghe1.wav",
+        "tabla_ghe8.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 2.391
+    },
+    "ga": {
+      "file": "tabla_ga_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "alias_of": "ghe",
+      "duration_s": 0.121
+    },
+    "dha": {
+      "file": "tabla_dha.wav",
+      "derived": "na+ghe1 (CC0)",
+      "variants": [
+        "tabla_dha_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 0.72
+    },
+    "dhin": {
+      "file": "tabla_dhin.wav",
+      "derived": "tun1+ghe1 (CC0, tin approximated)",
+      "variants": [
+        "tabla_dhin_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 2.339
+    },
+    "dhun": {
+      "file": "tabla_dhun.wav",
+      "derived": "tun2+ghe4 (CC0)",
+      "variants": [
+        "tabla_dhun_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 2.694
+    },
+    "dhi": {
+      "file": "tabla_dhi.wav",
+      "derived": "te1+ghe1 (CC0)",
+      "license": "CC0-1.0",
+      "duration_s": 0.591
+    },
+    "dhe": {
+      "file": "tabla_dhe_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "duration_s": 0.151
+    },
+    "dhen": {
+      "file": "tabla_dhen_ajaysm.wav",
+      "license": "CC-BY-4.0",
+      "duration_s": 0.224
+    },
+    "dhec": {
+      "file": "tabla_dhec.wav",
+      "variants": [
+        "tabla_dhec_ajaysm.wav"
+      ],
+      "license": "CC0-1.0",
+      "duration_s": 0.325
+    }
+  },
+  "taals": {
+    "keherwa": {
+      "file": "tabla_taal_keherwa_100bpm.wav",
+      "beats": 8,
+      "bpm": 100,
+      "duration_s": 4.8,
+      "theka": [
+        "dha",
+        "ge",
+        "na",
+        "ti",
+        "na",
+        "ke",
+        "dhi",
+        "na"
+      ],
+      "sam": 1,
+      "khali": 5,
+      "license": "CC0-1.0",
+      "note": "assembled from CC0 bols, seamless loop, not a live recording"
+    },
+    "dadra": {
+      "file": "tabla_taal_dadra_100bpm.wav",
+      "beats": 6,
+      "bpm": 100,
+      "duration_s": 3.6,
+      "theka": [
+        "dha",
+        "dhi",
+        "na",
+        "dha",
+        "tun",
+        "na"
+      ],
+      "sam": 1,
+      "khali": 4,
+      "license": "CC0-1.0",
+      "note": "assembled from CC0 bols, seamless loop"
+    },
+    "teen_taal": {
+      "file": "tabla_taal_teen_taal_80bpm.wav",
+      "beats": 16,
+      "bpm": 80,
+      "duration_s": 12.0,
+      "theka": [
+        "dha",
+        "dhin",
+        "dhin",
+        "dha",
+        "dha",
+        "dhin",
+        "dhin",
+        "dha",
+        "dha",
+        "tin",
+        "tin",
+        "ta",
+        "ta",
+        "dhin",
+        "dhin",
+        "dha"
+      ],
+      "sam": 1,
+      "khali": 9,
+      "license": "CC0-1.0",
+      "note": "assembled from CC0 bols; tin rendered with tun2 in loop"
+    },
+    "generic_loop_4bars": {
+      "file": "tabla_loop_4bars_90bpm.wav",
+      "beats": 16,
+      "bpm": 90,
+      "duration_s": 10.674,
+      "license": "CC0-1.0",
+      "note": "real loop by lezaarth, taal not identified"
+    }
+  },
+  "extra": {
+    "metronome_click": "../extra/metronome_click.wav",
+    "metronome_accent": "../extra/metronome_accent.wav",
+    "license": "CC0-1.0"
+  }
+}

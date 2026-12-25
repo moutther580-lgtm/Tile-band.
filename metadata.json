@@ -1,0 +1,6 @@
+{
+  "name": "TactileBand",
+  "description": "Blind-first, accessible musical instrument app for harmonium, tabla, piano, and guitar using touch or physical QWERTY home-row keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

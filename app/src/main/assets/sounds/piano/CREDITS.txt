@@ -1,0 +1,49 @@
+PIANO - TactileBand
+==================
+
+Instrument: Upright piano, chromatic C2-C6 (49 notes, one real recording per note)
+
+Source files used:
+  tonejs-instruments by Nicholaus P. Brosowsky, samples/piano/*.mp3
+  Repository: https://github.com/nbrosowsky/tonejs-instruments
+  File pattern used: https://raw.githubusercontent.com/nbrosowsky/tonejs-instruments/master/samples/piano/<NOTE>.mp3
+  (e.g. C2.mp3, Cs4.mp3, C6.mp3; "s" = sharp)
+
+Original recording source credited upstream (sample-source-info.txt: "piano - VSO2"):
+  VSCO 2 Community Edition (Versilian Studios / Sam Gossner; upright piano
+  sampled by Simon Dalzell of Ivy Audio)
+  https://versilian-studios.com/vsco-community/
+  https://github.com/sgossner/VSCO-2-CE
+
+License:
+  The tonejs-instruments sample set as distributed is licensed under
+  Creative Commons Attribution 3.0 Unported (CC BY 3.0):
+  https://creativecommons.org/licenses/by/3.0/
+  (Repository LICENSE.md: code MIT, "SAMPLES RELEASED UNDER CC-BY 3.0".)
+  The underlying VSCO 2 Community Edition library itself is released by
+  Versilian Studios under CC0 1.0 (public domain dedication):
+  https://creativecommons.org/publicdomain/zero/1.0/
+  To be safe, this pack follows the stricter CC BY 3.0 terms of the
+  edited files actually used: keep this attribution with the app.
+
+Required attribution (put in app credits/about screen):
+  "Piano samples: VSCO 2 Community Edition upright piano (Versilian Studios,
+   sampled by Simon Dalzell / Ivy Audio), edited and distributed in
+   tonejs-instruments by Nicholaus P. Brosowsky, licensed under
+   CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)."
+
+Changes made for TactileBand:
+  - Selected chromatic C2-C6 only (49 notes) from the full piano set.
+  - Trimmed leading/trailing silence (below -50 dBFS); notes longer than
+    8 seconds capped at 8 seconds with a 1-second fade-out; shorter notes
+    given a 200 ms fade-out and 3 ms fade-in.
+  - Peak-normalized each note to -1 dBFS.
+  - Converted mono MP3 (44.1 kHz) to mono OGG Vorbis q6 (44.1 kHz),
+    renamed piano_<NOTE>.ogg (s = sharp, e.g. piano_Cs4.ogg = C#4).
+  - No pitch-shifting/synthesis: every file is the original recording
+    of that exact note.
+
+Not used: Salamander Grand Piano (CC BY 3.0) was checked but not needed;
+a single consistent piano source covers the full C2-C6 range, so no
+timbre mixing and no extra attribution burden.
+No CC-BY-NC, CC-BY-SA, GPL or unclear-license material is included.

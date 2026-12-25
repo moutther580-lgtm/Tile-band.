@@ -1,0 +1,142 @@
+{
+  "instrument": "harmonium",
+  "format": "ogg-vorbis q6 (converted from MP3 distribution copy with ffmpeg, no pitch/content change)",
+  "range": "C3-Cs5",
+  "count": 26,
+  "missing_in_C3_Cs5": [],
+  "license": "CC BY 3.0 (distribution copy); original Freesound recording reported CC0 - credit both to be safe",
+  "sustain_note": "7.2-12.1s real samples; loop middle sustain section in app for hold, crossfade to avoid click",
+  "notes": {
+    "C3": {
+      "file": "harmonium_C3.ogg",
+      "duration_sec": 12.147,
+      "bytes": 147779
+    },
+    "Cs3": {
+      "file": "harmonium_Cs3.ogg",
+      "duration_sec": 7.967,
+      "bytes": 105636
+    },
+    "D3": {
+      "file": "harmonium_D3.ogg",
+      "duration_sec": 7.393,
+      "bytes": 95965
+    },
+    "Ds3": {
+      "file": "harmonium_Ds3.ogg",
+      "duration_sec": 8.934,
+      "bytes": 113472
+    },
+    "E3": {
+      "file": "harmonium_E3.ogg",
+      "duration_sec": 7.784,
+      "bytes": 103422
+    },
+    "F3": {
+      "file": "harmonium_F3.ogg",
+      "duration_sec": 7.993,
+      "bytes": 99544
+    },
+    "Fs3": {
+      "file": "harmonium_Fs3.ogg",
+      "duration_sec": 10.083,
+      "bytes": 121004
+    },
+    "G3": {
+      "file": "harmonium_G3.ogg",
+      "duration_sec": 10.397,
+      "bytes": 127986
+    },
+    "Gs3": {
+      "file": "harmonium_Gs3.ogg",
+      "duration_sec": 10.71,
+      "bytes": 131152
+    },
+    "A3": {
+      "file": "harmonium_A3.ogg",
+      "duration_sec": 9.091,
+      "bytes": 115538
+    },
+    "As3": {
+      "file": "harmonium_As3.ogg",
+      "duration_sec": 10.057,
+      "bytes": 124205
+    },
+    "B3": {
+      "file": "harmonium_B3.ogg",
+      "duration_sec": 9.117,
+      "bytes": 113109
+    },
+    "C4": {
+      "file": "harmonium_C4.ogg",
+      "duration_sec": 11.076,
+      "bytes": 142864
+    },
+    "Cs4": {
+      "file": "harmonium_Cs4.ogg",
+      "duration_sec": 9.691,
+      "bytes": 127368
+    },
+    "D4": {
+      "file": "harmonium_D4.ogg",
+      "duration_sec": 10.449,
+      "bytes": 139339
+    },
+    "Ds4": {
+      "file": "harmonium_Ds4.ogg",
+      "duration_sec": 10.423,
+      "bytes": 139959
+    },
+    "E4": {
+      "file": "harmonium_E4.ogg",
+      "duration_sec": 9.848,
+      "bytes": 132687
+    },
+    "F4": {
+      "file": "harmonium_F4.ogg",
+      "duration_sec": 11.494,
+      "bytes": 151793
+    },
+    "G4": {
+      "file": "harmonium_G4.ogg",
+      "duration_sec": 9.848,
+      "bytes": 128761
+    },
+    "Gs4": {
+      "file": "harmonium_Gs4.ogg",
+      "duration_sec": 7.236,
+      "bytes": 95828
+    },
+    "A4": {
+      "file": "harmonium_A4.ogg",
+      "duration_sec": 10.136,
+      "bytes": 131243
+    },
+    "As4": {
+      "file": "harmonium_As4.ogg",
+      "duration_sec": 8.647,
+      "bytes": 117170
+    },
+    "B4": {
+      "file": "harmonium_B4.ogg",
+      "duration_sec": 8.96,
+      "bytes": 115285
+    },
+    "C5": {
+      "file": "harmonium_C5.ogg",
+      "duration_sec": 8.333,
+      "bytes": 111399
+    },
+    "Cs5": {
+      "file": "harmonium_Cs5.ogg",
+      "duration_sec": 8.777,
+      "bytes": 114617
+    },
+    "Fs4": {
+      "file": "harmonium_Fs4.ogg",
+      "duration_sec": 11.482,
+      "bytes": 154857,
+      "derived": "Pitch-shifted +1 semitone from harmonium_F4.ogg (ffmpeg asetrate/atempo), NOT an original recording. Same CC BY 3.0 attribution as harmonium set."
+    }
+  }
+}

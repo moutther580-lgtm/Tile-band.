@@ -1,0 +1,1297 @@
+{
+  "app": "TactileBand",
+  "version": "1.1",
+  "format": "OGG Vorbis / WAV 44.1kHz app-ready",
+  "instruments": {
+    "harmonium": {
+      "folder": "harmonium",
+      "audio_count": 26,
+      "files": [
+        "harmonium_A3.ogg",
+        "harmonium_A4.ogg",
+        "harmonium_As3.ogg",
+        "harmonium_As4.ogg",
+        "harmonium_B3.ogg",
+        "harmonium_B4.ogg",
+        "harmonium_C3.ogg",
+        "harmonium_C4.ogg",
+        "harmonium_C5.ogg",
+        "harmonium_Cs3.ogg",
+        "harmonium_Cs4.ogg",
+        "harmonium_Cs5.ogg",
+        "harmonium_D3.ogg",
+        "harmonium_D4.ogg",
+        "harmonium_Ds3.ogg",
+        "harmonium_Ds4.ogg",
+        "harmonium_E3.ogg",
+        "harmonium_E4.ogg",
+        "harmonium_F3.ogg",
+        "harmonium_F4.ogg",
+        "harmonium_Fs3.ogg",
+        "harmonium_Fs4.ogg",
+        "harmonium_G3.ogg",
+        "harmonium_G4.ogg",
+        "harmonium_Gs3.ogg",
+        "harmonium_Gs4.ogg"
+      ],
+      "credits": "harmonium/CREDITS.txt",
+      "fragment": {
+        "instrument": "harmonium",
+        "format": "ogg-vorbis q6 (converted from MP3 distribution copy with ffmpeg, no pitch/content change)",
+        "range": "C3-Cs5",
+        "count": 26,
+        "missing_in_C3_Cs5": [],
+        "license": "CC BY 3.0 (distribution copy); original Freesound recording reported CC0 - credit both to be safe",
+        "sustain_note": "7.2-12.1s real samples; loop middle sustain section in app for hold, crossfade to avoid click",
+        "notes": {
+          "C3": {
+            "file": "harmonium_C3.ogg",
+            "duration_sec": 12.147,
+            "bytes": 147779
+          },
+          "Cs3": {
+            "file": "harmonium_Cs3.ogg",
+            "duration_sec": 7.967,
+            "bytes": 105636
+          },
+          "D3": {
+            "file": "harmonium_D3.ogg",
+            "duration_sec": 7.393,
+            "bytes": 95965
+          },
+          "Ds3": {
+            "file": "harmonium_Ds3.ogg",
+            "duration_sec": 8.934,
+            "bytes": 113472
+          },
+          "E3": {
+            "file": "harmonium_E3.ogg",
+            "duration_sec": 7.784,
+            "bytes": 103422
+          },
+          "F3": {
+            "file": "harmonium_F3.ogg",
+            "duration_sec": 7.993,
+            "bytes": 99544
+          },
+          "Fs3": {
+            "file": "harmonium_Fs3.ogg",
+            "duration_sec": 10.083,
+            "bytes": 121004
+          },
+          "G3": {
+            "file": "harmonium_G3.ogg",
+            "duration_sec": 10.397,
+            "bytes": 127986
+          },
+          "Gs3": {
+            "file": "harmonium_Gs3.ogg",
+            "duration_sec": 10.71,
+            "bytes": 131152
+          },
+          "A3": {
+            "file": "harmonium_A3.ogg",
+            "duration_sec": 9.091,
+            "bytes": 115538
+          },
+          "As3": {
+            "file": "harmonium_As3.ogg",
+            "duration_sec": 10.057,
+            "bytes": 124205
+          },
+          "B3": {
+            "file": "harmonium_B3.ogg",
+            "duration_sec": 9.117,
+            "bytes": 113109
+          },
+          "C4": {
+            "file": "harmonium_C4.ogg",
+            "duration_sec": 11.076,
+            "bytes": 142864
+          },
+          "Cs4": {
+            "file": "harmonium_Cs4.ogg",
+            "duration_sec": 9.691,
+            "bytes": 127368
+          },
+          "D4": {
+            "file": "harmonium_D4.ogg",
+            "duration_sec": 10.449,
+            "bytes": 139339
+          },
+          "Ds4": {
+            "file": "harmonium_Ds4.ogg",
+            "duration_sec": 10.423,
+            "bytes": 139959
+          },
+          "E4": {
+            "file": "harmonium_E4.ogg",
+            "duration_sec": 9.848,
+            "bytes": 132687
+          },
+          "F4": {
+            "file": "harmonium_F4.ogg",
+            "duration_sec": 11.494,
+            "bytes": 151793
+          },
+          "G4": {
+            "file": "harmonium_G4.ogg",
+            "duration_sec": 9.848,
+            "bytes": 128761
+          },
+          "Gs4": {
+            "file": "harmonium_Gs4.ogg",
+            "duration_sec": 7.236,
+            "bytes": 95828
+          },
+          "A4": {
+            "file": "harmonium_A4.ogg",
+            "duration_sec": 10.136,
+            "bytes": 131243
+          },
+          "As4": {
+            "file": "harmonium_As4.ogg",
+            "duration_sec": 8.647,
+            "bytes": 117170
+          },
+          "B4": {
+            "file": "harmonium_B4.ogg",
+            "duration_sec": 8.96,
+            "bytes": 115285
+          },
+          "C5": {
+            "file": "harmonium_C5.ogg",
+            "duration_sec": 8.333,
+            "bytes": 111399
+          },
+          "Cs5": {
+            "file": "harmonium_Cs5.ogg",
+            "duration_sec": 8.777,
+            "bytes": 114617
+          },
+          "Fs4": {
+            "file": "harmonium_Fs4.ogg",
+            "duration_sec": 11.482,
+            "bytes": 154857,
+            "derived": "Pitch-shifted +1 semitone from harmonium_F4.ogg (ffmpeg asetrate/atempo), NOT an original recording. Same CC BY 3.0 attribution as harmonium set."
+          }
+        }
+      }
+    },
+    "guitar": {
+      "folder": "guitar",
+      "audio_count": 54,
+      "files": [
+        "guitar_A2.ogg",
+        "guitar_A3.ogg",
+        "guitar_A4.ogg",
+        "guitar_As2.ogg",
+        "guitar_As3.ogg",
+        "guitar_As4.ogg",
+        "guitar_B2.ogg",
+        "guitar_B3.ogg",
+        "guitar_B4.ogg",
+        "guitar_C3.ogg",
+        "guitar_C4.ogg",
+        "guitar_C5.ogg",
+        "guitar_Cs3.ogg",
+        "guitar_Cs4.ogg",
+        "guitar_Cs5.ogg",
+        "guitar_D2.ogg",
+        "guitar_D3.ogg",
+        "guitar_D4.ogg",
+        "guitar_D5.ogg",
+        "guitar_Ds2.ogg",
+        "guitar_Ds3.ogg",
+        "guitar_Ds4.ogg",
+        "guitar_E2.ogg",
+        "guitar_E3.ogg",
+        "guitar_E4.ogg",
+        "guitar_F2.ogg",
+        "guitar_F3.ogg",
+        "guitar_F4.ogg",
+        "guitar_Fs2.ogg",
+        "guitar_Fs3.ogg",
+        "guitar_Fs4.ogg",
+        "guitar_G2.ogg",
+        "guitar_G3.ogg",
+        "guitar_G4.ogg",
+        "guitar_Gs2.ogg",
+        "guitar_Gs3.ogg",
+        "guitar_Gs4.ogg",
+        "guitar_chord_A.ogg",
+        "guitar_chord_A7.ogg",
+        "guitar_chord_Am.ogg",
+        "guitar_chord_B.ogg",
+        "guitar_chord_Bm.ogg",
+        "guitar_chord_C.ogg",
+        "guitar_chord_C7.ogg",
+        "guitar_chord_D.ogg",
+        "guitar_chord_D7.ogg",
+        "guitar_chord_Dm.ogg",
+        "guitar_chord_E.ogg",
+        "guitar_chord_E7.ogg",
+        "guitar_chord_Em.ogg",
+        "guitar_chord_F.ogg",
+        "guitar_chord_G.ogg",
+        "guitar_chord_G7.ogg",
+        "guitar_chord_Gm.ogg"
+      ],
+      "credits": "guitar/CREDITS.txt",
+      "fragment": {
+        "instrument": "guitar",
+        "display_name": "Acoustic Guitar",
+        "format": {
+          "codec": "Ogg Vorbis",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "quality": "q5"
+        },
+        "range": {
+          "lowest": "D2",
+          "highest": "D5",
+          "midi": [
+            38,
+            74
+          ],
+          "chromatic": true,
+          "note": "Standard guitar low E2 included; D2/D#2 are extra below-standard notes present in the source set. Notes above D5 not in source; app may pitch-shift D5 for E5+ if needed."
+        },
+        "license": {
+          "id": "CC-BY-3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "attribution": "Acoustic guitar samples: University of Iowa Electronic Music Studios (Musical Instrument Samples), distributed/edited by Nicholaus P. Brosowsky in tonejs-instruments, licensed under CC BY 3.0.",
+          "changes": "Trimmed silence, capped at 4s, fade-out, +1.5dB gain, converted MP3 to Ogg Vorbis. Chord files are strum mixes rendered from these single-note samples."
+        },
+        "source": {
+          "name": "tonejs-instruments (guitar-acoustic)",
+          "url": "https://github.com/nbrosowsky/tonejs-instruments",
+          "sample_source_info": "guitar ac - Iowa (University of Iowa)",
+          "original_url": "http://theremin.music.uiowa.edu/"
+        },
+        "notes": {
+          "D2": {
+            "file": "guitar_D2.ogg",
+            "midi": 38,
+            "frequency_hz": 73.42,
+            "duration_sec": 4.0,
+            "bytes": 19973,
+            "sha256": "a95d303a2625e07ab031bd1c0d409f160a4e708b98e8892bc0f42c03ac0871c1"
+          },
+          "D#2": {
+            "file": "guitar_Ds2.ogg",
+            "midi": 39,
+            "frequency_hz": 77.78,
+            "duration_sec": 4.0,
+            "bytes": 21120,
+            "sha256": "c6c4f4ce071e807c9c6abcaa01db2dd4fbabf7f6951d10228d9a63207f9c58d8"
+          },
+          "E2": {
+            "file": "guitar_E2.ogg",
+            "midi": 40,
+            "frequency_hz": 82.41,
+            "duration_sec": 4.0,
+            "bytes": 22720,
+            "sha256": "9d68f987cc8497f780ab8274261043ed115059fb56e549d0f1ce79e94931c43b"
+          },
+          "F2": {
+            "file": "guitar_F2.ogg",
+            "midi": 41,
+            "frequency_hz": 87.31,
+            "duration_sec": 4.0,
+            "bytes": 22656,
+            "sha256": "bed5fc8d0a840a37904bf51742b334e014b3dd5f94d28ab50ae4d90cdd747ebf"
+          },
+          "F#2": {
+            "file": "guitar_Fs2.ogg",
+            "midi": 42,
+            "frequency_hz": 92.5,
+            "duration_sec": 4.0,
+            "bytes": 23988,
+            "sha256": "50de59012de6ff6173cc8a4a912c85bafa64e9355de2cb76f28d44e2d6907235"
+          },
+          "G2": {
+            "file": "guitar_G2.ogg",
+            "midi": 43,
+            "frequency_hz": 98.0,
+            "duration_sec": 4.0,
+            "bytes": 27231,
+            "sha256": "851d30a50e4700b83c927f1f981c8d133b84fb1d7991a31415f893d4775b4c69"
+          },
+          "G#2": {
+            "file": "guitar_Gs2.ogg",
+            "midi": 44,
+            "frequency_hz": 103.83,
+            "duration_sec": 4.0,
+            "bytes": 25493,
+            "sha256": "32714d7562d5f48a5136097dacb93c8cc7d6570790efd5a80b4f58938f6701e0"
+          },
+          "A2": {
+            "file": "guitar_A2.ogg",
+            "midi": 45,
+            "frequency_hz": 110.0,
+            "duration_sec": 4.0,
+            "bytes": 33419,
+            "sha256": "56e49ec74126a1ad5296844a8b3e56949fa77a49d635c81f46c95f4fc18be30f"
+          },
+          "A#2": {
+            "file": "guitar_As2.ogg",
+            "midi": 46,
+            "frequency_hz": 116.54,
+            "duration_sec": 4.0,
+            "bytes": 31715,
+            "sha256": "be22ef0daaf8204bac7533f4355d6fb71de4b49b666e3bfa25ae2c3c8c0d9163"
+          },
+          "B2": {
+            "file": "guitar_B2.ogg",
+            "midi": 47,
+            "frequency_hz": 123.47,
+            "duration_sec": 4.0,
+            "bytes": 32280,
+            "sha256": "62332ef85bf9cf104b8814fc912a224f56834c0c35333b1c3556a1c168b4e29b"
+          },
+          "C3": {
+            "file": "guitar_C3.ogg",
+            "midi": 48,
+            "frequency_hz": 130.81,
+            "duration_sec": 4.0,
+            "bytes": 35271,
+            "sha256": "6e79eb98224d38bbd7c43e68f4724ef40bebb68b466599c29dfe728b59036436"
+          },
+          "C#3": {
+            "file": "guitar_Cs3.ogg",
+            "midi": 49,
+            "frequency_hz": 138.59,
+            "duration_sec": 4.0,
+            "bytes": 29137,
+            "sha256": "9567b1b05ff14709da096190ef2988a163af91bae2180fb4637f8a239c52215e"
+          },
+          "D3": {
+            "file": "guitar_D3.ogg",
+            "midi": 50,
+            "frequency_hz": 146.83,
+            "duration_sec": 4.0,
+            "bytes": 27338,
+            "sha256": "3781a7bf54c2bfaf10491b45c421fa2399653f93f3e405fe4d46a944a26ec916"
+          },
+          "D#3": {
+            "file": "guitar_Ds3.ogg",
+            "midi": 51,
+            "frequency_hz": 155.56,
+            "duration_sec": 4.0,
+            "bytes": 26277,
+            "sha256": "3b524464dd3cd9a664dfcdee018c5798709e87c94889a9a17cbecc1f525c8785"
+          },
+          "E3": {
+            "file": "guitar_E3.ogg",
+            "midi": 52,
+            "frequency_hz": 164.81,
+            "duration_sec": 4.0,
+            "bytes": 26995,
+            "sha256": "d421704c2a97386664eae3f3bafd6bb05487d5ba4acb38af69b31feb46e8af01"
+          },
+          "F3": {
+            "file": "guitar_F3.ogg",
+            "midi": 53,
+            "frequency_hz": 174.61,
+            "duration_sec": 4.0,
+            "bytes": 32172,
+            "sha256": "deed48ab57078bc9944d6a3e6c8f914286b7d340af70e9acba1d95091bb19862"
+          },
+          "F#3": {
+            "file": "guitar_Fs3.ogg",
+            "midi": 54,
+            "frequency_hz": 185.0,
+            "duration_sec": 4.0,
+            "bytes": 26692,
+            "sha256": "3f974d6bd0cfbf8d6aed08cf19baa39a9f8c104ba26c13500ff38a60114b3f1a"
+          },
+          "G3": {
+            "file": "guitar_G3.ogg",
+            "midi": 55,
+            "frequency_hz": 196.0,
+            "duration_sec": 3.165,
+            "bytes": 25365,
+            "sha256": "df44cb27f6047b3e7fe6bbd7fb21449d9f61ef1f821a2412a78c981c4b9a3ca3"
+          },
+          "G#3": {
+            "file": "guitar_Gs3.ogg",
+            "midi": 56,
+            "frequency_hz": 207.65,
+            "duration_sec": 2.77,
+            "bytes": 22257,
+            "sha256": "581b9153131fb9ac185a2031b2bc07d9c465e4db4d5fc3c6257f506336917cf1"
+          },
+          "A3": {
+            "file": "guitar_A3.ogg",
+            "midi": 57,
+            "frequency_hz": 220.0,
+            "duration_sec": 2.277,
+            "bytes": 20956,
+            "sha256": "1c8022d107fdd7e71561b277ddbc8923d925d703025d5d86c59aa85ae87943cc"
+          },
+          "A#3": {
+            "file": "guitar_As3.ogg",
+            "midi": 58,
+            "frequency_hz": 233.08,
+            "duration_sec": 2.414,
+            "bytes": 21322,
+            "sha256": "61ff47f839a8627aa0dec8f943acd518bea151f079609064d6618f386b05a95c"
+          },
+          "B3": {
+            "file": "guitar_B3.ogg",
+            "midi": 59,
+            "frequency_hz": 246.94,
+            "duration_sec": 3.122,
+            "bytes": 26681,
+            "sha256": "7da923594cf57923c9fbcd3f929da8984172846b1ab5d5a721703905a2a66b78"
+          },
+          "C4": {
+            "file": "guitar_C4.ogg",
+            "midi": 60,
+            "frequency_hz": 261.63,
+            "duration_sec": 1.906,
+            "bytes": 18240,
+            "sha256": "76813641c072082cdb9e8f103799d796afb0b34219d57c780503a855e72a8dde"
+          },
+          "C#4": {
+            "file": "guitar_Cs4.ogg",
+            "midi": 61,
+            "frequency_hz": 277.18,
+            "duration_sec": 2.28,
+            "bytes": 21451,
+            "sha256": "bdc7fe1f22c97332dba10926c1a6f021400ebebbe2b0e001f03b1dbd3ddb99bb"
+          },
+          "D4": {
+            "file": "guitar_D4.ogg",
+            "midi": 62,
+            "frequency_hz": 293.66,
+            "duration_sec": 1.745,
+            "bytes": 17377,
+            "sha256": "872a2b5efb5968e783b83f79043c3afe4b57692da8635abb771f254629e6e74a"
+          },
+          "D#4": {
+            "file": "guitar_Ds4.ogg",
+            "midi": 63,
+            "frequency_hz": 311.13,
+            "duration_sec": 2.665,
+            "bytes": 24377,
+            "sha256": "e05913ff6e17a082d7316b67f3570a72398d3c82af43b2d05e89019f021a7b40"
+          },
+          "E4": {
+            "file": "guitar_E4.ogg",
+            "midi": 64,
+            "frequency_hz": 329.63,
+            "duration_sec": 2.666,
+            "bytes": 24547,
+            "sha256": "ec0208d52fda033940e90ec299d71ce3aa7ee51c886c00874fb91db3d121ed45"
+          },
+          "F4": {
+            "file": "guitar_F4.ogg",
+            "midi": 65,
+            "frequency_hz": 349.23,
+            "duration_sec": 2.867,
+            "bytes": 26156,
+            "sha256": "a4200412f7cd7e32716ae6e3b1c0bc13f00d34edc14fb59ee4be2623699b8acf"
+          },
+          "F#4": {
+            "file": "guitar_Fs4.ogg",
+            "midi": 66,
+            "frequency_hz": 369.99,
+            "duration_sec": 2.756,
+            "bytes": 25848,
+            "sha256": "bea31b78508df8894725333a2de82ead7a9f1b8da7af5041cf3ef907c84b4833"
+          },
+          "G4": {
+            "file": "guitar_G4.ogg",
+            "midi": 67,
+            "frequency_hz": 392.0,
+            "duration_sec": 2.279,
+            "bytes": 21948,
+            "sha256": "3eee407361d101e112c7ecf0228d1d05024c8f6ad33699ad731e6b7c83604d4d"
+          },
+          "G#4": {
+            "file": "guitar_Gs4.ogg",
+            "midi": 68,
+            "frequency_hz": 415.3,
+            "duration_sec": 2.644,
+            "bytes": 22933,
+            "sha256": "189cf2db0a277ceb69a2d9936b7981a851c4e4440b1818aa17d95171ff7344bf"
+          },
+          "A4": {
+            "file": "guitar_A4.ogg",
+            "midi": 69,
+            "frequency_hz": 440.0,
+            "duration_sec": 2.266,
+            "bytes": 22056,
+            "sha256": "be9a750882fab067b8c639318fe331a29f4a935371ca419975646b624cecc193"
+          },
+          "A#4": {
+            "file": "guitar_As4.ogg",
+            "midi": 70,
+            "frequency_hz": 466.16,
+            "duration_sec": 2.053,
+            "bytes": 21487,
+            "sha256": "e6db15003d9958137e110c0a23f29db8f549d10cbc739a07ae8b72a0be6b4d37"
+          },
+          "B4": {
+            "file": "guitar_B4.ogg",
+            "midi": 71,
+            "frequency_hz": 493.88,
+            "duration_sec": 2.133,
+            "bytes": 20136,
+            "sha256": "b9f7a64e58f639a38a5525791b626630b02265c0804f976e74c628c1b78b75f2"
+          },
+          "C5": {
+            "file": "guitar_C5.ogg",
+            "midi": 72,
+            "frequency_hz": 523.25,
+            "duration_sec": 1.97,
+            "bytes": 18814,
+            "sha256": "0fc61a0c270086ddeeb113cdde2e447fe6a61bcf23aab6e24eff180d64dff19b"
+          },
+          "C#5": {
+            "file": "guitar_Cs5.ogg",
+            "midi": 73,
+            "frequency_hz": 554.37,
+            "duration_sec": 2.031,
+            "bytes": 19299,
+            "sha256": "41db2b94e9676c356f8e5882bd1a8a0081f26c1c294a70123a4b4195e6ca9c84"
+          },
+          "D5": {
+            "file": "guitar_D5.ogg",
+            "midi": 74,
+            "frequency_hz": 587.33,
+            "duration_sec": 1.914,
+            "bytes": 18704,
+            "sha256": "a3550b7bfc0c266e9a89453d41519527e7cbb518c42b1506867b80264e15d45b"
+          }
+        },
+        "chords": {
+          "C": {
+            "file": "guitar_chord_C.ogg",
+            "voicing_notes": [
+              "C3",
+              "E3",
+              "G3",
+              "C4",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 36370,
+            "sha256": "1acef1ee6f4617e1f82253d9aa54539244477268ae3ad8fc2a465e876b4871cd"
+          },
+          "D": {
+            "file": "guitar_chord_D.ogg",
+            "voicing_notes": [
+              "D3",
+              "A3",
+              "D4",
+              "F#4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 34574,
+            "sha256": "a3c56b00149121871349f788f22abb1782b2645727bb481e3f974792d85d7365"
+          },
+          "E": {
+            "file": "guitar_chord_E.ogg",
+            "voicing_notes": [
+              "E2",
+              "B2",
+              "E3",
+              "G#3",
+              "B3",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 33311,
+            "sha256": "49c2e9d2e8303815558b899a9257ac700a888dffc489f7645e4cb7abbb52588c"
+          },
+          "F": {
+            "file": "guitar_chord_F.ogg",
+            "voicing_notes": [
+              "F2",
+              "C3",
+              "F3",
+              "A3",
+              "C4",
+              "F4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 35910,
+            "sha256": "85a2d83cbac99bde7685e2397db4a85b94e4bac15907862869b369b3f736f456"
+          },
+          "G": {
+            "file": "guitar_chord_G.ogg",
+            "voicing_notes": [
+              "G2",
+              "B2",
+              "D3",
+              "G3",
+              "B3",
+              "G4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 35789,
+            "sha256": "44de935026fb33ca54e4a0c65afdcaaf2dc191296d6ef5be4079bace96727e09"
+          },
+          "A": {
+            "file": "guitar_chord_A.ogg",
+            "voicing_notes": [
+              "A2",
+              "E3",
+              "A3",
+              "C#4",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 34368,
+            "sha256": "5e9f01f0af03a0fa582a89d213198ada55e8a44238d74c8f9ee51960fd07c7bf"
+          },
+          "B": {
+            "file": "guitar_chord_B.ogg",
+            "voicing_notes": [
+              "B2",
+              "F#3",
+              "B3",
+              "D#4",
+              "F#4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 36464,
+            "sha256": "7dc9bc6a0522d824575a74859c89b9e253afc96a8cf769de237381c1613e30e0"
+          },
+          "Am": {
+            "file": "guitar_chord_Am.ogg",
+            "voicing_notes": [
+              "A2",
+              "E3",
+              "A3",
+              "C4",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 34497,
+            "sha256": "002f5f1bd5de97f79e93c9cd9c2446b3028f4ffed8fab02e41740c7233485a65"
+          },
+          "Bm": {
+            "file": "guitar_chord_Bm.ogg",
+            "voicing_notes": [
+              "B2",
+              "F#3",
+              "B3",
+              "D4",
+              "F#4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 36187,
+            "sha256": "4a5ac45939a14208e679bb284cc2c8bf9202e6db40c852bc1069655c533bc03f"
+          },
+          "Dm": {
+            "file": "guitar_chord_Dm.ogg",
+            "voicing_notes": [
+              "D3",
+              "A3",
+              "D4",
+              "F4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 34625,
+            "sha256": "8522fd85e532754c226af5befb0763c448d2143ec70a5e1ee419bc0650e4a29a"
+          },
+          "Em": {
+            "file": "guitar_chord_Em.ogg",
+            "voicing_notes": [
+              "E2",
+              "B2",
+              "E3",
+              "G3",
+              "B3",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 33369,
+            "sha256": "789452c0d737df6ce0bce75001ba08b7b3daa2e551cf0ceed9d53fe1c4901f94"
+          },
+          "Gm": {
+            "file": "guitar_chord_Gm.ogg",
+            "voicing_notes": [
+              "G2",
+              "D3",
+              "G3",
+              "A#3",
+              "D4",
+              "G4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 35213,
+            "sha256": "4bbe9e9fb21d0aa8f573fac6468f5e9e480f4a7390991b6848fae6ea1cbdc5d1"
+          },
+          "C7": {
+            "file": "guitar_chord_C7.ogg",
+            "voicing_notes": [
+              "C3",
+              "E3",
+              "A#3",
+              "C4",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 36394,
+            "sha256": "08f177e5ac534842bfe2052fd53a91f25f75226c0176d7f9aeb6064d8f073945"
+          },
+          "D7": {
+            "file": "guitar_chord_D7.ogg",
+            "voicing_notes": [
+              "D3",
+              "A3",
+              "C4",
+              "F#4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 35271,
+            "sha256": "572a51c9c62d68dfc9565a5d3272000066d5c8b289fbf3bdbb9b3f0fb7bd93ff"
+          },
+          "E7": {
+            "file": "guitar_chord_E7.ogg",
+            "voicing_notes": [
+              "E2",
+              "B2",
+              "D3",
+              "G#3",
+              "B3",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 34933,
+            "sha256": "90e0c99822079eea1b892bf1f4aa163ac94c465f6870607d7f18a07bdd58d002"
+          },
+          "G7": {
+            "file": "guitar_chord_G7.ogg",
+            "voicing_notes": [
+              "G2",
+              "B2",
+              "D3",
+              "G3",
+              "B3",
+              "F4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 36233,
+            "sha256": "9537b9e7aa139105be9eed124d1fc1d05bed5726682de6a97946adcb671a8b34"
+          },
+          "A7": {
+            "file": "guitar_chord_A7.ogg",
+            "voicing_notes": [
+              "A2",
+              "E3",
+              "G3",
+              "C#4",
+              "E4"
+            ],
+            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
+            "duration_sec": 4.0,
+            "bytes": 34330,
+            "sha256": "04bafb50c992089cef27da6ef6c094089eb094fe8686aff2ee8d60c330ce4ad2"
+          }
+        },
+        "gaps": [
+          "No separate real chord-strum recordings included: no clean, clearly-attributed CC0/CC-BY isolated acoustic chord set was verified (one CC-BY-4.0 Hugging Face set had placeholder citation/author fields and intentional background noise, so it was rejected). Chord OGGs provided are transparent strum mixes of the licensed real single-note recordings; app can alternatively trigger voicing_notes live with 28ms stagger.",
+          "No notes above D5 or below D2 in this source set.",
+          "Single velocity layer only; no muted/palm-mute/harmonic articulations."
+        ],
+        "alternative_cc0_noted": {
+          "name": "FreePats Spanish Classical Guitar",
+          "license": "CC0 1.0",
+          "url": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+          "note": "Verified CC0 on source page 2026-12-25; not used here to keep one consistent guitar timbre/range with the prior starter set. Available as a future CC0 swap (SFZ/SF2 7z archives)."
+        }
+      }
+    },
+    "tabla": {
+      "folder": "tabla",
+      "audio_count": 52,
+      "files": [
+        "tabla_dha.wav",
+        "tabla_dha_ajaysm.wav",
+        "tabla_dhe_ajaysm.wav",
+        "tabla_dhec.wav",
+        "tabla_dhec_ajaysm.wav",
+        "tabla_dhen_ajaysm.wav",
+        "tabla_dhi.wav",
+        "tabla_dhin.wav",
+        "tabla_dhin_ajaysm.wav",
+        "tabla_dhun.wav",
+        "tabla_dhun_ajaysm.wav",
+        "tabla_ga_ajaysm.wav",
+        "tabla_ghe.wav",
+        "tabla_ghe1.wav",
+        "tabla_ghe2.wav",
+        "tabla_ghe3.wav",
+        "tabla_ghe4.wav",
+        "tabla_ghe5.wav",
+        "tabla_ghe6.wav",
+        "tabla_ghe7.wav",
+        "tabla_ghe8.wav",
+        "tabla_ka_ajaysm.wav",
+        "tabla_kat_ajaysm.wav",
+        "tabla_ke.wav",
+        "tabla_ke2.wav",
+        "tabla_ke3.wav",
+        "tabla_loop_4bars_90bpm.wav",
+        "tabla_na.wav",
+        "tabla_na_ajaysm.wav",
+        "tabla_na_open.wav",
+        "tabla_na_sharp.wav",
+        "tabla_ne_ajaysm.wav",
+        "tabla_re.wav",
+        "tabla_re_ajaysm.wav",
+        "tabla_taal_dadra_100bpm.wav",
+        "tabla_taal_keherwa_100bpm.wav",
+        "tabla_taal_teen_taal_80bpm.wav",
+        "tabla_tak_ajaysm.wav",
+        "tabla_tas.wav",
+        "tabla_tas2.wav",
+        "tabla_tas3.wav",
+        "tabla_te.wav",
+        "tabla_te2.wav",
+        "tabla_te_ajaysm.wav",
+        "tabla_te_m.wav",
+        "tabla_te_ne.wav",
+        "tabla_tin_ajaysm.wav",
+        "tabla_tit_ajaysm.wav",
+        "tabla_tun.wav",
+        "tabla_tun2.wav",
+        "tabla_tun3.wav",
+        "tabla_tun_ajaysm.wav"
+      ],
+      "credits": "tabla/CREDITS.txt",
+      "fragment": {
+        "instrument": "tabla",
+        "format": "WAV 44.1kHz 16-bit, bols mono, loops stereo",
+        "credits_file": "CREDITS.txt",
+        "attribution_required": "Tabla strokes by ajaysm, Freesound, CC BY 4.0 (for *_ajaysm.wav files only; all other files CC0)",
+        "bols": {
+          "na": {
+            "file": "tabla_na.wav",
+            "variants": [
+              "tabla_na_open.wav",
+              "tabla_na_sharp.wav",
+              "tabla_na_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 0.72
+          },
+          "ta": {
+            "file": "tabla_na_sharp.wav",
+            "alias_of": "na",
+            "note": "sharp na/rim variant",
+            "license": "CC0-1.0",
+            "duration_s": 0.236
+          },
+          "tin": {
+            "file": "tabla_tin_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "note": "only authenticated tin; mmiron tun2 is a close ringing substitute",
+            "duration_s": 0.319
+          },
+          "tun": {
+            "file": "tabla_tun.wav",
+            "variants": [
+              "tabla_tun2.wav",
+              "tabla_tun3.wav",
+              "tabla_tun_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 2.339
+          },
+          "te": {
+            "file": "tabla_te.wav",
+            "variants": [
+              "tabla_te2.wav",
+              "tabla_te_m.wav",
+              "tabla_te_ne.wav",
+              "tabla_te_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 0.178
+          },
+          "ti": {
+            "file": "tabla_te2.wav",
+            "variants": [
+              "tabla_tit_ajaysm.wav"
+            ],
+            "alias_of": "te",
+            "license": "CC0-1.0",
+            "duration_s": 0.332
+          },
+          "tit": {
+            "file": "tabla_tit_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "duration_s": 0.114
+          },
+          "tak": {
+            "file": "tabla_tak_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "duration_s": 0.126
+          },
+          "re": {
+            "file": "tabla_re.wav",
+            "variants": [
+              "tabla_re_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 0.282
+          },
+          "ne": {
+            "file": "tabla_ne_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "variants": [
+              "tabla_te_ne.wav"
+            ],
+            "duration_s": 0.209
+          },
+          "tas": {
+            "file": "tabla_tas.wav",
+            "variants": [
+              "tabla_tas2.wav",
+              "tabla_tas3.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 1.112
+          },
+          "ke": {
+            "file": "tabla_ke.wav",
+            "variants": [
+              "tabla_ke2.wav",
+              "tabla_ke3.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 0.043
+          },
+          "ka": {
+            "file": "tabla_ka_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "variants": [
+              "tabla_ke.wav",
+              "tabla_ke2.wav"
+            ],
+            "duration_s": 0.096
+          },
+          "kat": {
+            "file": "tabla_kat_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "duration_s": 0.19
+          },
+          "ghe": {
+            "file": "tabla_ghe.wav",
+            "variants": [
+              "tabla_ghe1.wav",
+              "tabla_ghe2.wav",
+              "tabla_ghe3.wav",
+              "tabla_ghe4.wav",
+              "tabla_ghe5.wav",
+              "tabla_ghe6.wav",
+              "tabla_ghe7.wav",
+              "tabla_ghe8.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 2.391
+          },
+          "ge": {
+            "file": "tabla_ghe.wav",
+            "alias_of": "ghe",
+            "variants": [
+              "tabla_ghe1.wav",
+              "tabla_ghe8.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 2.391
+          },
+          "ga": {
+            "file": "tabla_ga_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "alias_of": "ghe",
+            "duration_s": 0.121
+          },
+          "dha": {
+            "file": "tabla_dha.wav",
+            "derived": "na+ghe1 (CC0)",
+            "variants": [
+              "tabla_dha_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 0.72
+          },
+          "dhin": {
+            "file": "tabla_dhin.wav",
+            "derived": "tun1+ghe1 (CC0, tin approximated)",
+            "variants": [
+              "tabla_dhin_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 2.339
+          },
+          "dhun": {
+            "file": "tabla_dhun.wav",
+            "derived": "tun2+ghe4 (CC0)",
+            "variants": [
+              "tabla_dhun_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 2.694
+          },
+          "dhi": {
+            "file": "tabla_dhi.wav",
+            "derived": "te1+ghe1 (CC0)",
+            "license": "CC0-1.0",
+            "duration_s": 0.591
+          },
+          "dhe": {
+            "file": "tabla_dhe_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "duration_s": 0.151
+          },
+          "dhen": {
+            "file": "tabla_dhen_ajaysm.wav",
+            "license": "CC-BY-4.0",
+            "duration_s": 0.224
+          },
+          "dhec": {
+            "file": "tabla_dhec.wav",
+            "variants": [
+              "tabla_dhec_ajaysm.wav"
+            ],
+            "license": "CC0-1.0",
+            "duration_s": 0.325
+          }
+        },
+        "taals": {
+          "keherwa": {
+            "file": "tabla_taal_keherwa_100bpm.wav",
+            "beats": 8,
+            "bpm": 100,
+            "duration_s": 4.8,
+            "theka": [
+              "dha",
+              "ge",
+              "na",
+              "ti",
+              "na",
+              "ke",
+              "dhi",
+              "na"
+            ],
+            "sam": 1,
+            "khali": 5,
+            "license": "CC0-1.0",
+            "note": "assembled from CC0 bols, seamless loop, not a live recording"
+          },
+          "dadra": {
+            "file": "tabla_taal_dadra_100bpm.wav",
+            "beats": 6,
+            "bpm": 100,
+            "duration_s": 3.6,
+            "theka": [
+              "dha",
+              "dhi",
+              "na",
+              "dha",
+              "tun",
+              "na"
+            ],
+            "sam": 1,
+            "khali": 4,
+            "license": "CC0-1.0",
+            "note": "assembled from CC0 bols, seamless loop"
+          },
+          "teen_taal": {
+            "file": "tabla_taal_teen_taal_80bpm.wav",
+            "beats": 16,
+            "bpm": 80,
+            "duration_s": 12.0,
+            "theka": [
+              "dha",
+              "dhin",
+              "dhin",
+              "dha",
+              "dha",
+              "dhin",
+              "dhin",
+              "dha",
+              "dha",
+              "tin",
+              "tin",
+              "ta",
+              "ta",
+              "dhin",
+              "dhin",
+              "dha"
+            ],
+            "sam": 1,
+            "khali": 9,
+            "license": "CC0-1.0",
+            "note": "assembled from CC0 bols; tin rendered with tun2 in loop"
+          },
+          "generic_loop_4bars": {
+            "file": "tabla_loop_4bars_90bpm.wav",
+            "beats": 16,
+            "bpm": 90,
+            "duration_s": 10.674,
+            "license": "CC0-1.0",
+            "note": "real loop by lezaarth, taal not identified"
+          }
+        },
+        "extra": {
+          "metronome_click": "../extra/metronome_click.wav",
+          "metronome_accent": "../extra/metronome_accent.wav",
+          "license": "CC0-1.0"
+        }
+      }
+    },
+    "piano": {
+      "folder": "piano",
+      "audio_count": 49,
+      "files": [
+        "piano_A2.ogg",
+        "piano_A3.ogg",
+        "piano_A4.ogg",
+        "piano_A5.ogg",
+        "piano_As2.ogg",
+        "piano_As3.ogg",
+        "piano_As4.ogg",
+        "piano_As5.ogg",
+        "piano_B2.ogg",
+        "piano_B3.ogg",
+        "piano_B4.ogg",
+        "piano_B5.ogg",
+        "piano_C2.ogg",
+        "piano_C3.ogg",
+        "piano_C4.ogg",
+        "piano_C5.ogg",
+        "piano_C6.ogg",
+        "piano_Cs2.ogg",
+        "piano_Cs3.ogg",
+        "piano_Cs4.ogg",
+        "piano_Cs5.ogg",
+        "piano_D2.ogg",
+        "piano_D3.ogg",
+        "piano_D4.ogg",
+        "piano_D5.ogg",
+        "piano_Ds2.ogg",
+        "piano_Ds3.ogg",
+        "piano_Ds4.ogg",
+        "piano_Ds5.ogg",
+        "piano_E2.ogg",
+        "piano_E3.ogg",
+        "piano_E4.ogg",
+        "piano_E5.ogg",
+        "piano_F2.ogg",
+        "piano_F3.ogg",
+        "piano_F4.ogg",
+        "piano_F5.ogg",
+        "piano_Fs2.ogg",
+        "piano_Fs3.ogg",
+        "piano_Fs4.ogg",
+        "piano_Fs5.ogg",
+        "piano_G2.ogg",
+        "piano_G3.ogg",
+        "piano_G4.ogg",
+        "piano_G5.ogg",
+        "piano_Gs2.ogg",
+        "piano_Gs3.ogg",
+        "piano_Gs4.ogg",
+        "piano_Gs5.ogg"
+      ],
+      "credits": "piano/CREDITS.txt",
+      "fragment": {
+        "C2": "piano_C2.ogg",
+        "C#2": "piano_Cs2.ogg",
+        "D2": "piano_D2.ogg",
+        "D#2": "piano_Ds2.ogg",
+        "E2": "piano_E2.ogg",
+        "F2": "piano_F2.ogg",
+        "F#2": "piano_Fs2.ogg",
+        "G2": "piano_G2.ogg",
+        "G#2": "piano_Gs2.ogg",
+        "A2": "piano_A2.ogg",
+        "A#2": "piano_As2.ogg",
+        "B2": "piano_B2.ogg",
+        "C3": "piano_C3.ogg",
+        "C#3": "piano_Cs3.ogg",
+        "D3": "piano_D3.ogg",
+        "D#3": "piano_Ds3.ogg",
+        "E3": "piano_E3.ogg",
+        "F3": "piano_F3.ogg",
+        "F#3": "piano_Fs3.ogg",
+        "G3": "piano_G3.ogg",
+        "G#3": "piano_Gs3.ogg",
+        "A3": "piano_A3.ogg",
+        "A#3": "piano_As3.ogg",
+        "B3": "piano_B3.ogg",
+        "C4": "piano_C4.ogg",
+        "C#4": "piano_Cs4.ogg",
+        "D4": "piano_D4.ogg",
+        "D#4": "piano_Ds4.ogg",
+        "E4": "piano_E4.ogg",
+        "F4": "piano_F4.ogg",
+        "F#4": "piano_Fs4.ogg",
+        "G4": "piano_G4.ogg",
+        "G#4": "piano_Gs4.ogg",
+        "A4": "piano_A4.ogg",
+        "A#4": "piano_As4.ogg",
+        "B4": "piano_B4.ogg",
+        "C5": "piano_C5.ogg",
+        "C#5": "piano_Cs5.ogg",
+        "D5": "piano_D5.ogg",
+        "D#5": "piano_Ds5.ogg",
+        "E5": "piano_E5.ogg",
+        "F5": "piano_F5.ogg",
+        "F#5": "piano_Fs5.ogg",
+        "G5": "piano_G5.ogg",
+        "G#5": "piano_Gs5.ogg",
+        "A5": "piano_A5.ogg",
+        "A#5": "piano_As5.ogg",
+        "B5": "piano_B5.ogg",
+        "C6": "piano_C6.ogg"
+      }
+    }
+  },
+  "extra": {
+    "folder": "extra",
+    "files": [
+      "metronome_accent.wav",
+      "metronome_click.wav",
+      "tanpura_C_pa_sa.ogg"
+    ],
+    "credits": "extra/CREDITS.txt",
+    "tanpura": {
+      "file": "extra/tanpura_C_pa_sa.ogg",
+      "duration_sec": 24.0,
+      "bytes": 208334,
+      "tuning": "Sa=C4, Pa=G3, low Sa=C3, Pa-Sa-Sa-lowSa pattern",
+      "origin": "Synthesized for TactileBand (harmonic pluck model, python/numpy), NOT a real tanpura recording. No third-party sample used; free to use with app. Safe real alternative: Sankalp Gulati Freesound 155272 CC BY 4.0 (login download)."
+    },
+    "audio_count": 3
+  },
+  "gaps": [
+    "Guitar chords rendered from real single notes, not separate strum recordings",
+    "Tabla taal loops assembled from CC0 bols, disclosed, plus 1 real CC0 generic loop"
+  ]
+}

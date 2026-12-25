@@ -1,0 +1,78 @@
+TactileBand - Tabla
+===================
+All files: WAV, 44.1 kHz, 16-bit. One-shot bols mono, loops stereo.
+No CC-BY-NC, CC-BY-SA, GPL or unclear-license audio is included.
+Gleitz / soundfont tabla was NOT used (license chain not proven).
+
+1) Main bols (CC0 1.0 Public Domain) - mmiron (Freesound user formerly
+   listed as dio_333), "tabla bols" pack
+   https://freesound.org/people/mmiron/packs/8162/
+   Mirrored in Sonic Pi etc/samples (tabla_*.flac); Sonic Pi LICENSE.md
+   "Samples" section: all bundled samples CC0 1.0, sources in
+   etc/samples/README.md. https://github.com/sonic-pi-net/sonic-pi
+   Files: tabla_na, tabla_na_open (na_o), tabla_na_sharp (na_s), tabla_tun,
+   tabla_tun2, tabla_te, tabla_te2, tabla_te_m, tabla_te_ne, tabla_re,
+   tabla_tas, tabla_tas2, tabla_tas3, tabla_ke, tabla_ke2, tabla_ke3,
+   tabla_ghe (=ghe3), tabla_ghe1..ghe8, tabla_dhec.
+   Changes: FLAC->WAV, uniform -1.5 dB gain (relative dynamics kept),
+   1 ms fade-in / 6 ms fade-out. tabla_tun3 is the same CC0 set via the
+   Adafruit-Sound-Samples 22.05 kHz conversion (upstream FLAC no longer
+   present), resampled to 44.1 kHz; slightly lower fidelity than tun/tun2.
+   Prior starter tabla-sounds-cc.zip was this same set; license verified
+   against Sonic Pi LICENSE.md + Adafruit README (sonic-pi = CC0/Public
+   Domain) on 2026-12-25.
+   Attribution not required; credit mmiron / Sonic Pi as courtesy.
+
+2) Labelled bols set (CC BY 4.0) - ajaysm, "Tabla Strokes" pack, Freesound
+   https://freesound.org/people/ajaysm/packs/10737/
+   License: https://creativecommons.org/licenses/by/4.0/
+   REQUIRED attribution: "Tabla strokes by ajaysm, Freesound, CC BY 4.0"
+   (author asks attribution to Freesound; keep this credit in app).
+   Sounds (Freesound IDs): dhen 171897, dhec 171898, dhe 171899, dha 171900,
+   ka 171901, ga 171902, dhun 171903, dhin 171904, na 171905, kat 171906,
+   re 171907, ne 171908, tun 171909, tak 171910, tin 171911, tit 171912,
+   te 171913. Each page checked 2026-12-25 shows Attribution 4.0
+   (te page text truncated in fetch; same pack/author/date as the rest).
+   Note: re page description text says "kat" (uploader typo); title is re.
+   Files: tabla_<bol>_ajaysm.wav. Source used: Freesound HQ MP3 preview
+   (originals are 44.1 kHz/16-bit stereo WAV, login-gated); converted to
+   mono WAV, micro fades. Short/dry strokes (0.08-0.33 s).
+   Changes must be indicated under CC BY: format conversion, mono mixdown,
+   fades - as stated here.
+
+3) Derived composite bols (CC0, from set 1) - layered real strokes, the
+   normal way these bols are played (dayan + bayan together):
+   tabla_dha.wav  = na + ghe1
+   tabla_dhin.wav = tun1 + ghe1  (tin approximated by tun; for an
+                    authenticated tin/dhin use tabla_tin_ajaysm /
+                    tabla_dhin_ajaysm from set 2)
+   tabla_dhun.wav = tun2 + ghe4
+   tabla_dhi.wav  = te1 + ghe1
+   Aliases (see manifest): ge/ga -> ghe, ka -> ke (or ka_ajaysm),
+   ta -> na_sharp, ti -> te2 (or tit_ajaysm), tin -> tin_ajaysm.
+
+4) Taal loops (CC0, assembled - NOT a live performance recording)
+   Sequenced from set-1 CC0 bols, seamless one-cycle loops (tail wrapped):
+   tabla_taal_keherwa_100bpm.wav   8 beats, 100 BPM, 4.8 s
+     Dha Ge Na Ti | Na Ke Dhi Na
+   tabla_taal_dadra_100bpm.wav     6 beats, 100 BPM, 3.6 s
+     Dha Dhi Na | Dha Tu Na
+   tabla_taal_teen_taal_80bpm.wav 16 beats, 80 BPM, 12.0 s
+     Dha Dhin Dhin Dha | Dha Dhin Dhin Dha | Dha Tin Tin Ta | Ta Dhin Dhin Dha
+     (Tin = tun2 approximation in this loop; bols differ by gharana)
+   App can also sequence any tempo itself from the one-shots + theka
+   patterns in manifest-fragment.json.
+
+5) Generic tabla loop (CC0) - lezaarth, "tabla_loop_4bars_90bpm.wav",
+   Freesound 242591, https://freesound.org/people/lezaarth/sounds/242591/
+   via Sonic Pi loop_tabla.flac. 4 bars, 90 BPM, 10.67 s, stereo.
+   Taal not identified - do not label as Keherwa/Dadra/Teen Taal.
+   Changes: FLAC->WAV, +6 dB gain.
+   Attribution not required; credit lezaarth as courtesy.
+
+Excluded after checking: Swara Sound tabla (modelled, not real; licence
+forbids redistributing files as a sample library), RHumphries tabla loops
+(2005, licence not shown / legacy Sampling+ risk), TrebuchetEffects
+"Hi Na/Tun Tabla" (CC BY but 22.05 kHz, provenance as real tabla unclear),
+oormicreations/naad strokes (origin/licence unconfirmed, open issue),
+gleitz soundfonts (chain unproven), all CC-BY-NC/SA sources.
