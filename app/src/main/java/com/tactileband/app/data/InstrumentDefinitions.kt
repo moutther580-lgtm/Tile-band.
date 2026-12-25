@@ -65,10 +65,10 @@ val HarmoniumDefinition = InstrumentDefinition(
         "Space sustain. Backspace twice exits",
     tempoAnswer = "Tempo is not used in Harmonium",
     latchable = true,
-    // Bundled: harmonium_C3.ogg .. harmonium_Cs5.ogg (26 notes).
-    sampleFiles = noteFiles("harmonium_", 48, 73),
-    lowestSampleMidi = 48,
-    highestSampleMidi = 73,
+    // Bundled v5: harmonium_C2.ogg .. harmonium_C6.ogg (49 notes; C2-D5 real CC0/CC-BY, Ds5-C6 disclosed +12 shift).
+    sampleFiles = noteFiles("harmonium_", 36, 84),
+    lowestSampleMidi = 36,
+    highestSampleMidi = 84,
     noteFilePrefix = "harmonium_",
     maxVoices = 12,
 )
@@ -130,11 +130,19 @@ private fun tablaKeysRightHanded(): List<PlayableKey> = listOf(
     ),
     bol(
         KeyEvent.KEYCODE_G, "G", "dha", "Dha", "Dha", "tabla_dha.wav",
-        alternates = listOf("tabla_dha_ajaysm.wav"),
+        alternates = listOf(
+            "tabla_dha_ajaysm.wav",
+            "round-robin/tabla_dha_rr2.wav",
+            "round-robin/tabla_dha_rr3.wav",
+        ),
     ),
     bol(
         KeyEvent.KEYCODE_H, "H", "dhin", "Dhin", "Dhin", "tabla_dhin_ajaysm.wav",
-        alternates = listOf("tabla_dhin.wav"),
+        alternates = listOf(
+            "tabla_dhin.wav",
+            "round-robin/tabla_dhin_rr2.wav",
+            "round-robin/tabla_dhin_rr3.wav",
+        ),
     ),
     bol(
         KeyEvent.KEYCODE_U, "U", "te", "Te", "Te", "tabla_te.wav",

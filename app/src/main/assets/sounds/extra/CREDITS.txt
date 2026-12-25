@@ -1,9 +1,8 @@
-TactileBand - Extra / Tanpura drone & Metronome
-================================================
-STATUS (v1.1, 2026-12-25): Synthesized tanpura loop (tanpura_C_pa_sa.ogg)
-and CC0 metronome clicks (metronome_click.wav, metronome_accent.wav) are
-INCLUDED. See the v1.1 update section below for full provenance.
-Real acoustic tanpura recording upgrade notes remain below as reference.
+TactileBand - Extra / Tanpura drone
+==================================
+STATUS (v5, 2026-12-25): REAL acoustic tanpura loops (tanpura_C_pa_sa.ogg
+and tanpura_C_ma_sa.ogg by Sankalp Gulati, Freesound 155272/155274, CC BY 4.0)
+and CC0 metronome clicks are INCLUDED. See UPDATE v3 section below for full edits.
 Unclear-license drone sites (open-access but no CC license stated) were
 deliberately NOT used.
 
@@ -42,3 +41,22 @@ Real-recording upgrade path remains Sankalp Gulati, Freesound 155272,
 CC BY 4.0 (needs Freesound login download). Also verified CC0 candidate:
 luckylittleraven Freesound 416567 (C# tanpura pluck, 11.6s) - original
 download also needs Freesound login, so not included.
+
+UPDATE v2 (2026-12-25): leading-silence trim, click-free fades. Velocity/round-robin derivatives where present are DSP/recombined from these credited sources - see SOUND_REQUIREMENTS_V2.md. Changes indicated per CC BY.
+
+
+UPDATE v3 (2026-12-25) - REAL sounds fetched via Freesound API (custom.freesound connector)
+Source files are Freesound HQ OGG previews; originals require Freesound OAuth/login download.
+No pitch-shifted/synthesized file is labelled original. Licenses verified via API per file below.
+
+- tanpura_C_pa_sa.ogg
+  Title: Acoustic Tanpura 10 | Author: sankalp
+  Source: https://freesound.org/people/sankalp/sounds/155272/
+  License: https://creativecommons.org/licenses/by/4.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); segment 6-34s, pitch-shifted +2 semitones (Sa ~233Hz A#3 -> C4) with rubberband, 24s seamless crossfaded loop (2s), loudness approx -16 dBFS RMS, OGG q6 44.1kHz stereo. REAL recording, transposed - disclosed.
+
+- tanpura_C_ma_sa.ogg
+  Title: Acoustic Tanpura 12 | Author: sankalp
+  Source: https://freesound.org/people/sankalp/sounds/155274/
+  License: https://creativecommons.org/licenses/by/4.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); segment 6-34s, pitch-shifted +2 semitones (Sa ~233Hz A#3 -> C4) with rubberband, 24s seamless crossfaded loop (2s), loudness approx -16 dBFS RMS, OGG q6 44.1kHz stereo. REAL recording, transposed - disclosed.

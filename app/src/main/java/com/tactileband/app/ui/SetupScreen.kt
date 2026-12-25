@@ -116,6 +116,14 @@ fun SetupScreen(
                 onCheckedChange = { onSetupChange(state.copy(drone = it)) },
             )
             if (state.drone) {
+                OptionSelector(
+                    label = "Tanpura Tuning",
+                    description = "Choose Pa-Sa or Ma-Sa real acoustic tanpura drone",
+                    options = TanpuraTuningOption.entries,
+                    selected = state.tanpuraTuning,
+                    optionLabel = { it.label },
+                    onSelected = { onSetupChange(state.copy(tanpuraTuning = it)) },
+                )
                 VolumeSliderRow(
                     label = "Tanpura Volume",
                     description = "Separate volume for the background tanpura drone",

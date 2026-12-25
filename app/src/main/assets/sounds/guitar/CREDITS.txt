@@ -61,3 +61,162 @@ no-attribution CC0 guitar is preferred later (SFZ/SF2 7z archives).
 
 Prior starter: guitar-sounds-cc.zip (22 MP3 notes, same source/license).
 This pack expands it to the full 37-note chromatic set in the source.
+
+UPDATE v2 (2026-12-25): leading-silence trim, click-free fades. Velocity/round-robin derivatives where present are DSP/recombined from these credited sources - see SOUND_REQUIREMENTS_V2.md. Changes indicated per CC BY.
+
+
+UPDATE v3 (2026-12-25) - REAL sounds fetched via Freesound API (custom.freesound connector)
+Source files are Freesound HQ OGG previews; originals require Freesound OAuth/login download.
+No pitch-shifted/synthesized file is labelled original. Licenses verified via API per file below.
+
+- guitar_chord_C.ogg
+  Title: C_full.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8468/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_D.ogg
+  Title: D_full_OK.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8476/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_E.ogg
+  Title: E_full.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8489/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_G.ogg
+  Title: G_full.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8499/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_A.ogg
+  Title: A_full.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8449/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Am.ogg
+  Title: Amin_full.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8455/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Bm.ogg
+  Title: Bmin--(Mid-G).wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8461/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Dm.ogg
+  Title: Dmin_full_OK.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8482/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Em.ogg
+  Title: Emin_full.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8492/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_A7.ogg
+  Title: A7th.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8551/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_D7.ogg
+  Title: D7th.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8561/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_E7.ogg
+  Title: E7th.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8566/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_F.ogg
+  Title: F_Maj.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47854/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_B.ogg
+  Title: B_Maj.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47847/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Gm.ogg
+  Title: G_min.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47868/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Fm.ogg
+  Title: F_min.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47866/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Cm.ogg
+  Title: C_min.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47861/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Fsm.ogg
+  Title: F#_min.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47865/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Csm.ogg
+  Title: C#_min.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47860/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Gsm.ogg
+  Title: G#_min.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47867/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Bb.ogg
+  Title: A#_Maj.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47845/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_chord_Eb.ogg
+  Title: D#_Maj.wav | Author: godlesswonder
+  Source: https://freesound.org/people/godlesswonder/sounds/47850/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- guitar_mute_chug.ogg
+  Title: Strum mute down.wav | Author: SpeedY
+  Source: https://freesound.org/people/SpeedY/sounds/8594/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 1.2s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+V4 UPDATE (2026-12-25) - REAL C7 / G7 / Bdim strums replacing rendered C7/G7, Bdim new:
+Files: guitar_chord_C7.ogg, guitar_chord_G7.ogg, guitar_chord_Bdim.ogg
+Original: Guitar-TECHS electric guitar dataset, Player 1, Set2 voicings, amp-mic capture
+  (Ibanez PF-300 Les-Paul-type, bridge pickup, Orange CR60 flat EQ, SM57).
+  NOT acoustic: clean electric through amp, 3-4 note string-set voicings.
+Authors: Pedroza Villalobos, Hegel Emmanuel; Taheri, Termeh; Abreu, Wallace; Corey, Ryan; Roman, Iran R.
+Source: https://zenodo.org/records/14963133
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Chord evidence: C7 micamp_Set2_7.wav @7.9472s (C3 G3 Bb3 E4);
+  G7 micamp_Set2_7.wav @35.8964s (sounding G3 D4 F4 B4; annotated C#3 is pickup artifact, absent in spectrum);
+  Bdim micamp_Set2_dim.wav @19.9394s (B3 D4 F4). Spectrum-verified.
+Edits: single strum extracted, 3.60s, OGG Vorbis 44.1kHz mono, leading silence <2ms,
+  2ms fade-in, 50ms fade-out, peak normalized -1.5 dB. No pitch shift, no rendering.

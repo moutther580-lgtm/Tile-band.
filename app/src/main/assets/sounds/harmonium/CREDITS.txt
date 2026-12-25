@@ -49,3 +49,109 @@ Created by pitch-shifting harmonium_F4.ogg up 1 semitone (ffmpeg
 asetrate x1.059463 + atempo correction, duration preserved).
 Same source/license/attribution as above (CC BY 3.0, donyaquick /
 tonejs-instruments). Range now complete C3-Cs5 chromatic, 26 notes.
+
+UPDATE v2 (2026-12-25): leading-silence trim, click-free fades, peak normalise -1.5 dBFS. Velocity/round-robin derivatives where present are DSP/recombined from these credited sources - see SOUND_REQUIREMENTS_V2.md. Changes indicated per CC BY.
+
+
+UPDATE v3 (2026-12-25) - REAL sounds fetched via Freesound API (custom.freesound connector)
+Source files are Freesound HQ OGG previews; originals require Freesound OAuth/login download.
+No pitch-shifted/synthesized file is labelled original. Licenses verified via API per file below.
+
+- harmonium_C2.ogg
+  Title: Harmonium-C2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523871/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_Cs2.ogg
+  Title: Harmonium-C#2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523859/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_D2.ogg
+  Title: Harmonium-D2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523865/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_Ds2.ogg
+  Title: Harmonium-D#2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523875/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_E2.ogg
+  Title: Harmonium-E2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523869/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_F2.ogg
+  Title: Harmonium-F2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523883/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_Fs2.ogg
+  Title: Harmonium-F#2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523868/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_G2.ogg
+  Title: Harmonium-G2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523889/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_Gs2.ogg
+  Title: Harmonium-G#2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523884/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_A2.ogg
+  Title: Harmonium-A2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523851/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_As2.ogg
+  Title: Harmonium-A#2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523854/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_B2.ogg
+  Title: Harmonium-B2 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523856/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_Fs4.ogg
+  Title: Harmonium-F#4 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523862/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+- harmonium_D5.ogg
+  Title: Harmonium-D5 | Author: cabled_mess
+  Source: https://freesound.org/people/cabled_mess/sounds/523864/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.
+
+V5 JUGAAD ADDITION (2026-12-25) - PITCH-SHIFTED, NOT ORIGINAL RECORDINGS
+------------------------------------------------------------------------
+harmonium_Ds5.ogg, E5, F5, Fs5, G5, Gs5, A5, As5, B5, C6 and their
+sustain-loop versions were NOT recorded at those pitches. No real
+CC0/CC-BY harmonium notes Ds5-C6 exist in the donyaquick/Yale set
+(it ends at D5). Founder approved a disclosed jugaad so range is complete.
+Method: each note = the real note one octave below (Ds4->Ds5 ... C5->C6)
+pitch-shifted +12 semitones with ffmpeg rubberband (duration preserved),
+leading silence trimmed <2ms, 2ms fade-in / 30ms fade-out, peak -1.5 dBFS,
+OGG Vorbis q6, 44.1 kHz mono. Source license as above (CC BY 3.0
+distribution / reported CC0 original, Freesound #330410 donyaquick).
+Pitch verified by FFT: F5 700Hz, Fs5 743, G5 788, Gs5 834, A5 886,
+As5 938, B5 992, C6 1050 (Ds5/E5 strongest partial = 2nd harmonic
+1250/1325Hz, fundamental 622/659Hz). Replace with real recordings if found.

@@ -62,6 +62,14 @@ enum class TablaLoopOption(val label: String) {
     KEHERWA("Keherwa"),
     DADRA("Dadra"),
     TEENTAAL("Teentaal"),
+    JHAPTAAL("Jhaptaal"),
+    RUPAK("Rupak"),
+    EKTAAL("Ektaal"),
+}
+
+enum class TanpuraTuningOption(val label: String) {
+    PA_SA("Pa-Sa"),
+    MA_SA("Ma-Sa"),
 }
 
 /** Settings screen state. Defaults follow the locked UI specification. */
@@ -108,6 +116,7 @@ data class InstrumentSetupUiState(
     val coupler: Boolean = false,
     val bellowsSustain: RingLength = RingLength.MEDIUM,
     // Background companion loops (Riyaz) and separate mixer volumes
+    val tanpuraTuning: TanpuraTuningOption = TanpuraTuningOption.PA_SA,
     val tablaLoop: TablaLoopOption = TablaLoopOption.OFF,
     val tanpuraVolume: Int = 45,
     val tablaLoopVolume: Int = 50,

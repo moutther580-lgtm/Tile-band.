@@ -47,3 +47,5 @@ Not used: Salamander Grand Piano (CC BY 3.0) was checked but not needed;
 a single consistent piano source covers the full C2-C6 range, so no
 timbre mixing and no extra attribution burden.
 No CC-BY-NC, CC-BY-SA, GPL or unclear-license material is included.
+
+UPDATE v2 (2026-12-25): leading-silence trim, click-free fades. Velocity/round-robin derivatives where present are DSP/recombined from these credited sources - see SOUND_REQUIREMENTS_V2.md. Changes indicated per CC BY.

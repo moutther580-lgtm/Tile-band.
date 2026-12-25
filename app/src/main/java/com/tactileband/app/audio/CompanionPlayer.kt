@@ -19,11 +19,19 @@ import com.tactileband.app.data.NoteNames
  */
 class CompanionPlayer(context: Context) {
 
+    enum class TanpuraTuning(val label: String, val assetPath: String) {
+        PA_SA("Pa-Sa", "sounds/extra/tanpura_C_pa_sa.ogg"),
+        MA_SA("Ma-Sa", "sounds/extra/tanpura_C_ma_sa.ogg"),
+    }
+
     enum class TaalLoop(val label: String, val assetPath: String?) {
         OFF("Off", null),
-        KEHERWA("Keherwa", "sounds/tabla/tabla_taal_keherwa_100bpm.wav"),
-        DADRA("Dadra", "sounds/tabla/tabla_taal_dadra_100bpm.wav"),
-        TEENTAAL("Teentaal", "sounds/tabla/tabla_taal_teen_taal_80bpm.wav"),
+        KEHERWA("Keherwa", "sounds/tabla/tabla_taal_keherwa_100bpm.ogg"),
+        DADRA("Dadra", "sounds/tabla/tabla_taal_dadra_100bpm.ogg"),
+        TEENTAAL("Teentaal", "sounds/tabla/tabla_taal_teen_taal_80bpm.ogg"),
+        JHAPTAAL("Jhaptaal", "sounds/tabla/tabla_taal_jhaptaal_90bpm.ogg"),
+        RUPAK("Rupak", "sounds/tabla/tabla_taal_rupak_90bpm.ogg"),
+        EKTAAL("Ektaal", "sounds/tabla/tabla_taal_ektaal_80bpm.ogg"),
     }
 
     private val appContext = context.applicationContext
@@ -53,9 +61,9 @@ class CompanionPlayer(context: Context) {
         applyVolumes()
     }
 
-    fun startTanpura(rootMidi: Int) {
+    fun startTanpura(rootMidi: Int, tuning: TanpuraTuning = TanpuraTuning.PA_SA) {
         stopTanpura()
-        val player = createLoopingPlayer(TANPURA_ASSET) ?: return
+        val player = createLoopingPlayer(tuning.assetPath) ?: return
         try {
             val semitonesFromC = Math.floorMod(rootMidi, 12).let { pc ->
                 if (pc > 6) pc - 12 else pc
@@ -161,7 +169,6 @@ class CompanionPlayer(context: Context) {
 
     companion object {
         private const val TAG = "TactileBandCompanion"
-        private const val TANPURA_ASSET = "sounds/extra/tanpura_C_pa_sa.ogg"
         private const val DUCK_FACTOR = 0.35f
     }
 }

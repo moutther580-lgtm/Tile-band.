@@ -1,32 +1,31 @@
-# TactileBand Test Report (2026-12-25)
+# TactileBand Test Report (Updated 2026-12-25)
 
-4 audit agents: Kotlin compile static, spec compliance, audio assets, build/CI.
-VM has no Java/Android SDK, so no local compile/APK. First GitHub Actions run is proof.
+No JDK/Android SDK is installed inside the AI Studio sandbox, so APK/AAB compilation and JUnit execution run on GitHub Actions (`./gradlew testDebugUnitTest assembleDebug bundleRelease --stacktrace`).
 
-## Fixed
-- Wrong Alt guide (Alt+S stop / Alt+E exit) replaced with locked Alt+I/S/O/T/L/R/H + Backspace rules in Key Guide, Settings, Keyboard Check, About, Onboarding, Home tip.
-- Tabla touch pads now match engine: D Ke, F Ge, G Dha, H Dhin, J Na, K Tin, L Tun, U Te, I Re, O TiTa; left-handed mirror matches engine TABLA_MIRROR.
-- Guitar touch pads now match engine: A/S/D/F + Q/W/E/R chord select, J down, K up, L arpeggio, ; muted.
-- Harmonium/Piano chromatic touch keys now play via W/E/T/U/I (were dead).
-- Stop button now onStopButton (panic + arms exit window), system Back wired to onSystemBack, onPause interrupts sound, instrument switch syncs UI, latch toggle syncs router, panic stops speech.
-- Harmonium pitch: shift cap 3 -> 12 semitones, all wanted MIDI 36-84 now exact pitch.
-- Harmonium loop off (samples not loop-prepared; looping replayed attack).
-- Failed sample loads retry on re-entry.
-- CI uses ./gradlew (was unpinned gradle), builds debug APK + release AAB (unsigned until signing secrets), permissions/concurrency/timeout.
-- Explicit foundation/runtime/datastore deps, removed unused ui-tooling-preview.
-- App icon (adaptive), supportsRtl, allowBackup false, keystore-safe .gitignore.
-- CC-BY credits now shown in About screen (donyaquick, VSCO2/Brosowsky, Univ Iowa, ajaysm).
-- manifest.json stale gaps removed (Fs4 + tanpura exist), extra.files includes tanpura.
+## Verified Statically (Current Working Tree)
+- 31 Kotlin files parsed cleanly: zero bracket, parenthesis, or quote balance issues.
+- Zero duplicate top-level Kotlin type names (50 top-level types checked).
+- Zero emojis or stray non-ASCII symbols in UI Kotlin files.
+- Zero `uses-permission` entries in `app/src/main/AndroidManifest.xml` (no `INTERNET`, no `VIBRATE`, no microphone).
+- All 6 XML resource files valid.
+- All 25 Tabla round-robin sample files referenced in `InstrumentDefinitions.kt` exist on disk.
+- All 4 CompanionPlayer loop files (Tanpura drone, Keherwa, Dadra, Teentaal) exist on disk and are uncompressed (`noCompress += listOf("ogg", "wav")`).
+- `Open navigation drawer` appears strictly on `HomeScreen` (with `Components.kt` default helper).
+- Exact Start Playing and Exit TTS phrases verified and locked in unit tests.
+- `compileSdk = 35`, `minSdk = 26`, `targetSdk = 35`, Java 17, AGP 8.5.2, Kotlin 2.0.20, Compose BOM 2024.09.00.
+- Gradle wrapper JAR (`gradle-wrapper.jar`) and LF line endings on `gradlew` and workflow YAML files verified.
 
-## Verified
-- 28 Kotlin files, brace/paren balanced, no compile errors found statically.
-- All 122 code-referenced audio files exist, case-exact.
-- Exact Start/Exit TTS strings, drawer order, home order, zero auto-TTS playing.
+## Wired Since Earlier Audit
+- DataStore settings persistence, 3-step onboarding completion, live Keyboard Check events, Key Guide dynamic content, Open-Source Licences dialog, AudioFocus, Bluetooth latency warning, and `ACTION_AUDIO_BECOMING_NOISY`.
+- Strict external QWERTY keyboard detection (phone volume/power/back buttons no longer trigger false "Keyboard Connected").
+- Harmonium Coupler, Tabla round-robin, Background Tanpura Drone + Tabla loops with separate volume mixer, 4 ms click-free fade-in, Shift velocity accent, release tail scaling, bank unloading, and zero-permission haptics.
+- Clean native Canvas instrument icons on Home (visible 1–4 boxes removed per `DECISION_LOG.md` D-003).
+- Pure Kotlin unit tests (`app/src/test/java/com/tactileband/app/TactileBandRulesTest.kt`).
+- Play Store Privacy Policy (`docs/PRIVACY_POLICY.md`), Staged Launch Roadmap (`docs/LAUNCH_AND_UPDATE_ROADMAP.md`), `CHANGELOG.md`, `DECISION_LOG.md`, issue/PR templates, and `.github/workflows/release-playstore.yml`.
 
-## Remaining (honest)
-- No local compile (no JDK/SDK in VM); GitHub Actions first run may show small errors.
-- Settings/DataStore, onboarding-once, setup root/octave/tempo/drone wiring, Keyboard Check live events: not yet wired in MainActivity.
-- Drone/metronome/taal loops/guitar chord files ship but not played yet (62 files).
-- Signed AAB needs keystore secrets; targetSdk 34 must upgrade to 35+ before Play submission.
-- Docs 01-03 still contradict CLAUDE.md (roadmap T02 reconciliation pending); code follows CLAUDE.md/docs04.
-- SoundPool voice pruning, harmonium_C3 decoded size, play-before-loaded: verify on device.
+## Open / Next Checks (Honest)
+- Push latest tree to GitHub Actions to run `testDebugUnitTest` and verify fresh APK + AAB build.
+- Replace synthesized Tanpura loop with a recorded CC0/CC-BY acoustic tanpura once uploaded (original Freesound WAV downloads require OAuth login, not just an API key).
+- Record & Playback (local-only) planned for v1.2.
+- True per-instrument Room Reverb planned for future Oboe/AudioTrack engine upgrade (never global session 0 `PresetReverb`).
+- Real device pass required before Play Store release: TalkBack, Jieshuo, Bluetooth/USB-OTG keyboard, aeroplane mode, low-cost phone latency.

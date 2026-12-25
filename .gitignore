@@ -13,5 +13,7 @@ app/build/
 *.keystore
 *.p12
 *.pem
+*.apk
+*.aab
 .idea/
 *.iml

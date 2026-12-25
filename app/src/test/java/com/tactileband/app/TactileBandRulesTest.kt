@@ -151,7 +151,7 @@ class TactileBandRulesTest {
 
     @Test
     fun tablaRoundRobinRotatesAcrossAlternateTakes() {
-        val multiTakeIds = listOf("ge", "ke", "na", "tun", "te")
+        val multiTakeIds = listOf("ge", "ke", "na", "tun", "dha", "dhin", "te")
         multiTakeIds.forEach { id ->
             val key = TablaDefinition.keys.first { it.id == id }
             assertTrue("Expected alternates for $id", key.allBolSamples.size >= 3)
@@ -174,6 +174,10 @@ class TactileBandRulesTest {
 
     @Test
     fun harmoniumCouplerUpperOctaveResolvesValidSampleAndRate() {
+        assertEquals(49, HarmoniumDefinition.sampleFiles.size)
+        assertEquals(36, HarmoniumDefinition.lowestSampleMidi)
+        assertEquals(84, HarmoniumDefinition.highestSampleMidi)
+
         val base = SampleResolver.melodicNote(HarmoniumDefinition, NoteNames.DEFAULT_ROOT_MIDI, 0)
         val upper = SampleResolver.melodicNote(HarmoniumDefinition, NoteNames.DEFAULT_ROOT_MIDI, 12)
         assertEquals("harmonium_C4.ogg", base.fileName)
@@ -181,6 +185,7 @@ class TactileBandRulesTest {
         assertTrue(upper.rate in 0.5f..2.0f)
 
         val edgeUpper = SampleResolver.melodicNote(HarmoniumDefinition, NoteNames.MAX_ROOT_MIDI, 12)
+        assertEquals("harmonium_C6.ogg", edgeUpper.fileName)
         assertTrue(edgeUpper.fileName in HarmoniumDefinition.sampleFiles)
         assertTrue(edgeUpper.rate in 0.5f..2.0f)
     }

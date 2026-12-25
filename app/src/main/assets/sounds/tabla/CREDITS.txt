@@ -76,3 +76,31 @@ forbids redistributing files as a sample library), RHumphries tabla loops
 "Hi Na/Tun Tabla" (CC BY but 22.05 kHz, provenance as real tabla unclear),
 oormicreations/naad strokes (origin/licence unconfirmed, open issue),
 gleitz soundfonts (chain unproven), all CC-BY-NC/SA sources.
+
+UPDATE v2 (2026-12-25): leading-silence trim, click-free fades. Velocity/round-robin derivatives where present are DSP/recombined from these credited sources - see SOUND_REQUIREMENTS_V2.md. Changes indicated per CC BY.
+
+
+UPDATE v3 (2026-12-25) - REAL sounds fetched via Freesound API (custom.freesound connector)
+Source files are Freesound HQ OGG previews; originals require Freesound OAuth/login download.
+No pitch-shifted/synthesized file is labelled original. Licenses verified via API per file below.
+
+- tabla_taal_keherwa_real_bayan.wav
+  Title: Tabla Rhythm Bayan Tala Kherwa.wav | Author: afleetingspeck
+  Source: https://freesound.org/people/afleetingspeck/sounds/151176/
+  License: http://creativecommons.org/publicdomain/zero/1.0/
+  Edits: HQ OGG preview; leading silence trimmed (<2ms kept), 1ms fade-in/8ms fade-out, peak normalised -1.5dBFS, WAV PCM16 44.1kHz mono. Real bayan-only keherwa performance (uploader description), NOT full theka - assembled keherwa loop retained separately.
+
+V5 JUGAAD ADDITION (2026-12-25) - ASSEMBLED LOOPS, NOT CONTINUOUS RECORDINGS
+-----------------------------------------------------------------------------
+tabla_taal_jhaptaal_90bpm.wav/.ogg (10 beats, 6.667s),
+tabla_taal_rupak_90bpm.wav/.ogg (7 beats, 4.667s),
+tabla_taal_ektaal_80bpm.wav/.ogg (12 beats, 9.0s)
+were ASSEMBLED in software from the real CC0/CC-BY single bols already in
+this folder (dhin/dha/na/tin/tun/kat/te incl. round-robin variants,
+ajaysm CC BY 4.0 strokes where named). No real continuous CC0/CC-BY
+recordings of these taals were found. Theka patterns: Jhaptaal
+Dhin Na | Dhin Dhin Na | Tin Na | Dhin Dhin Na; Rupak Tin Tin Na |
+Dhin Na | Dhin Na; Ektaal simplified Dhin Dhin Dha Te Tun Na Kat Na
+Dha Te Dhin Na (Dhage-Tirikita simplified, disclosed). Rendered 2 cycles
+and cut the 2nd cycle so ring tails wrap seamlessly; peak -1.0 dBFS,
+44.1 kHz. Same assembled status as existing dadra/keherwa/teen_taal loops.

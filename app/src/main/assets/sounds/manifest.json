@@ -1,1297 +1,2673 @@
 {
-  "app": "TactileBand",
-  "version": "1.1",
-  "format": "OGG Vorbis / WAV 44.1kHz app-ready",
-  "instruments": {
-    "harmonium": {
-      "folder": "harmonium",
-      "audio_count": 26,
-      "files": [
-        "harmonium_A3.ogg",
-        "harmonium_A4.ogg",
-        "harmonium_As3.ogg",
-        "harmonium_As4.ogg",
-        "harmonium_B3.ogg",
-        "harmonium_B4.ogg",
-        "harmonium_C3.ogg",
-        "harmonium_C4.ogg",
-        "harmonium_C5.ogg",
-        "harmonium_Cs3.ogg",
-        "harmonium_Cs4.ogg",
-        "harmonium_Cs5.ogg",
-        "harmonium_D3.ogg",
-        "harmonium_D4.ogg",
-        "harmonium_Ds3.ogg",
-        "harmonium_Ds4.ogg",
-        "harmonium_E3.ogg",
-        "harmonium_E4.ogg",
-        "harmonium_F3.ogg",
-        "harmonium_F4.ogg",
-        "harmonium_Fs3.ogg",
-        "harmonium_Fs4.ogg",
-        "harmonium_G3.ogg",
-        "harmonium_G4.ogg",
-        "harmonium_Gs3.ogg",
-        "harmonium_Gs4.ogg"
-      ],
-      "credits": "harmonium/CREDITS.txt",
-      "fragment": {
-        "instrument": "harmonium",
-        "format": "ogg-vorbis q6 (converted from MP3 distribution copy with ffmpeg, no pitch/content change)",
-        "range": "C3-Cs5",
-        "count": 26,
-        "missing_in_C3_Cs5": [],
-        "license": "CC BY 3.0 (distribution copy); original Freesound recording reported CC0 - credit both to be safe",
-        "sustain_note": "7.2-12.1s real samples; loop middle sustain section in app for hold, crossfade to avoid click",
-        "notes": {
-          "C3": {
-            "file": "harmonium_C3.ogg",
-            "duration_sec": 12.147,
-            "bytes": 147779
-          },
-          "Cs3": {
-            "file": "harmonium_Cs3.ogg",
-            "duration_sec": 7.967,
-            "bytes": 105636
-          },
-          "D3": {
-            "file": "harmonium_D3.ogg",
-            "duration_sec": 7.393,
-            "bytes": 95965
-          },
-          "Ds3": {
-            "file": "harmonium_Ds3.ogg",
-            "duration_sec": 8.934,
-            "bytes": 113472
-          },
-          "E3": {
-            "file": "harmonium_E3.ogg",
-            "duration_sec": 7.784,
-            "bytes": 103422
-          },
-          "F3": {
-            "file": "harmonium_F3.ogg",
-            "duration_sec": 7.993,
-            "bytes": 99544
-          },
-          "Fs3": {
-            "file": "harmonium_Fs3.ogg",
-            "duration_sec": 10.083,
-            "bytes": 121004
-          },
-          "G3": {
-            "file": "harmonium_G3.ogg",
-            "duration_sec": 10.397,
-            "bytes": 127986
-          },
-          "Gs3": {
-            "file": "harmonium_Gs3.ogg",
-            "duration_sec": 10.71,
-            "bytes": 131152
-          },
-          "A3": {
-            "file": "harmonium_A3.ogg",
-            "duration_sec": 9.091,
-            "bytes": 115538
-          },
-          "As3": {
-            "file": "harmonium_As3.ogg",
-            "duration_sec": 10.057,
-            "bytes": 124205
-          },
-          "B3": {
-            "file": "harmonium_B3.ogg",
-            "duration_sec": 9.117,
-            "bytes": 113109
-          },
-          "C4": {
-            "file": "harmonium_C4.ogg",
-            "duration_sec": 11.076,
-            "bytes": 142864
-          },
-          "Cs4": {
-            "file": "harmonium_Cs4.ogg",
-            "duration_sec": 9.691,
-            "bytes": 127368
-          },
-          "D4": {
-            "file": "harmonium_D4.ogg",
-            "duration_sec": 10.449,
-            "bytes": 139339
-          },
-          "Ds4": {
-            "file": "harmonium_Ds4.ogg",
-            "duration_sec": 10.423,
-            "bytes": 139959
-          },
-          "E4": {
-            "file": "harmonium_E4.ogg",
-            "duration_sec": 9.848,
-            "bytes": 132687
-          },
-          "F4": {
-            "file": "harmonium_F4.ogg",
-            "duration_sec": 11.494,
-            "bytes": 151793
-          },
-          "G4": {
-            "file": "harmonium_G4.ogg",
-            "duration_sec": 9.848,
-            "bytes": 128761
-          },
-          "Gs4": {
-            "file": "harmonium_Gs4.ogg",
-            "duration_sec": 7.236,
-            "bytes": 95828
-          },
-          "A4": {
-            "file": "harmonium_A4.ogg",
-            "duration_sec": 10.136,
-            "bytes": 131243
-          },
-          "As4": {
-            "file": "harmonium_As4.ogg",
-            "duration_sec": 8.647,
-            "bytes": 117170
-          },
-          "B4": {
-            "file": "harmonium_B4.ogg",
-            "duration_sec": 8.96,
-            "bytes": 115285
-          },
-          "C5": {
-            "file": "harmonium_C5.ogg",
-            "duration_sec": 8.333,
-            "bytes": 111399
-          },
-          "Cs5": {
-            "file": "harmonium_Cs5.ogg",
-            "duration_sec": 8.777,
-            "bytes": 114617
-          },
-          "Fs4": {
-            "file": "harmonium_Fs4.ogg",
-            "duration_sec": 11.482,
-            "bytes": 154857,
-            "derived": "Pitch-shifted +1 semitone from harmonium_F4.ogg (ffmpeg asetrate/atempo), NOT an original recording. Same CC BY 3.0 attribution as harmonium set."
-          }
-        }
-      }
-    },
-    "guitar": {
-      "folder": "guitar",
-      "audio_count": 54,
-      "files": [
-        "guitar_A2.ogg",
-        "guitar_A3.ogg",
-        "guitar_A4.ogg",
-        "guitar_As2.ogg",
-        "guitar_As3.ogg",
-        "guitar_As4.ogg",
-        "guitar_B2.ogg",
-        "guitar_B3.ogg",
-        "guitar_B4.ogg",
-        "guitar_C3.ogg",
-        "guitar_C4.ogg",
-        "guitar_C5.ogg",
-        "guitar_Cs3.ogg",
-        "guitar_Cs4.ogg",
-        "guitar_Cs5.ogg",
-        "guitar_D2.ogg",
-        "guitar_D3.ogg",
-        "guitar_D4.ogg",
-        "guitar_D5.ogg",
-        "guitar_Ds2.ogg",
-        "guitar_Ds3.ogg",
-        "guitar_Ds4.ogg",
-        "guitar_E2.ogg",
-        "guitar_E3.ogg",
-        "guitar_E4.ogg",
-        "guitar_F2.ogg",
-        "guitar_F3.ogg",
-        "guitar_F4.ogg",
-        "guitar_Fs2.ogg",
-        "guitar_Fs3.ogg",
-        "guitar_Fs4.ogg",
-        "guitar_G2.ogg",
-        "guitar_G3.ogg",
-        "guitar_G4.ogg",
-        "guitar_Gs2.ogg",
-        "guitar_Gs3.ogg",
-        "guitar_Gs4.ogg",
-        "guitar_chord_A.ogg",
-        "guitar_chord_A7.ogg",
-        "guitar_chord_Am.ogg",
-        "guitar_chord_B.ogg",
-        "guitar_chord_Bm.ogg",
-        "guitar_chord_C.ogg",
-        "guitar_chord_C7.ogg",
-        "guitar_chord_D.ogg",
-        "guitar_chord_D7.ogg",
-        "guitar_chord_Dm.ogg",
-        "guitar_chord_E.ogg",
-        "guitar_chord_E7.ogg",
-        "guitar_chord_Em.ogg",
-        "guitar_chord_F.ogg",
-        "guitar_chord_G.ogg",
-        "guitar_chord_G7.ogg",
-        "guitar_chord_Gm.ogg"
-      ],
-      "credits": "guitar/CREDITS.txt",
-      "fragment": {
-        "instrument": "guitar",
-        "display_name": "Acoustic Guitar",
-        "format": {
-          "codec": "Ogg Vorbis",
-          "sample_rate_hz": 44100,
-          "channels": 1,
-          "quality": "q5"
-        },
-        "range": {
-          "lowest": "D2",
-          "highest": "D5",
-          "midi": [
-            38,
-            74
-          ],
-          "chromatic": true,
-          "note": "Standard guitar low E2 included; D2/D#2 are extra below-standard notes present in the source set. Notes above D5 not in source; app may pitch-shift D5 for E5+ if needed."
-        },
-        "license": {
-          "id": "CC-BY-3.0",
-          "url": "https://creativecommons.org/licenses/by/3.0/",
-          "attribution": "Acoustic guitar samples: University of Iowa Electronic Music Studios (Musical Instrument Samples), distributed/edited by Nicholaus P. Brosowsky in tonejs-instruments, licensed under CC BY 3.0.",
-          "changes": "Trimmed silence, capped at 4s, fade-out, +1.5dB gain, converted MP3 to Ogg Vorbis. Chord files are strum mixes rendered from these single-note samples."
-        },
-        "source": {
-          "name": "tonejs-instruments (guitar-acoustic)",
-          "url": "https://github.com/nbrosowsky/tonejs-instruments",
-          "sample_source_info": "guitar ac - Iowa (University of Iowa)",
-          "original_url": "http://theremin.music.uiowa.edu/"
-        },
-        "notes": {
-          "D2": {
-            "file": "guitar_D2.ogg",
-            "midi": 38,
-            "frequency_hz": 73.42,
-            "duration_sec": 4.0,
-            "bytes": 19973,
-            "sha256": "a95d303a2625e07ab031bd1c0d409f160a4e708b98e8892bc0f42c03ac0871c1"
-          },
-          "D#2": {
-            "file": "guitar_Ds2.ogg",
-            "midi": 39,
-            "frequency_hz": 77.78,
-            "duration_sec": 4.0,
-            "bytes": 21120,
-            "sha256": "c6c4f4ce071e807c9c6abcaa01db2dd4fbabf7f6951d10228d9a63207f9c58d8"
-          },
-          "E2": {
-            "file": "guitar_E2.ogg",
-            "midi": 40,
-            "frequency_hz": 82.41,
-            "duration_sec": 4.0,
-            "bytes": 22720,
-            "sha256": "9d68f987cc8497f780ab8274261043ed115059fb56e549d0f1ce79e94931c43b"
-          },
-          "F2": {
-            "file": "guitar_F2.ogg",
-            "midi": 41,
-            "frequency_hz": 87.31,
-            "duration_sec": 4.0,
-            "bytes": 22656,
-            "sha256": "bed5fc8d0a840a37904bf51742b334e014b3dd5f94d28ab50ae4d90cdd747ebf"
-          },
-          "F#2": {
-            "file": "guitar_Fs2.ogg",
-            "midi": 42,
-            "frequency_hz": 92.5,
-            "duration_sec": 4.0,
-            "bytes": 23988,
-            "sha256": "50de59012de6ff6173cc8a4a912c85bafa64e9355de2cb76f28d44e2d6907235"
-          },
-          "G2": {
-            "file": "guitar_G2.ogg",
-            "midi": 43,
-            "frequency_hz": 98.0,
-            "duration_sec": 4.0,
-            "bytes": 27231,
-            "sha256": "851d30a50e4700b83c927f1f981c8d133b84fb1d7991a31415f893d4775b4c69"
-          },
-          "G#2": {
-            "file": "guitar_Gs2.ogg",
-            "midi": 44,
-            "frequency_hz": 103.83,
-            "duration_sec": 4.0,
-            "bytes": 25493,
-            "sha256": "32714d7562d5f48a5136097dacb93c8cc7d6570790efd5a80b4f58938f6701e0"
-          },
-          "A2": {
-            "file": "guitar_A2.ogg",
-            "midi": 45,
-            "frequency_hz": 110.0,
-            "duration_sec": 4.0,
-            "bytes": 33419,
-            "sha256": "56e49ec74126a1ad5296844a8b3e56949fa77a49d635c81f46c95f4fc18be30f"
-          },
-          "A#2": {
-            "file": "guitar_As2.ogg",
-            "midi": 46,
-            "frequency_hz": 116.54,
-            "duration_sec": 4.0,
-            "bytes": 31715,
-            "sha256": "be22ef0daaf8204bac7533f4355d6fb71de4b49b666e3bfa25ae2c3c8c0d9163"
-          },
-          "B2": {
-            "file": "guitar_B2.ogg",
-            "midi": 47,
-            "frequency_hz": 123.47,
-            "duration_sec": 4.0,
-            "bytes": 32280,
-            "sha256": "62332ef85bf9cf104b8814fc912a224f56834c0c35333b1c3556a1c168b4e29b"
-          },
-          "C3": {
-            "file": "guitar_C3.ogg",
-            "midi": 48,
-            "frequency_hz": 130.81,
-            "duration_sec": 4.0,
-            "bytes": 35271,
-            "sha256": "6e79eb98224d38bbd7c43e68f4724ef40bebb68b466599c29dfe728b59036436"
-          },
-          "C#3": {
-            "file": "guitar_Cs3.ogg",
-            "midi": 49,
-            "frequency_hz": 138.59,
-            "duration_sec": 4.0,
-            "bytes": 29137,
-            "sha256": "9567b1b05ff14709da096190ef2988a163af91bae2180fb4637f8a239c52215e"
-          },
-          "D3": {
-            "file": "guitar_D3.ogg",
-            "midi": 50,
-            "frequency_hz": 146.83,
-            "duration_sec": 4.0,
-            "bytes": 27338,
-            "sha256": "3781a7bf54c2bfaf10491b45c421fa2399653f93f3e405fe4d46a944a26ec916"
-          },
-          "D#3": {
-            "file": "guitar_Ds3.ogg",
-            "midi": 51,
-            "frequency_hz": 155.56,
-            "duration_sec": 4.0,
-            "bytes": 26277,
-            "sha256": "3b524464dd3cd9a664dfcdee018c5798709e87c94889a9a17cbecc1f525c8785"
-          },
-          "E3": {
-            "file": "guitar_E3.ogg",
-            "midi": 52,
-            "frequency_hz": 164.81,
-            "duration_sec": 4.0,
-            "bytes": 26995,
-            "sha256": "d421704c2a97386664eae3f3bafd6bb05487d5ba4acb38af69b31feb46e8af01"
-          },
-          "F3": {
-            "file": "guitar_F3.ogg",
-            "midi": 53,
-            "frequency_hz": 174.61,
-            "duration_sec": 4.0,
-            "bytes": 32172,
-            "sha256": "deed48ab57078bc9944d6a3e6c8f914286b7d340af70e9acba1d95091bb19862"
-          },
-          "F#3": {
-            "file": "guitar_Fs3.ogg",
-            "midi": 54,
-            "frequency_hz": 185.0,
-            "duration_sec": 4.0,
-            "bytes": 26692,
-            "sha256": "3f974d6bd0cfbf8d6aed08cf19baa39a9f8c104ba26c13500ff38a60114b3f1a"
-          },
-          "G3": {
-            "file": "guitar_G3.ogg",
-            "midi": 55,
-            "frequency_hz": 196.0,
-            "duration_sec": 3.165,
-            "bytes": 25365,
-            "sha256": "df44cb27f6047b3e7fe6bbd7fb21449d9f61ef1f821a2412a78c981c4b9a3ca3"
-          },
-          "G#3": {
-            "file": "guitar_Gs3.ogg",
-            "midi": 56,
-            "frequency_hz": 207.65,
-            "duration_sec": 2.77,
-            "bytes": 22257,
-            "sha256": "581b9153131fb9ac185a2031b2bc07d9c465e4db4d5fc3c6257f506336917cf1"
-          },
-          "A3": {
-            "file": "guitar_A3.ogg",
-            "midi": 57,
-            "frequency_hz": 220.0,
-            "duration_sec": 2.277,
-            "bytes": 20956,
-            "sha256": "1c8022d107fdd7e71561b277ddbc8923d925d703025d5d86c59aa85ae87943cc"
-          },
-          "A#3": {
-            "file": "guitar_As3.ogg",
-            "midi": 58,
-            "frequency_hz": 233.08,
-            "duration_sec": 2.414,
-            "bytes": 21322,
-            "sha256": "61ff47f839a8627aa0dec8f943acd518bea151f079609064d6618f386b05a95c"
-          },
-          "B3": {
-            "file": "guitar_B3.ogg",
-            "midi": 59,
-            "frequency_hz": 246.94,
-            "duration_sec": 3.122,
-            "bytes": 26681,
-            "sha256": "7da923594cf57923c9fbcd3f929da8984172846b1ab5d5a721703905a2a66b78"
-          },
-          "C4": {
-            "file": "guitar_C4.ogg",
-            "midi": 60,
-            "frequency_hz": 261.63,
-            "duration_sec": 1.906,
-            "bytes": 18240,
-            "sha256": "76813641c072082cdb9e8f103799d796afb0b34219d57c780503a855e72a8dde"
-          },
-          "C#4": {
-            "file": "guitar_Cs4.ogg",
-            "midi": 61,
-            "frequency_hz": 277.18,
-            "duration_sec": 2.28,
-            "bytes": 21451,
-            "sha256": "bdc7fe1f22c97332dba10926c1a6f021400ebebbe2b0e001f03b1dbd3ddb99bb"
-          },
-          "D4": {
-            "file": "guitar_D4.ogg",
-            "midi": 62,
-            "frequency_hz": 293.66,
-            "duration_sec": 1.745,
-            "bytes": 17377,
-            "sha256": "872a2b5efb5968e783b83f79043c3afe4b57692da8635abb771f254629e6e74a"
-          },
-          "D#4": {
-            "file": "guitar_Ds4.ogg",
-            "midi": 63,
-            "frequency_hz": 311.13,
-            "duration_sec": 2.665,
-            "bytes": 24377,
-            "sha256": "e05913ff6e17a082d7316b67f3570a72398d3c82af43b2d05e89019f021a7b40"
-          },
-          "E4": {
-            "file": "guitar_E4.ogg",
-            "midi": 64,
-            "frequency_hz": 329.63,
-            "duration_sec": 2.666,
-            "bytes": 24547,
-            "sha256": "ec0208d52fda033940e90ec299d71ce3aa7ee51c886c00874fb91db3d121ed45"
-          },
-          "F4": {
-            "file": "guitar_F4.ogg",
-            "midi": 65,
-            "frequency_hz": 349.23,
-            "duration_sec": 2.867,
-            "bytes": 26156,
-            "sha256": "a4200412f7cd7e32716ae6e3b1c0bc13f00d34edc14fb59ee4be2623699b8acf"
-          },
-          "F#4": {
-            "file": "guitar_Fs4.ogg",
-            "midi": 66,
-            "frequency_hz": 369.99,
-            "duration_sec": 2.756,
-            "bytes": 25848,
-            "sha256": "bea31b78508df8894725333a2de82ead7a9f1b8da7af5041cf3ef907c84b4833"
-          },
-          "G4": {
-            "file": "guitar_G4.ogg",
-            "midi": 67,
-            "frequency_hz": 392.0,
-            "duration_sec": 2.279,
-            "bytes": 21948,
-            "sha256": "3eee407361d101e112c7ecf0228d1d05024c8f6ad33699ad731e6b7c83604d4d"
-          },
-          "G#4": {
-            "file": "guitar_Gs4.ogg",
-            "midi": 68,
-            "frequency_hz": 415.3,
-            "duration_sec": 2.644,
-            "bytes": 22933,
-            "sha256": "189cf2db0a277ceb69a2d9936b7981a851c4e4440b1818aa17d95171ff7344bf"
-          },
-          "A4": {
-            "file": "guitar_A4.ogg",
-            "midi": 69,
-            "frequency_hz": 440.0,
-            "duration_sec": 2.266,
-            "bytes": 22056,
-            "sha256": "be9a750882fab067b8c639318fe331a29f4a935371ca419975646b624cecc193"
-          },
-          "A#4": {
-            "file": "guitar_As4.ogg",
-            "midi": 70,
-            "frequency_hz": 466.16,
-            "duration_sec": 2.053,
-            "bytes": 21487,
-            "sha256": "e6db15003d9958137e110c0a23f29db8f549d10cbc739a07ae8b72a0be6b4d37"
-          },
-          "B4": {
-            "file": "guitar_B4.ogg",
-            "midi": 71,
-            "frequency_hz": 493.88,
-            "duration_sec": 2.133,
-            "bytes": 20136,
-            "sha256": "b9f7a64e58f639a38a5525791b626630b02265c0804f976e74c628c1b78b75f2"
-          },
-          "C5": {
-            "file": "guitar_C5.ogg",
-            "midi": 72,
-            "frequency_hz": 523.25,
-            "duration_sec": 1.97,
-            "bytes": 18814,
-            "sha256": "0fc61a0c270086ddeeb113cdde2e447fe6a61bcf23aab6e24eff180d64dff19b"
-          },
-          "C#5": {
-            "file": "guitar_Cs5.ogg",
-            "midi": 73,
-            "frequency_hz": 554.37,
-            "duration_sec": 2.031,
-            "bytes": 19299,
-            "sha256": "41db2b94e9676c356f8e5882bd1a8a0081f26c1c294a70123a4b4195e6ca9c84"
-          },
-          "D5": {
-            "file": "guitar_D5.ogg",
-            "midi": 74,
-            "frequency_hz": 587.33,
-            "duration_sec": 1.914,
-            "bytes": 18704,
-            "sha256": "a3550b7bfc0c266e9a89453d41519527e7cbb518c42b1506867b80264e15d45b"
-          }
-        },
-        "chords": {
-          "C": {
-            "file": "guitar_chord_C.ogg",
-            "voicing_notes": [
-              "C3",
-              "E3",
-              "G3",
-              "C4",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 36370,
-            "sha256": "1acef1ee6f4617e1f82253d9aa54539244477268ae3ad8fc2a465e876b4871cd"
-          },
-          "D": {
-            "file": "guitar_chord_D.ogg",
-            "voicing_notes": [
-              "D3",
-              "A3",
-              "D4",
-              "F#4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 34574,
-            "sha256": "a3c56b00149121871349f788f22abb1782b2645727bb481e3f974792d85d7365"
-          },
-          "E": {
-            "file": "guitar_chord_E.ogg",
-            "voicing_notes": [
-              "E2",
-              "B2",
-              "E3",
-              "G#3",
-              "B3",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 33311,
-            "sha256": "49c2e9d2e8303815558b899a9257ac700a888dffc489f7645e4cb7abbb52588c"
-          },
-          "F": {
-            "file": "guitar_chord_F.ogg",
-            "voicing_notes": [
-              "F2",
-              "C3",
-              "F3",
-              "A3",
-              "C4",
-              "F4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 35910,
-            "sha256": "85a2d83cbac99bde7685e2397db4a85b94e4bac15907862869b369b3f736f456"
-          },
-          "G": {
-            "file": "guitar_chord_G.ogg",
-            "voicing_notes": [
-              "G2",
-              "B2",
-              "D3",
-              "G3",
-              "B3",
-              "G4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 35789,
-            "sha256": "44de935026fb33ca54e4a0c65afdcaaf2dc191296d6ef5be4079bace96727e09"
-          },
-          "A": {
-            "file": "guitar_chord_A.ogg",
-            "voicing_notes": [
-              "A2",
-              "E3",
-              "A3",
-              "C#4",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 34368,
-            "sha256": "5e9f01f0af03a0fa582a89d213198ada55e8a44238d74c8f9ee51960fd07c7bf"
-          },
-          "B": {
-            "file": "guitar_chord_B.ogg",
-            "voicing_notes": [
-              "B2",
-              "F#3",
-              "B3",
-              "D#4",
-              "F#4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 36464,
-            "sha256": "7dc9bc6a0522d824575a74859c89b9e253afc96a8cf769de237381c1613e30e0"
-          },
-          "Am": {
-            "file": "guitar_chord_Am.ogg",
-            "voicing_notes": [
-              "A2",
-              "E3",
-              "A3",
-              "C4",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 34497,
-            "sha256": "002f5f1bd5de97f79e93c9cd9c2446b3028f4ffed8fab02e41740c7233485a65"
-          },
-          "Bm": {
-            "file": "guitar_chord_Bm.ogg",
-            "voicing_notes": [
-              "B2",
-              "F#3",
-              "B3",
-              "D4",
-              "F#4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 36187,
-            "sha256": "4a5ac45939a14208e679bb284cc2c8bf9202e6db40c852bc1069655c533bc03f"
-          },
-          "Dm": {
-            "file": "guitar_chord_Dm.ogg",
-            "voicing_notes": [
-              "D3",
-              "A3",
-              "D4",
-              "F4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 34625,
-            "sha256": "8522fd85e532754c226af5befb0763c448d2143ec70a5e1ee419bc0650e4a29a"
-          },
-          "Em": {
-            "file": "guitar_chord_Em.ogg",
-            "voicing_notes": [
-              "E2",
-              "B2",
-              "E3",
-              "G3",
-              "B3",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 33369,
-            "sha256": "789452c0d737df6ce0bce75001ba08b7b3daa2e551cf0ceed9d53fe1c4901f94"
-          },
-          "Gm": {
-            "file": "guitar_chord_Gm.ogg",
-            "voicing_notes": [
-              "G2",
-              "D3",
-              "G3",
-              "A#3",
-              "D4",
-              "G4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 35213,
-            "sha256": "4bbe9e9fb21d0aa8f573fac6468f5e9e480f4a7390991b6848fae6ea1cbdc5d1"
-          },
-          "C7": {
-            "file": "guitar_chord_C7.ogg",
-            "voicing_notes": [
-              "C3",
-              "E3",
-              "A#3",
-              "C4",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 36394,
-            "sha256": "08f177e5ac534842bfe2052fd53a91f25f75226c0176d7f9aeb6064d8f073945"
-          },
-          "D7": {
-            "file": "guitar_chord_D7.ogg",
-            "voicing_notes": [
-              "D3",
-              "A3",
-              "C4",
-              "F#4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 35271,
-            "sha256": "572a51c9c62d68dfc9565a5d3272000066d5c8b289fbf3bdbb9b3f0fb7bd93ff"
-          },
-          "E7": {
-            "file": "guitar_chord_E7.ogg",
-            "voicing_notes": [
-              "E2",
-              "B2",
-              "D3",
-              "G#3",
-              "B3",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 34933,
-            "sha256": "90e0c99822079eea1b892bf1f4aa163ac94c465f6870607d7f18a07bdd58d002"
-          },
-          "G7": {
-            "file": "guitar_chord_G7.ogg",
-            "voicing_notes": [
-              "G2",
-              "B2",
-              "D3",
-              "G3",
-              "B3",
-              "F4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 36233,
-            "sha256": "9537b9e7aa139105be9eed124d1fc1d05bed5726682de6a97946adcb671a8b34"
-          },
-          "A7": {
-            "file": "guitar_chord_A7.ogg",
-            "voicing_notes": [
-              "A2",
-              "E3",
-              "G3",
-              "C#4",
-              "E4"
-            ],
-            "strum": "down, low-to-high, 28ms between strings, mixed from the single-note samples in this folder (not a separate chord recording)",
-            "duration_sec": 4.0,
-            "bytes": 34330,
-            "sha256": "04bafb50c992089cef27da6ef6c094089eb094fe8686aff2ee8d60c330ce4ad2"
-          }
-        },
-        "gaps": [
-          "No separate real chord-strum recordings included: no clean, clearly-attributed CC0/CC-BY isolated acoustic chord set was verified (one CC-BY-4.0 Hugging Face set had placeholder citation/author fields and intentional background noise, so it was rejected). Chord OGGs provided are transparent strum mixes of the licensed real single-note recordings; app can alternatively trigger voicing_notes live with 28ms stagger.",
-          "No notes above D5 or below D2 in this source set.",
-          "Single velocity layer only; no muted/palm-mute/harmonic articulations."
-        ],
-        "alternative_cc0_noted": {
-          "name": "FreePats Spanish Classical Guitar",
-          "license": "CC0 1.0",
-          "url": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
-          "note": "Verified CC0 on source page 2026-12-25; not used here to keep one consistent guitar timbre/range with the prior starter set. Available as a future CC0 swap (SFZ/SF2 7z archives)."
-        }
-      }
-    },
-    "tabla": {
-      "folder": "tabla",
-      "audio_count": 52,
-      "files": [
-        "tabla_dha.wav",
-        "tabla_dha_ajaysm.wav",
-        "tabla_dhe_ajaysm.wav",
-        "tabla_dhec.wav",
-        "tabla_dhec_ajaysm.wav",
-        "tabla_dhen_ajaysm.wav",
-        "tabla_dhi.wav",
-        "tabla_dhin.wav",
-        "tabla_dhin_ajaysm.wav",
-        "tabla_dhun.wav",
-        "tabla_dhun_ajaysm.wav",
-        "tabla_ga_ajaysm.wav",
-        "tabla_ghe.wav",
-        "tabla_ghe1.wav",
-        "tabla_ghe2.wav",
-        "tabla_ghe3.wav",
-        "tabla_ghe4.wav",
-        "tabla_ghe5.wav",
-        "tabla_ghe6.wav",
-        "tabla_ghe7.wav",
-        "tabla_ghe8.wav",
-        "tabla_ka_ajaysm.wav",
-        "tabla_kat_ajaysm.wav",
-        "tabla_ke.wav",
-        "tabla_ke2.wav",
-        "tabla_ke3.wav",
-        "tabla_loop_4bars_90bpm.wav",
-        "tabla_na.wav",
-        "tabla_na_ajaysm.wav",
-        "tabla_na_open.wav",
-        "tabla_na_sharp.wav",
-        "tabla_ne_ajaysm.wav",
-        "tabla_re.wav",
-        "tabla_re_ajaysm.wav",
-        "tabla_taal_dadra_100bpm.wav",
-        "tabla_taal_keherwa_100bpm.wav",
-        "tabla_taal_teen_taal_80bpm.wav",
-        "tabla_tak_ajaysm.wav",
-        "tabla_tas.wav",
-        "tabla_tas2.wav",
-        "tabla_tas3.wav",
-        "tabla_te.wav",
-        "tabla_te2.wav",
-        "tabla_te_ajaysm.wav",
-        "tabla_te_m.wav",
-        "tabla_te_ne.wav",
-        "tabla_tin_ajaysm.wav",
-        "tabla_tit_ajaysm.wav",
-        "tabla_tun.wav",
-        "tabla_tun2.wav",
-        "tabla_tun3.wav",
-        "tabla_tun_ajaysm.wav"
-      ],
-      "credits": "tabla/CREDITS.txt",
-      "fragment": {
-        "instrument": "tabla",
-        "format": "WAV 44.1kHz 16-bit, bols mono, loops stereo",
-        "credits_file": "CREDITS.txt",
-        "attribution_required": "Tabla strokes by ajaysm, Freesound, CC BY 4.0 (for *_ajaysm.wav files only; all other files CC0)",
-        "bols": {
-          "na": {
-            "file": "tabla_na.wav",
-            "variants": [
-              "tabla_na_open.wav",
-              "tabla_na_sharp.wav",
-              "tabla_na_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 0.72
-          },
-          "ta": {
-            "file": "tabla_na_sharp.wav",
-            "alias_of": "na",
-            "note": "sharp na/rim variant",
-            "license": "CC0-1.0",
-            "duration_s": 0.236
-          },
-          "tin": {
-            "file": "tabla_tin_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "note": "only authenticated tin; mmiron tun2 is a close ringing substitute",
-            "duration_s": 0.319
-          },
-          "tun": {
-            "file": "tabla_tun.wav",
-            "variants": [
-              "tabla_tun2.wav",
-              "tabla_tun3.wav",
-              "tabla_tun_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 2.339
-          },
-          "te": {
-            "file": "tabla_te.wav",
-            "variants": [
-              "tabla_te2.wav",
-              "tabla_te_m.wav",
-              "tabla_te_ne.wav",
-              "tabla_te_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 0.178
-          },
-          "ti": {
-            "file": "tabla_te2.wav",
-            "variants": [
-              "tabla_tit_ajaysm.wav"
-            ],
-            "alias_of": "te",
-            "license": "CC0-1.0",
-            "duration_s": 0.332
-          },
-          "tit": {
-            "file": "tabla_tit_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "duration_s": 0.114
-          },
-          "tak": {
-            "file": "tabla_tak_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "duration_s": 0.126
-          },
-          "re": {
-            "file": "tabla_re.wav",
-            "variants": [
-              "tabla_re_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 0.282
-          },
-          "ne": {
-            "file": "tabla_ne_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "variants": [
-              "tabla_te_ne.wav"
-            ],
-            "duration_s": 0.209
-          },
-          "tas": {
-            "file": "tabla_tas.wav",
-            "variants": [
-              "tabla_tas2.wav",
-              "tabla_tas3.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 1.112
-          },
-          "ke": {
-            "file": "tabla_ke.wav",
-            "variants": [
-              "tabla_ke2.wav",
-              "tabla_ke3.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 0.043
-          },
-          "ka": {
-            "file": "tabla_ka_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "variants": [
-              "tabla_ke.wav",
-              "tabla_ke2.wav"
-            ],
-            "duration_s": 0.096
-          },
-          "kat": {
-            "file": "tabla_kat_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "duration_s": 0.19
-          },
-          "ghe": {
-            "file": "tabla_ghe.wav",
-            "variants": [
-              "tabla_ghe1.wav",
-              "tabla_ghe2.wav",
-              "tabla_ghe3.wav",
-              "tabla_ghe4.wav",
-              "tabla_ghe5.wav",
-              "tabla_ghe6.wav",
-              "tabla_ghe7.wav",
-              "tabla_ghe8.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 2.391
-          },
-          "ge": {
-            "file": "tabla_ghe.wav",
-            "alias_of": "ghe",
-            "variants": [
-              "tabla_ghe1.wav",
-              "tabla_ghe8.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 2.391
-          },
-          "ga": {
-            "file": "tabla_ga_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "alias_of": "ghe",
-            "duration_s": 0.121
-          },
-          "dha": {
-            "file": "tabla_dha.wav",
-            "derived": "na+ghe1 (CC0)",
-            "variants": [
-              "tabla_dha_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 0.72
-          },
-          "dhin": {
-            "file": "tabla_dhin.wav",
-            "derived": "tun1+ghe1 (CC0, tin approximated)",
-            "variants": [
-              "tabla_dhin_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 2.339
-          },
-          "dhun": {
-            "file": "tabla_dhun.wav",
-            "derived": "tun2+ghe4 (CC0)",
-            "variants": [
-              "tabla_dhun_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 2.694
-          },
-          "dhi": {
-            "file": "tabla_dhi.wav",
-            "derived": "te1+ghe1 (CC0)",
-            "license": "CC0-1.0",
-            "duration_s": 0.591
-          },
-          "dhe": {
-            "file": "tabla_dhe_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "duration_s": 0.151
-          },
-          "dhen": {
-            "file": "tabla_dhen_ajaysm.wav",
-            "license": "CC-BY-4.0",
-            "duration_s": 0.224
-          },
-          "dhec": {
-            "file": "tabla_dhec.wav",
-            "variants": [
-              "tabla_dhec_ajaysm.wav"
-            ],
-            "license": "CC0-1.0",
-            "duration_s": 0.325
-          }
-        },
-        "taals": {
-          "keherwa": {
-            "file": "tabla_taal_keherwa_100bpm.wav",
-            "beats": 8,
-            "bpm": 100,
-            "duration_s": 4.8,
-            "theka": [
-              "dha",
-              "ge",
-              "na",
-              "ti",
-              "na",
-              "ke",
-              "dhi",
-              "na"
-            ],
-            "sam": 1,
-            "khali": 5,
-            "license": "CC0-1.0",
-            "note": "assembled from CC0 bols, seamless loop, not a live recording"
-          },
-          "dadra": {
-            "file": "tabla_taal_dadra_100bpm.wav",
-            "beats": 6,
-            "bpm": 100,
-            "duration_s": 3.6,
-            "theka": [
-              "dha",
-              "dhi",
-              "na",
-              "dha",
-              "tun",
-              "na"
-            ],
-            "sam": 1,
-            "khali": 4,
-            "license": "CC0-1.0",
-            "note": "assembled from CC0 bols, seamless loop"
-          },
-          "teen_taal": {
-            "file": "tabla_taal_teen_taal_80bpm.wav",
-            "beats": 16,
-            "bpm": 80,
-            "duration_s": 12.0,
-            "theka": [
-              "dha",
-              "dhin",
-              "dhin",
-              "dha",
-              "dha",
-              "dhin",
-              "dhin",
-              "dha",
-              "dha",
-              "tin",
-              "tin",
-              "ta",
-              "ta",
-              "dhin",
-              "dhin",
-              "dha"
-            ],
-            "sam": 1,
-            "khali": 9,
-            "license": "CC0-1.0",
-            "note": "assembled from CC0 bols; tin rendered with tun2 in loop"
-          },
-          "generic_loop_4bars": {
-            "file": "tabla_loop_4bars_90bpm.wav",
-            "beats": 16,
-            "bpm": 90,
-            "duration_s": 10.674,
-            "license": "CC0-1.0",
-            "note": "real loop by lezaarth, taal not identified"
-          }
-        },
-        "extra": {
-          "metronome_click": "../extra/metronome_click.wav",
-          "metronome_accent": "../extra/metronome_accent.wav",
-          "license": "CC0-1.0"
-        }
-      }
-    },
-    "piano": {
-      "folder": "piano",
-      "audio_count": 49,
-      "files": [
-        "piano_A2.ogg",
-        "piano_A3.ogg",
-        "piano_A4.ogg",
-        "piano_A5.ogg",
-        "piano_As2.ogg",
-        "piano_As3.ogg",
-        "piano_As4.ogg",
-        "piano_As5.ogg",
-        "piano_B2.ogg",
-        "piano_B3.ogg",
-        "piano_B4.ogg",
-        "piano_B5.ogg",
-        "piano_C2.ogg",
-        "piano_C3.ogg",
-        "piano_C4.ogg",
-        "piano_C5.ogg",
-        "piano_C6.ogg",
-        "piano_Cs2.ogg",
-        "piano_Cs3.ogg",
-        "piano_Cs4.ogg",
-        "piano_Cs5.ogg",
-        "piano_D2.ogg",
-        "piano_D3.ogg",
-        "piano_D4.ogg",
-        "piano_D5.ogg",
-        "piano_Ds2.ogg",
-        "piano_Ds3.ogg",
-        "piano_Ds4.ogg",
-        "piano_Ds5.ogg",
-        "piano_E2.ogg",
-        "piano_E3.ogg",
-        "piano_E4.ogg",
-        "piano_E5.ogg",
-        "piano_F2.ogg",
-        "piano_F3.ogg",
-        "piano_F4.ogg",
-        "piano_F5.ogg",
-        "piano_Fs2.ogg",
-        "piano_Fs3.ogg",
-        "piano_Fs4.ogg",
-        "piano_Fs5.ogg",
-        "piano_G2.ogg",
-        "piano_G3.ogg",
-        "piano_G4.ogg",
-        "piano_G5.ogg",
-        "piano_Gs2.ogg",
-        "piano_Gs3.ogg",
-        "piano_Gs4.ogg",
-        "piano_Gs5.ogg"
-      ],
-      "credits": "piano/CREDITS.txt",
-      "fragment": {
-        "C2": "piano_C2.ogg",
-        "C#2": "piano_Cs2.ogg",
-        "D2": "piano_D2.ogg",
-        "D#2": "piano_Ds2.ogg",
-        "E2": "piano_E2.ogg",
-        "F2": "piano_F2.ogg",
-        "F#2": "piano_Fs2.ogg",
-        "G2": "piano_G2.ogg",
-        "G#2": "piano_Gs2.ogg",
-        "A2": "piano_A2.ogg",
-        "A#2": "piano_As2.ogg",
-        "B2": "piano_B2.ogg",
-        "C3": "piano_C3.ogg",
-        "C#3": "piano_Cs3.ogg",
-        "D3": "piano_D3.ogg",
-        "D#3": "piano_Ds3.ogg",
-        "E3": "piano_E3.ogg",
-        "F3": "piano_F3.ogg",
-        "F#3": "piano_Fs3.ogg",
-        "G3": "piano_G3.ogg",
-        "G#3": "piano_Gs3.ogg",
-        "A3": "piano_A3.ogg",
-        "A#3": "piano_As3.ogg",
-        "B3": "piano_B3.ogg",
-        "C4": "piano_C4.ogg",
-        "C#4": "piano_Cs4.ogg",
-        "D4": "piano_D4.ogg",
-        "D#4": "piano_Ds4.ogg",
-        "E4": "piano_E4.ogg",
-        "F4": "piano_F4.ogg",
-        "F#4": "piano_Fs4.ogg",
-        "G4": "piano_G4.ogg",
-        "G#4": "piano_Gs4.ogg",
-        "A4": "piano_A4.ogg",
-        "A#4": "piano_As4.ogg",
-        "B4": "piano_B4.ogg",
-        "C5": "piano_C5.ogg",
-        "C#5": "piano_Cs5.ogg",
-        "D5": "piano_D5.ogg",
-        "D#5": "piano_Ds5.ogg",
-        "E5": "piano_E5.ogg",
-        "F5": "piano_F5.ogg",
-        "F#5": "piano_Fs5.ogg",
-        "G5": "piano_G5.ogg",
-        "G#5": "piano_Gs5.ogg",
-        "A5": "piano_A5.ogg",
-        "A#5": "piano_As5.ogg",
-        "B5": "piano_B5.ogg",
-        "C6": "piano_C6.ogg"
-      }
-    }
+ "pack": "TactileBand All Sounds",
+ "version": "5.0",
+ "date": "2026-12-25",
+ "honesty": {
+  "real_v3": "Tanpura Pa/Ma REAL sankalp CC BY 4.0 transposed +2st disclosed; harmonium Fs4 REAL (cabled_mess cut of donyaquick 330410, CC0) replacing pitch-shifted Fs4, plus C2-B2 and D5 real same family; guitar chords C D E G A Am Bm Dm Em A7 D7 E7 + mute REAL acoustic nylon SpeedY CC0, F B Gm Fm Cm Fsm Csm Gsm Bb Eb REAL clean electric Strat godlesswonder CC0 (disclosed, not acoustic); tabla keherwa real bayan-only added, assembled loops retained.",
+  "remaining_gaps": [
+   "harmonium Ds5-C6 real recordings still not found - pitch-shift jugaad shipped v5 disclosed",
+   "tabla real continuous taal loops still not found - assembled loops shipped disclosed",
+   "guitar higher notes Ds5-E6 not fetched"
+  ],
+  "previews": "Freesound HQ OGG previews used; original-quality download needs Freesound OAuth2 (API key alone insufficient). Licenses verified per-file via API.",
+  "synth_tanpura": "extra/tanpura_C_pa_sa_synth.ogg retained, synthesized, labelled synth.",
+  "real_v4": "Guitar C7 G7 Bdim REAL strums Guitar-TECHS CC BY 4.0 (clean electric amp-mic, disclosed, not acoustic) replacing rendered C7/G7; harmonium Ds5-C6 and tabla dadra/teen_taal/jhaptaal/rupak/ektaal real loops searched again 2026-12-25, still not found CC0/CC-BY (Freesound 429 limited final queries), assembled tabla loops retained disclosed.",
+  "jugaad_v5": "Harmonium Ds5-C6 pitch-shifted +12st from real octave below (rubberband), disclosed, NOT original. Tabla jhaptaal/rupak/ektaal loops ASSEMBLED from real bols, disclosed, NOT continuous recordings."
+ },
+ "v3_records": [
+  {
+   "file": "extra/tanpura_C_pa_sa.ogg",
+   "freesound_id": 155272,
+   "title": "Acoustic Tanpura 10",
+   "author": "sankalp",
+   "source_url": "https://freesound.org/people/sankalp/sounds/155272/",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); segment 6-34s, pitch-shifted +2 semitones (Sa ~233Hz A#3 -> C4) with rubberband, 24s seamless crossfaded loop (2s), loudness approx -16 dBFS RMS, OGG q6 44.1kHz stereo. REAL recording, transposed - disclosed.",
+   "kind": "tanpura"
   },
-  "extra": {
-    "folder": "extra",
-    "files": [
-      "metronome_accent.wav",
-      "metronome_click.wav",
-      "tanpura_C_pa_sa.ogg"
-    ],
-    "credits": "extra/CREDITS.txt",
-    "tanpura": {
-      "file": "extra/tanpura_C_pa_sa.ogg",
-      "duration_sec": 24.0,
-      "bytes": 208334,
-      "tuning": "Sa=C4, Pa=G3, low Sa=C3, Pa-Sa-Sa-lowSa pattern",
-      "origin": "Synthesized for TactileBand (harmonic pluck model, python/numpy), NOT a real tanpura recording. No third-party sample used; free to use with app. Safe real alternative: Sankalp Gulati Freesound 155272 CC BY 4.0 (login download)."
-    },
-    "audio_count": 3
+  {
+   "file": "extra/tanpura_C_ma_sa.ogg",
+   "freesound_id": 155274,
+   "title": "Acoustic Tanpura 12",
+   "author": "sankalp",
+   "source_url": "https://freesound.org/people/sankalp/sounds/155274/",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); segment 6-34s, pitch-shifted +2 semitones (Sa ~233Hz A#3 -> C4) with rubberband, 24s seamless crossfaded loop (2s), loudness approx -16 dBFS RMS, OGG q6 44.1kHz stereo. REAL recording, transposed - disclosed.",
+   "kind": "tanpura"
   },
-  "gaps": [
-    "Guitar chords rendered from real single notes, not separate strum recordings",
-    "Tabla taal loops assembled from CC0 bols, disclosed, plus 1 real CC0 generic loop"
-  ]
+  {
+   "file": "harmonium/harmonium_C2.ogg",
+   "freesound_id": 523871,
+   "title": "Harmonium-C2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523871/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_Cs2.ogg",
+   "freesound_id": 523859,
+   "title": "Harmonium-C#2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523859/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_D2.ogg",
+   "freesound_id": 523865,
+   "title": "Harmonium-D2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523865/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_Ds2.ogg",
+   "freesound_id": 523875,
+   "title": "Harmonium-D#2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523875/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_E2.ogg",
+   "freesound_id": 523869,
+   "title": "Harmonium-E2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523869/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_F2.ogg",
+   "freesound_id": 523883,
+   "title": "Harmonium-F2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523883/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_Fs2.ogg",
+   "freesound_id": 523868,
+   "title": "Harmonium-F#2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523868/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_G2.ogg",
+   "freesound_id": 523889,
+   "title": "Harmonium-G2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523889/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_Gs2.ogg",
+   "freesound_id": 523884,
+   "title": "Harmonium-G#2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523884/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_A2.ogg",
+   "freesound_id": 523851,
+   "title": "Harmonium-A2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523851/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_As2.ogg",
+   "freesound_id": 523854,
+   "title": "Harmonium-A#2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523854/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_B2.ogg",
+   "freesound_id": 523856,
+   "title": "Harmonium-B2",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523856/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_Fs4.ogg",
+   "freesound_id": 523862,
+   "title": "Harmonium-F#4",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523862/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "harmonium/harmonium_D5.ogg",
+   "freesound_id": 523864,
+   "title": "Harmonium-D5",
+   "author": "cabled_mess",
+   "source_url": "https://freesound.org/people/cabled_mess/sounds/523864/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 12s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "harmonium"
+  },
+  {
+   "file": "guitar/guitar_chord_C.ogg",
+   "freesound_id": 8468,
+   "title": "C_full.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8468/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_D.ogg",
+   "freesound_id": 8476,
+   "title": "D_full_OK.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8476/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_E.ogg",
+   "freesound_id": 8489,
+   "title": "E_full.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8489/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_G.ogg",
+   "freesound_id": 8499,
+   "title": "G_full.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8499/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_A.ogg",
+   "freesound_id": 8449,
+   "title": "A_full.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8449/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Am.ogg",
+   "freesound_id": 8455,
+   "title": "Amin_full.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8455/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Bm.ogg",
+   "freesound_id": 8461,
+   "title": "Bmin--(Mid-G).wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8461/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Dm.ogg",
+   "freesound_id": 8482,
+   "title": "Dmin_full_OK.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8482/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Em.ogg",
+   "freesound_id": 8492,
+   "title": "Emin_full.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8492/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_A7.ogg",
+   "freesound_id": 8551,
+   "title": "A7th.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8551/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_D7.ogg",
+   "freesound_id": 8561,
+   "title": "D7th.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8561/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_E7.ogg",
+   "freesound_id": 8566,
+   "title": "E7th.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8566/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_F.ogg",
+   "freesound_id": 47854,
+   "title": "F_Maj.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47854/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_B.ogg",
+   "freesound_id": 47847,
+   "title": "B_Maj.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47847/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Gm.ogg",
+   "freesound_id": 47868,
+   "title": "G_min.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47868/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Fm.ogg",
+   "freesound_id": 47866,
+   "title": "F_min.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47866/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Cm.ogg",
+   "freesound_id": 47861,
+   "title": "C_min.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47861/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Fsm.ogg",
+   "freesound_id": 47865,
+   "title": "F#_min.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47865/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Csm.ogg",
+   "freesound_id": 47860,
+   "title": "C#_min.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47860/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Gsm.ogg",
+   "freesound_id": 47867,
+   "title": "G#_min.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47867/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Bb.ogg",
+   "freesound_id": 47845,
+   "title": "A#_Maj.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47845/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_chord_Eb.ogg",
+   "freesound_id": 47850,
+   "title": "D#_Maj.wav",
+   "author": "godlesswonder",
+   "source_url": "https://freesound.org/people/godlesswonder/sounds/47850/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 5s, 2ms fade-in/50ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar"
+  },
+  {
+   "file": "guitar/guitar_mute_chug.ogg",
+   "freesound_id": 8594,
+   "title": "Strum mute down.wav",
+   "author": "SpeedY",
+   "source_url": "https://freesound.org/people/SpeedY/sounds/8594/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview (original login/OAuth-gated); leading silence trimmed (<2ms kept), capped 1.2s, 2ms fade-in/30ms fade-out, peak normalised -1.5dBFS, OGG q6 44.1kHz mono. REAL recording, no pitch change.",
+   "kind": "guitar_mute"
+  },
+  {
+   "file": "tabla/tabla_taal_keherwa_real_bayan.wav",
+   "freesound_id": 151176,
+   "title": "Tabla Rhythm Bayan Tala Kherwa.wav",
+   "author": "afleetingspeck",
+   "source_url": "https://freesound.org/people/afleetingspeck/sounds/151176/",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "edits": "HQ OGG preview; leading silence trimmed (<2ms kept), 1ms fade-in/8ms fade-out, peak normalised -1.5dBFS, WAV PCM16 44.1kHz mono. Real bayan-only keherwa performance (uploader description), NOT full theka - assembled keherwa loop retained separately.",
+   "kind": "tabla"
+  }
+ ],
+ "leading_silence_sec_new_files": {
+  "extra/tanpura_C_pa_sa.ogg": 0.0,
+  "extra/tanpura_C_ma_sa.ogg": 0.0,
+  "harmonium/harmonium_C2.ogg": 0.0,
+  "harmonium/harmonium_Cs2.ogg": 0.0,
+  "harmonium/harmonium_D2.ogg": 0.0,
+  "harmonium/harmonium_Ds2.ogg": 0.0,
+  "harmonium/harmonium_E2.ogg": 0.0,
+  "harmonium/harmonium_F2.ogg": 0.0,
+  "harmonium/harmonium_Fs2.ogg": 0.0,
+  "harmonium/harmonium_G2.ogg": 0.0,
+  "harmonium/harmonium_Gs2.ogg": 0.0,
+  "harmonium/harmonium_A2.ogg": 0.0,
+  "harmonium/harmonium_As2.ogg": 0.0,
+  "harmonium/harmonium_B2.ogg": 0.0,
+  "harmonium/harmonium_Fs4.ogg": 0.0,
+  "harmonium/harmonium_D5.ogg": 0.0,
+  "guitar/guitar_chord_C.ogg": 0.0,
+  "guitar/guitar_chord_D.ogg": 0.0,
+  "guitar/guitar_chord_E.ogg": 0.0,
+  "guitar/guitar_chord_G.ogg": 0.0,
+  "guitar/guitar_chord_A.ogg": 0.0,
+  "guitar/guitar_chord_Am.ogg": 0.0,
+  "guitar/guitar_chord_Bm.ogg": 0.0,
+  "guitar/guitar_chord_Dm.ogg": 0.0,
+  "guitar/guitar_chord_Em.ogg": 0.0,
+  "guitar/guitar_chord_A7.ogg": 0.0,
+  "guitar/guitar_chord_D7.ogg": 0.0,
+  "guitar/guitar_chord_E7.ogg": 0.0,
+  "guitar/guitar_chord_F.ogg": 0.0,
+  "guitar/guitar_chord_B.ogg": 0.0,
+  "guitar/guitar_chord_Gm.ogg": 0.0,
+  "guitar/guitar_chord_Fm.ogg": 0.0,
+  "guitar/guitar_chord_Cm.ogg": 0.0,
+  "guitar/guitar_chord_Fsm.ogg": 0.0,
+  "guitar/guitar_chord_Csm.ogg": 0.0,
+  "guitar/guitar_chord_Gsm.ogg": 0.0,
+  "guitar/guitar_chord_Bb.ogg": 0.0,
+  "guitar/guitar_chord_Eb.ogg": 0.0,
+  "guitar/guitar_mute_chug.ogg": 0.0,
+  "tabla/tabla_taal_keherwa_real_bayan.wav": 0.0
+ },
+ "audio_file_count": 437,
+ "total_bytes": 36951512,
+ "files": [
+  {
+   "path": "extra/metronome_accent.wav",
+   "bytes": 7136,
+   "sha256": "71dfd7caec347e18187a02a6fc5d0425415498330cad43f3a49114a50c5ec7fa"
+  },
+  {
+   "path": "extra/metronome_click.wav",
+   "bytes": 7136,
+   "sha256": "a37b4e1cc6b91826b4d5a8a33527dffaa58b95d4a851fc96004122d82109a9ed"
+  },
+  {
+   "path": "extra/reverb_room_ir.wav",
+   "bytes": 317564,
+   "sha256": "31c95502b09d3ccf98e51db9b7ee5b87c681d71646cbf32a3ac368a5d218af4d"
+  },
+  {
+   "path": "extra/tanpura_C_ma_sa.ogg",
+   "bytes": 717167,
+   "sha256": "bb0b1f83a00ec99a9316df4192c9701be94bcfb5120249631df767288508985c"
+  },
+  {
+   "path": "extra/tanpura_C_pa_sa.ogg",
+   "bytes": 721584,
+   "sha256": "42b548abf71702d2bdd8ea5bd727d6e81d855f06a8c055ea9233baf5284618c4"
+  },
+  {
+   "path": "extra/tanpura_C_pa_sa_synth.ogg",
+   "bytes": 208334,
+   "sha256": "4866269175e7350b42ba8861ef99efafad93b7066506deb7dca606e868ac1061"
+  },
+  {
+   "path": "guitar/guitar_A2.ogg",
+   "bytes": 32617,
+   "sha256": "3b3d750c9d25b3b15c18c2cf15b3ec7cef0129f4ad10a39940f112df394afb97"
+  },
+  {
+   "path": "guitar/guitar_A3.ogg",
+   "bytes": 20512,
+   "sha256": "a2102f60c4b175d09d2df248aba33e60a076c8ead8803b41feb5cf507f467252"
+  },
+  {
+   "path": "guitar/guitar_A4.ogg",
+   "bytes": 21540,
+   "sha256": "d99e86fed2f7b35ef9650c1e3db1faf83295df15c675bfdd96caa97f81425930"
+  },
+  {
+   "path": "guitar/guitar_As2.ogg",
+   "bytes": 31219,
+   "sha256": "394cb2c4ca34ed6e368bbf27f9f1a87b4a6e7703d1c4ce5d9f78f1bc79ba36ae"
+  },
+  {
+   "path": "guitar/guitar_As3.ogg",
+   "bytes": 20809,
+   "sha256": "bdf47462829e29dbe0c89c3c0d71fbf03b6685a2a5d0424dece316ddf966464b"
+  },
+  {
+   "path": "guitar/guitar_As4.ogg",
+   "bytes": 20914,
+   "sha256": "7345e787f37c73879910a659805b119f332f2f9b3237cff0a2d44798b264583f"
+  },
+  {
+   "path": "guitar/guitar_B2.ogg",
+   "bytes": 31735,
+   "sha256": "6df4e163179c0a79bbf97b457a05b78ee8e123a19633b222d99560e98e2b732d"
+  },
+  {
+   "path": "guitar/guitar_B3.ogg",
+   "bytes": 26062,
+   "sha256": "8c166a39ce2d73279777bea8787ecb6521b843763a1b897ba98b3a4a1252e499"
+  },
+  {
+   "path": "guitar/guitar_B4.ogg",
+   "bytes": 19616,
+   "sha256": "3d386727ce6fefff01362abeeebac2be6e41bd2474cf0427544305081615a986"
+  },
+  {
+   "path": "guitar/guitar_C3.ogg",
+   "bytes": 34647,
+   "sha256": "9936fd61f5a9381b6f8099deee9ff0c320151fac9ec19c9d2a69a86d9ac7e5bc"
+  },
+  {
+   "path": "guitar/guitar_C4.ogg",
+   "bytes": 17859,
+   "sha256": "01a9dbf8ad414a682b323a7e77608f5201065d8d0fc00199be567a7ff8691c44"
+  },
+  {
+   "path": "guitar/guitar_C5.ogg",
+   "bytes": 18207,
+   "sha256": "f659ddf3cb988a27a9fb7d93b491407b61f3f35f37b8bec58fc93a09ead57cb3"
+  },
+  {
+   "path": "guitar/guitar_Cs3.ogg",
+   "bytes": 28380,
+   "sha256": "5ee4f06227242c240df8b93c13ff313738fa8c38dbbdae3fa163dc10fb7c475e"
+  },
+  {
+   "path": "guitar/guitar_Cs4.ogg",
+   "bytes": 20857,
+   "sha256": "85ad7e8e91ce35e92f95e58ac1f7a56fb97681708445016b370d4e77c1fc9cca"
+  },
+  {
+   "path": "guitar/guitar_Cs5.ogg",
+   "bytes": 18737,
+   "sha256": "e306ef56237dc6473b1735e19b204d70d4d4eacc40504bce985d68d23da3172b"
+  },
+  {
+   "path": "guitar/guitar_D2.ogg",
+   "bytes": 19638,
+   "sha256": "2c7c5e0b42a119a6f7d742d7d7483f0e5282e3dc78d6d0f7ddc5d576814766c6"
+  },
+  {
+   "path": "guitar/guitar_D3.ogg",
+   "bytes": 26771,
+   "sha256": "d2c9fab99efb8e45b98f89e623519153b57ebda4ccfaa7def6db0f6a2223f971"
+  },
+  {
+   "path": "guitar/guitar_D4.ogg",
+   "bytes": 16943,
+   "sha256": "f56275fb214862e555de2acd4b2948da66c29cd9e9bca52ffd892e43040e8e5d"
+  },
+  {
+   "path": "guitar/guitar_D5.ogg",
+   "bytes": 18327,
+   "sha256": "2cbd5b0d9a278567e59becfe11c3ebf6ccffe9dce90dbe7d0dc8a1e7a86c7983"
+  },
+  {
+   "path": "guitar/guitar_Ds2.ogg",
+   "bytes": 20780,
+   "sha256": "548697a1c3ec80550431104cd22f94361fea3f496bd6998d9a94562a940b8535"
+  },
+  {
+   "path": "guitar/guitar_Ds3.ogg",
+   "bytes": 25881,
+   "sha256": "45db28740ce1aba6e749680554c3e92e7567214b54ed47ed6ed28bb9c75ecea8"
+  },
+  {
+   "path": "guitar/guitar_Ds4.ogg",
+   "bytes": 23791,
+   "sha256": "e92db98bbb0968a5a99f6ae42f23b1595a6b0b81d42327cf8e5f349e0fa02203"
+  },
+  {
+   "path": "guitar/guitar_E2.ogg",
+   "bytes": 22273,
+   "sha256": "48b90571675f0e7764a9f1e6eb76ddcf8664c39862a75afce8aa2f5e08f0bc2e"
+  },
+  {
+   "path": "guitar/guitar_E3.ogg",
+   "bytes": 26571,
+   "sha256": "add80268384f0a6c5606e18220009fe1cebd10dfb943bcf99c287bc713a039f8"
+  },
+  {
+   "path": "guitar/guitar_E4.ogg",
+   "bytes": 23849,
+   "sha256": "471ba9b7d0df1f65544ccf2d78c374bc57a7fbf10342c99c6f62f060560445fb"
+  },
+  {
+   "path": "guitar/guitar_F2.ogg",
+   "bytes": 22217,
+   "sha256": "907811d3858492279aae550940808c454775dcfcb4577313404f63bec495ba5f"
+  },
+  {
+   "path": "guitar/guitar_F3.ogg",
+   "bytes": 31679,
+   "sha256": "a951a34e5063f91a0477206ce068bbde1503ed39ab8f86f7fcc014a9b6704e63"
+  },
+  {
+   "path": "guitar/guitar_F4.ogg",
+   "bytes": 25566,
+   "sha256": "4c056c06c5b9861d49a6336a26c0726bcd95abd72ed661b4d802b4d4eb8b9790"
+  },
+  {
+   "path": "guitar/guitar_Fs2.ogg",
+   "bytes": 23468,
+   "sha256": "30df1c44377310c97fa747cee2bb8d5fb6c8f712f1ce0a3ca84b23c2ac8463a0"
+  },
+  {
+   "path": "guitar/guitar_Fs3.ogg",
+   "bytes": 26224,
+   "sha256": "154f4fe6b024e54dda5385db38f9b767327bd5f4f39bd46e91c1f133c38a7baf"
+  },
+  {
+   "path": "guitar/guitar_Fs4.ogg",
+   "bytes": 25249,
+   "sha256": "dd0b94d24c875405afeed894eaff299bd68c815943a9fc7d6f9498f6fc292bb7"
+  },
+  {
+   "path": "guitar/guitar_G2.ogg",
+   "bytes": 26728,
+   "sha256": "4b1a35db2e75e2e68d2a31a5e9b3fb79ef50108572555001b66bad9d6fa9ca7b"
+  },
+  {
+   "path": "guitar/guitar_G3.ogg",
+   "bytes": 24940,
+   "sha256": "cbada0469602b2e07ebc92ecc7c5ec555a393460291c15c8173d804dd7b8cef1"
+  },
+  {
+   "path": "guitar/guitar_G4.ogg",
+   "bytes": 21274,
+   "sha256": "15b926062a14249ca13ad80e923280a0c8ac8099f6ac68bc8d0bbeacdb9244a6"
+  },
+  {
+   "path": "guitar/guitar_Gs2.ogg",
+   "bytes": 25082,
+   "sha256": "c124393fa9568c0a50939c9fad7ad79b5a1d40841551d202cd9520afec30e80b"
+  },
+  {
+   "path": "guitar/guitar_Gs3.ogg",
+   "bytes": 21847,
+   "sha256": "48caf50cdc7b5d942d5e5d3c3e3b705e71425e873f1bc48627ba70e6352682f6"
+  },
+  {
+   "path": "guitar/guitar_Gs4.ogg",
+   "bytes": 22502,
+   "sha256": "0ea0127ef31c9e5e6360f54f3e141b013d4415a1e81ef87cb724228292fdffbd"
+  },
+  {
+   "path": "guitar/guitar_chord_A.ogg",
+   "bytes": 47908,
+   "sha256": "e111f06d94db010a668656f61bc93374539375c37499ffd0306cf06629c89577"
+  },
+  {
+   "path": "guitar/guitar_chord_A7.ogg",
+   "bytes": 50437,
+   "sha256": "daf14d5e2cabe36aefeaef19bbd1a77f6c6b2ffde4164de8e97d9f0850b0ea22"
+  },
+  {
+   "path": "guitar/guitar_chord_Am.ogg",
+   "bytes": 46811,
+   "sha256": "0702d7c59eda4aedbd811389d647d1ea93b1f98181871288ad3d968ecbecc0d0"
+  },
+  {
+   "path": "guitar/guitar_chord_B.ogg",
+   "bytes": 50677,
+   "sha256": "97d391c48f01ead890c56dccda8831116977bfee76574e53dd1fd4b2fca1f70e"
+  },
+  {
+   "path": "guitar/guitar_chord_Bb.ogg",
+   "bytes": 51216,
+   "sha256": "858c56b6b76b90cadcc97b9f9701067482ca0687ae7b22bfd6ecc5237b1fc70c"
+  },
+  {
+   "path": "guitar/guitar_chord_Bdim.ogg",
+   "bytes": 41978,
+   "sha256": "dccac6d0a17221c4887549007e95feacb7ff76d1deb2020cb036db4cc3e8c0cf"
+  },
+  {
+   "path": "guitar/guitar_chord_Bm.ogg",
+   "bytes": 38616,
+   "sha256": "76acdeafaf477dafa19e22c3a7b0cbf71d0d37d30b932a6748eac6d56d079233"
+  },
+  {
+   "path": "guitar/guitar_chord_C.ogg",
+   "bytes": 45135,
+   "sha256": "8e9da9d7ca65e405fe25c6899c5150ccdf10d517900c159b629e7d38a606780e"
+  },
+  {
+   "path": "guitar/guitar_chord_C7.ogg",
+   "bytes": 43576,
+   "sha256": "403ccc2f62b86914152b45bae117cc58fd6aa94ef0d0142ca83eea7a7f7956da"
+  },
+  {
+   "path": "guitar/guitar_chord_Cm.ogg",
+   "bytes": 51337,
+   "sha256": "8bf3c43d10d4f64a5fd651cf7db2d3b40880e096ecf02154537fe010d76a105d"
+  },
+  {
+   "path": "guitar/guitar_chord_Csm.ogg",
+   "bytes": 52168,
+   "sha256": "22aee8399c8002c15b13bd19df6c9b90e72b87b83564e3dc10c424248a61ba07"
+  },
+  {
+   "path": "guitar/guitar_chord_D.ogg",
+   "bytes": 47411,
+   "sha256": "84d0bb55c31d7f3af492a093e0d1661e3c17fdb038fd2d8357eb52a0d8ca810f"
+  },
+  {
+   "path": "guitar/guitar_chord_D7.ogg",
+   "bytes": 48003,
+   "sha256": "93ab6354d9720745afcd888627e2c98f73b1e35ddf3ee54b91b6c8f619b04ade"
+  },
+  {
+   "path": "guitar/guitar_chord_Dm.ogg",
+   "bytes": 46709,
+   "sha256": "0df95b186523dc7f2c9cfed57bc69efccba23812f7e97636bd7e422d56bc14aa"
+  },
+  {
+   "path": "guitar/guitar_chord_E.ogg",
+   "bytes": 46293,
+   "sha256": "e95f3208750cc85e78dadff91a51c6c83bab3e5f04eaff582aa00708c9017619"
+  },
+  {
+   "path": "guitar/guitar_chord_E7.ogg",
+   "bytes": 48099,
+   "sha256": "7dcd88ed60c114251a454c6309796c2c58c4a7a5317a9f3ea7bb77c9b6a2be68"
+  },
+  {
+   "path": "guitar/guitar_chord_Eb.ogg",
+   "bytes": 53170,
+   "sha256": "deffd806fd0fab129fa3f49f8fbf49d268aebd2880a27a4f6e1a4a1605291da4"
+  },
+  {
+   "path": "guitar/guitar_chord_Em.ogg",
+   "bytes": 48498,
+   "sha256": "0def737f054f14a60207c522048e4d8dbb30cf0338f34cf09b521daead004804"
+  },
+  {
+   "path": "guitar/guitar_chord_F.ogg",
+   "bytes": 51121,
+   "sha256": "881c1660754205692c985bd6bd9862bf88f5605fe1ad7152f3c9608372c83926"
+  },
+  {
+   "path": "guitar/guitar_chord_Fm.ogg",
+   "bytes": 50298,
+   "sha256": "f4ae68a397ec1bfeb9c687cd2865a8f7af3c230a30b2bbfe8e9ed139c5cdf6e8"
+  },
+  {
+   "path": "guitar/guitar_chord_Fsm.ogg",
+   "bytes": 51385,
+   "sha256": "c36992b4f5dfc5b665ab2131df17469be61abd6e01522d495dbd7443fa2a5537"
+  },
+  {
+   "path": "guitar/guitar_chord_G.ogg",
+   "bytes": 44956,
+   "sha256": "ba0e510df3badf68d23100a0119b1f5e706c915dff0418e316d0e5be45a8f30c"
+  },
+  {
+   "path": "guitar/guitar_chord_G7.ogg",
+   "bytes": 42484,
+   "sha256": "1b458996397ee9c8e0467fae42ffcacbb3bdbba97a17a6e2e86755a2579c58fb"
+  },
+  {
+   "path": "guitar/guitar_chord_Gm.ogg",
+   "bytes": 51485,
+   "sha256": "47e99c6abb778fdd927535f72750baa8222c990a037e1c80e0443f2229255056"
+  },
+  {
+   "path": "guitar/guitar_chord_Gsm.ogg",
+   "bytes": 50093,
+   "sha256": "03f8c17866a465f486e9a5812dc1a0c911c941f7845ab830baeabd7f435b33a0"
+  },
+  {
+   "path": "guitar/guitar_mute_chug.ogg",
+   "bytes": 13720,
+   "sha256": "4913cb3d5e8015f96e7e687ff078f6fcff3790b81bcbd7ca30d8a9fecd06b48b"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_A7_hard.ogg",
+   "bytes": 33582,
+   "sha256": "60618448c13865f5e63fdefe12f7636012e5d1cdabc5205d0d10305f27f626f2"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_A7_soft.ogg",
+   "bytes": 25585,
+   "sha256": "de0ed76e6d8ce26d639a0e3f05b6e9a998aeef2870dce1fc67336b64d5363c9d"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_A_hard.ogg",
+   "bytes": 33541,
+   "sha256": "286136567c5073f7916928fca82fc3dcdc2cbb97077af612ded69c9de75f3362"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_A_soft.ogg",
+   "bytes": 25120,
+   "sha256": "9464795cb53a1662f644785bdd41b519200c279d823d4caf8a3b8cbc5648ac3a"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Am_hard.ogg",
+   "bytes": 33700,
+   "sha256": "c4b327c32597e36123ad0f9950292be9966abd8a5414912abd3f02b19139ac94"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Am_soft.ogg",
+   "bytes": 24812,
+   "sha256": "bd36d0f0da4023ff5ff954eb62e973c0c2938fde5fc108ce030ea62a54d65ffc"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_B_hard.ogg",
+   "bytes": 35208,
+   "sha256": "8514439d4bbc4f2ba4d7eb3e27ee17621a0dac9c3f9a97300002171be672eef0"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_B_soft.ogg",
+   "bytes": 25834,
+   "sha256": "1a5125c09aa95894ac05e585a5e8f847b3008ef7536372285bfdae72fad5da13"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Bm_hard.ogg",
+   "bytes": 35168,
+   "sha256": "00bbb6a6fdbfd625e0391a6834f824198eb158f70f3523dd6de2b1df2d41f329"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Bm_soft.ogg",
+   "bytes": 25984,
+   "sha256": "43450b31695248945449e4a7802a3d4f01a36f707046b15e188aecbf01018194"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_C7_hard.ogg",
+   "bytes": 37533,
+   "sha256": "eeae209b5b7452e9990d7f0f3cc253a22a6b87d3228031b49d4775987dad054c"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_C7_soft.ogg",
+   "bytes": 26170,
+   "sha256": "1d61d25a999e9b2a1e32ba223b53859cef67d9690eb8e453a8aaa611c34f6094"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_C_hard.ogg",
+   "bytes": 35754,
+   "sha256": "8c22f4adfc279fca55819697c436be6567cfec32a1532ca5dbb827cac7c952b8"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_C_soft.ogg",
+   "bytes": 26310,
+   "sha256": "0bea5122dad48030a44d4a924469872dc0380d81746d53f6e8c2518907560471"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_D7_hard.ogg",
+   "bytes": 33963,
+   "sha256": "4c203067fd5ec08f9b35747e3d58781d9e44e14094ea4bb68ad30e6fcf8678d6"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_D7_soft.ogg",
+   "bytes": 24866,
+   "sha256": "8b3793c64d95eafb3d7b3d7a11c31458d331af49a7040cb1b8e8ea01936cb1bd"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_D_hard.ogg",
+   "bytes": 33353,
+   "sha256": "794ae3a9b5e8c306d7d310f0fc684dd6b6cbe420cdaee9482957a63d3264a464"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_D_soft.ogg",
+   "bytes": 25030,
+   "sha256": "b91c871f50b7e86e1d0d61a0747ae4a41b2e513c72323f71b3ac994d02e48fb1"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Dm_hard.ogg",
+   "bytes": 33642,
+   "sha256": "b6a51782994ac5754a3659f67769bd61538754de44b3f7570fd67f175db64cc4"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Dm_soft.ogg",
+   "bytes": 24812,
+   "sha256": "71ee06fed537256aaaec7d0855e46d9e7f5be6e32fbac3e23773d4cd79e09c6c"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_E7_hard.ogg",
+   "bytes": 34356,
+   "sha256": "1126e4eacb0b4123df0d9ad75a290e515485b19aa64cd5ce206f1fa1dd28cc6d"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_E7_soft.ogg",
+   "bytes": 25201,
+   "sha256": "e524bbe0c34e56e46dcce6cb9edc9b81458eb36bbccc4859b2b7a5eea93ea849"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_E_hard.ogg",
+   "bytes": 33149,
+   "sha256": "f0775ac5fa2bb1ee72d24a773425caeed0f3660f770f93538e3e23c20e6555f9"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_E_soft.ogg",
+   "bytes": 25308,
+   "sha256": "b99af46fd19f29ab391485d321882039e7b7217b023b439132cfb5baa4273dae"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Em_hard.ogg",
+   "bytes": 35187,
+   "sha256": "d0e0feccf1a8fc7be89830620f9aacf371798b408ad892167a32655d27b46e58"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Em_soft.ogg",
+   "bytes": 25264,
+   "sha256": "bbf3fb96ae4a778405b3af924e47689693193b55a1d4ee4b7d49053838acdcf0"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_F_hard.ogg",
+   "bytes": 35478,
+   "sha256": "d7af9f1550ce5a7f6ebe63f2bf08b26e362a9d221332705319602f8df46cb00c"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_F_soft.ogg",
+   "bytes": 25552,
+   "sha256": "963593817b2409fdae3c6e2cada876ec720529583e4c69dc5a43109d8e7d86e5"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_G7_hard.ogg",
+   "bytes": 35574,
+   "sha256": "10cc91990b4f1a1d9dffa2447514ebadb3777717993d215319688569299bdc0e"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_G7_soft.ogg",
+   "bytes": 25742,
+   "sha256": "d224e1b763dd86e6145313444905fc8ff92d7de34c4439adab9b8982dc8f691a"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_G_hard.ogg",
+   "bytes": 35120,
+   "sha256": "6b961948bf0b7375f0403b619200acf8e9cc28668642aecaa36d9c05d50cc37e"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_G_soft.ogg",
+   "bytes": 25296,
+   "sha256": "d5be69afbdfaa3e84db0c4ab8babe37b40c00ec3163eb869585f4bd149194de2"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Gm_hard.ogg",
+   "bytes": 37490,
+   "sha256": "632cfa3f5f9982a4c90b4a5493f22ee663be5e40aa6917ccc97f7e2ac56101e4"
+  },
+  {
+   "path": "guitar/velocity/guitar_chord_Gm_soft.ogg",
+   "bytes": 25622,
+   "sha256": "60d7ff5fbe8e3477c3fdb602daa9f1b17cc691b6f2e8fe32f0282dbd5d19b5a4"
+  },
+  {
+   "path": "harmonium/harmonium_A2.ogg",
+   "bytes": 149682,
+   "sha256": "48f336151ab3533aa0b33d261926d2445f3fb74a954c6245469197a1ed72b18e"
+  },
+  {
+   "path": "harmonium/harmonium_A3.ogg",
+   "bytes": 112514,
+   "sha256": "01e6330ef1fd5a59d122aa659f4c02991455a3b97be33164bb91f1dc6cf9b5c5"
+  },
+  {
+   "path": "harmonium/harmonium_A4.ogg",
+   "bytes": 127943,
+   "sha256": "0d9b6c32c3cbaaf8d332cd2d1f5469263e96ca6058f561ec265fe501ae7a3ea3"
+  },
+  {
+   "path": "harmonium/harmonium_A5.ogg",
+   "bytes": 142021,
+   "sha256": "8f679364700c9b239425ac34725cc42d72425e03c2bdfb4e71850ea477b82260"
+  },
+  {
+   "path": "harmonium/harmonium_As2.ogg",
+   "bytes": 121521,
+   "sha256": "379e5180eb7f958efac6cf29842f51d89a6e7f01451e8a5ef2a0fdaa89b0aab5"
+  },
+  {
+   "path": "harmonium/harmonium_As3.ogg",
+   "bytes": 82482,
+   "sha256": "bd55fa0d11c6d54d34d3b05bb37be874d0fcf50f10a451ac0ecd468647ecefaf"
+  },
+  {
+   "path": "harmonium/harmonium_As4.ogg",
+   "bytes": 115468,
+   "sha256": "2fdad0ed9f4e6b9ad4ce53afca9bc23b4f7b91631e414901d16f981835ab8056"
+  },
+  {
+   "path": "harmonium/harmonium_As5.ogg",
+   "bytes": 116027,
+   "sha256": "0355c236bc87b7b6fd22384d212500d97850acfe72e7897d14d6b08be7972d4a"
+  },
+  {
+   "path": "harmonium/harmonium_B2.ogg",
+   "bytes": 99840,
+   "sha256": "8ce2ced71c3d6b55123bd9b2a0305eb89b98f52185325300f54665471692ae90"
+  },
+  {
+   "path": "harmonium/harmonium_B3.ogg",
+   "bytes": 111823,
+   "sha256": "59e20bff50e67bc78ed75173dd6f3c27d8c85e298fde2678fb88f482a1d0dc0c"
+  },
+  {
+   "path": "harmonium/harmonium_B4.ogg",
+   "bytes": 113298,
+   "sha256": "40ef4a233f5cbe527f3a8ff2b8cec73253b0d3cbc197856c8398a31e7337d950"
+  },
+  {
+   "path": "harmonium/harmonium_B5.ogg",
+   "bytes": 116591,
+   "sha256": "782d827a10b39372db3da6992558896c056af54218f4e231724907542e21455a"
+  },
+  {
+   "path": "harmonium/harmonium_C2.ogg",
+   "bytes": 122451,
+   "sha256": "0976b7344c70d18dea1affb19f5c9f53b2dd59eb6c6a1aca89458bb6c94e39bd"
+  },
+  {
+   "path": "harmonium/harmonium_C3.ogg",
+   "bytes": 145581,
+   "sha256": "c2963f74c17d847f3a260763eb7fdafca63d43a777fecb90c26defc549bdf94d"
+  },
+  {
+   "path": "harmonium/harmonium_C4.ogg",
+   "bytes": 138863,
+   "sha256": "7213cb3e43845bfb269e394bda0495e1f22df2cdbb0879f16bea424ae2f75f28"
+  },
+  {
+   "path": "harmonium/harmonium_C5.ogg",
+   "bytes": 106109,
+   "sha256": "bc5e45b1d2a35dc319764e4b6b448c0ebc0d1482d7b4f74a288fdaef6e03901f"
+  },
+  {
+   "path": "harmonium/harmonium_C6.ogg",
+   "bytes": 109548,
+   "sha256": "38631d064c63a356ac59be6d34defbccc81f337388e952236d7db87495fc18b2"
+  },
+  {
+   "path": "harmonium/harmonium_Cs2.ogg",
+   "bytes": 131014,
+   "sha256": "3ecfe43c0c07dccb65d7c074384c0a2d248642d4c43b3f44a5034730e4472775"
+  },
+  {
+   "path": "harmonium/harmonium_Cs3.ogg",
+   "bytes": 104627,
+   "sha256": "0804c2d3a1a413f677e2f3905d6e2ca150756811f06d5f187b26cf48dfea9542"
+  },
+  {
+   "path": "harmonium/harmonium_Cs4.ogg",
+   "bytes": 126591,
+   "sha256": "a21a35387c537cf4edb9896d0bb81e6757bf1cd705f2f206d4229e1334464b0d"
+  },
+  {
+   "path": "harmonium/harmonium_Cs5.ogg",
+   "bytes": 111790,
+   "sha256": "5eb86a7435e017694581ee4fa98ee7fb1b03dc65e6d8773789fa136b6ac59f0a"
+  },
+  {
+   "path": "harmonium/harmonium_D2.ogg",
+   "bytes": 103692,
+   "sha256": "0632fe5df5a6d00de2cbb4bb0bf762e4fa6d79f90cb70ffb2a51a3bdd540fcce"
+  },
+  {
+   "path": "harmonium/harmonium_D3.ogg",
+   "bytes": 94315,
+   "sha256": "73c372b1dd3f00ae4f407941abc46917b8eea8f4a2d746978aa914fdfe0a15bb"
+  },
+  {
+   "path": "harmonium/harmonium_D4.ogg",
+   "bytes": 137698,
+   "sha256": "1c90cc0095359e2893d2c6451307c9f0013b435638630e53a45ba60dda088f76"
+  },
+  {
+   "path": "harmonium/harmonium_D5.ogg",
+   "bytes": 126659,
+   "sha256": "36d92d91b6882435e9e09c1b758e71d9d35f73f0f6746d7cdcac2b0eff512789"
+  },
+  {
+   "path": "harmonium/harmonium_Ds2.ogg",
+   "bytes": 103585,
+   "sha256": "7cb983c0e8125d006677f58bf1207b355298037092911a77228522faf56ea154"
+  },
+  {
+   "path": "harmonium/harmonium_Ds3.ogg",
+   "bytes": 110794,
+   "sha256": "4d5562453fcce3631ddbeb8ba569a3dd6454e28d099efaadcf5796460944537f"
+  },
+  {
+   "path": "harmonium/harmonium_Ds4.ogg",
+   "bytes": 136192,
+   "sha256": "3b345b020da5cb99962ae539410756cb89df1a5d007d049a2edbe1e9c0ae2267"
+  },
+  {
+   "path": "harmonium/harmonium_Ds5.ogg",
+   "bytes": 155789,
+   "sha256": "e5498ba88f15b0944f7ebb58f2c18523a1047cf37758cc0e678ad3e781dfb252"
+  },
+  {
+   "path": "harmonium/harmonium_E2.ogg",
+   "bytes": 128610,
+   "sha256": "4db337068050ade4c0d594d0f765edb4226445549b5bcf634041c736730c04d4"
+  },
+  {
+   "path": "harmonium/harmonium_E3.ogg",
+   "bytes": 101936,
+   "sha256": "53de0e469c6a463ff02c446cf7095f51d20fe410643c3e4adfa472a12b248ede"
+  },
+  {
+   "path": "harmonium/harmonium_E4.ogg",
+   "bytes": 130439,
+   "sha256": "d0f90388f79ce3bc32747d21d3e6601dd7dd8c7b0cfac5d1b676631bab41d984"
+  },
+  {
+   "path": "harmonium/harmonium_E5.ogg",
+   "bytes": 144636,
+   "sha256": "f2de4c0271a60bfc28bb9e73f6f319b72c2a3a5e5e8eaf1f32bf98d3b0c69d17"
+  },
+  {
+   "path": "harmonium/harmonium_F2.ogg",
+   "bytes": 125802,
+   "sha256": "ba0685f520eb3149ff95b900d7a0e2abe4ebf55dcae845c8c0899cbd394a27ea"
+  },
+  {
+   "path": "harmonium/harmonium_F3.ogg",
+   "bytes": 97390,
+   "sha256": "c9f725e50f9d77903a45628d6d831e6158d37cb2d64918a4d792120704203e09"
+  },
+  {
+   "path": "harmonium/harmonium_F4.ogg",
+   "bytes": 149453,
+   "sha256": "0b3b19da0ffe424f34cbe4a0ffcddf07464b52a1a5b95a6303db175c6c971234"
+  },
+  {
+   "path": "harmonium/harmonium_F5.ogg",
+   "bytes": 168650,
+   "sha256": "2cd1d7eca5b2b9ae270047e94726f7e66cbc993ddf24d972c5d532dabbd28623"
+  },
+  {
+   "path": "harmonium/harmonium_Fs2.ogg",
+   "bytes": 117958,
+   "sha256": "616750d6824c063f610a25a86fc55fcfd30259edb62cc029211bb9faa5c7c5d9"
+  },
+  {
+   "path": "harmonium/harmonium_Fs3.ogg",
+   "bytes": 119192,
+   "sha256": "076bc84c5bff734926ef83571f01d81622867abc751fe6f8e09c0167b1e490bc"
+  },
+  {
+   "path": "harmonium/harmonium_Fs4.ogg",
+   "bytes": 138546,
+   "sha256": "814429c8ab4296d0540ed677aba418e55e49bc6e6b44c1aab520b0f1d6ce5a5c"
+  },
+  {
+   "path": "harmonium/harmonium_Fs5.ogg",
+   "bytes": 159707,
+   "sha256": "6d48d41639b749e6df8c3a511bb5d33d62fec92c82e493bd9b1f5c98e6a41d7a"
+  },
+  {
+   "path": "harmonium/harmonium_G2.ogg",
+   "bytes": 119568,
+   "sha256": "57f14be29e4ebf63a343db9475a23fd81b8dba2881f48b118fe03da93b34c90f"
+  },
+  {
+   "path": "harmonium/harmonium_G3.ogg",
+   "bytes": 125190,
+   "sha256": "5e4d92317603dff48e25fb543152466b946cd4541b8287371262b5301bdfb5c0"
+  },
+  {
+   "path": "harmonium/harmonium_G4.ogg",
+   "bytes": 126314,
+   "sha256": "ee430d907cd64b1276e4a1d597c43f5cce7e778005943dc8a87918c028da70a8"
+  },
+  {
+   "path": "harmonium/harmonium_G5.ogg",
+   "bytes": 146228,
+   "sha256": "5c1066055efcdab7e02abf65e5378830df41d91555f4fa94c25a09b17621fbf2"
+  },
+  {
+   "path": "harmonium/harmonium_Gs2.ogg",
+   "bytes": 106366,
+   "sha256": "328b8700e2561e71dcfcce8baebfacb97cfc2276d8aaecd92e085f09907974af"
+  },
+  {
+   "path": "harmonium/harmonium_Gs3.ogg",
+   "bytes": 129575,
+   "sha256": "0b3f18d11e61cb5744f75a65b4b3a293bdeae4b03ba01fba7306dd9b9e9cbb7b"
+  },
+  {
+   "path": "harmonium/harmonium_Gs4.ogg",
+   "bytes": 94369,
+   "sha256": "b2046160f0853af6271566d48366601063de145be0828263126b082b80673ed3"
+  },
+  {
+   "path": "harmonium/harmonium_Gs5.ogg",
+   "bytes": 104411,
+   "sha256": "086a77cd36f977d88b1db843d05dbbbc5c4b6fcbb656df16c0fb732915077903"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_A2_loop.ogg",
+   "bytes": 43833,
+   "sha256": "656284a732fab4f8769923aaa9d81a67ff45e737d52730e42a1c0120f4d4f6fb"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_A3_loop.ogg",
+   "bytes": 63933,
+   "sha256": "37299c2c7f4dd39fd44198161d307d79f07e20c0d20d756241ec54c6cca5e5dd"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_A4_loop.ogg",
+   "bytes": 65777,
+   "sha256": "bcf471773e4a1c1224530e508f970a1e74cd50c4475f46d7c6ac00ee4323d880"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_A5_loop.ogg",
+   "bytes": 74110,
+   "sha256": "1668cf35ff5bfbb71d86e8dd3c552a4521babfa091d5585dab3a1ed3c1175d27"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_As2_loop.ogg",
+   "bytes": 43470,
+   "sha256": "4a0a652bd9f36ab83bad7dba7788e636b58e57c6d458dc278f0b5a4e72ab20d7"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_As3_loop.ogg",
+   "bytes": 60901,
+   "sha256": "bebfe107cfa6cec5adccedb7c5ebda9b302a9127484173992d72b3b0203fd738"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_As4_loop.ogg",
+   "bytes": 69432,
+   "sha256": "7e457256261ff0ff33904f9bf9dd9ebe3f0f4de74658c511cf7e7991d7607674"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_As5_loop.ogg",
+   "bytes": 70830,
+   "sha256": "bfd9f4b72b71ce21fa7d07e1386b00471a9552ac1900d1b3853968c940d1f580"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_B2_loop.ogg",
+   "bytes": 39641,
+   "sha256": "ee797576c487141138c7869f76724aa4a1bd1021a8d1cab8c87a911679ebca01"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_B3_loop.ogg",
+   "bytes": 63505,
+   "sha256": "8f859f5837bde040daed889fbc1a432263a3d4e22ffc3b6bca2aaa18974daca6"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_B4_loop.ogg",
+   "bytes": 65596,
+   "sha256": "d66f2ad6e4c4a42187fafd3af592de4e6dfbaaa1d8cb8cc3e32fded7ab0a6f2c"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_B5_loop.ogg",
+   "bytes": 68165,
+   "sha256": "f32040408994ada50503daaab958c1ac4dec292bf2e79a25180f77d7e1489fe4"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_C2_loop.ogg",
+   "bytes": 37253,
+   "sha256": "f282daaac0c42955b91e83bcb1eeeccd3714bceff3ddb3fa917756e5c714963f"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_C3_loop.ogg",
+   "bytes": 62785,
+   "sha256": "49d0a9083fcd320551d38639ccd335f62b893856e6835231776bc8b8cb647aa2"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_C4_loop.ogg",
+   "bytes": 65301,
+   "sha256": "ac201def0113485a81723702ca7ced81b2653e24051321e6ae714a2dd6fbb1e5"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_C5_loop.ogg",
+   "bytes": 65826,
+   "sha256": "c3efaa8777c14dc5f47e265a441e7146cb919b03c247f7ecfe9cd82595e358db"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_C6_loop.ogg",
+   "bytes": 68275,
+   "sha256": "c01eacbb55210a9e7e048c3f0f35dfe05ff3284a385c03a5e5c2455d175b480f"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Cs2_loop.ogg",
+   "bytes": 39162,
+   "sha256": "d5900c6759480bc1fc5e4d24d293e860e67fa9f505caa584c5818759831559ec"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Cs3_loop.ogg",
+   "bytes": 67548,
+   "sha256": "bb2035143655052d9025d14ee62ca295d6674e0baab08113ac7052fc1b51c1aa"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Cs4_loop.ogg",
+   "bytes": 67380,
+   "sha256": "8df642c44757fb1eb30c5935b0ae990299609941de49ad86dab9c30fb0d6d09c"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Cs5_loop.ogg",
+   "bytes": 66079,
+   "sha256": "5ec95dbf93c9773f9dfa57ddf0dae8ddb3327e5735909e8529cb619745bcffe2"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_D2_loop.ogg",
+   "bytes": 40437,
+   "sha256": "382c2bc0a295f2678a22f919b258984e43d5dcf7977218d31b5c0c114ffa3c80"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_D3_loop.ogg",
+   "bytes": 65700,
+   "sha256": "8e5cf566c08d5aa6c16f3a78993673de510980efe81c4d811bf1b7fc2b39050c"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_D4_loop.ogg",
+   "bytes": 68606,
+   "sha256": "e58b51ccac97fdd79d0bb64ef95b1d37738f325afc43b3baac13d3eed52bfb92"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_D5_loop.ogg",
+   "bytes": 39605,
+   "sha256": "220ed559d87d55332aa9fa428f1ea24facd30fc999c470edef04a9dffaeee82e"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Ds2_loop.ogg",
+   "bytes": 41057,
+   "sha256": "cb881cbbc615a858552df5c93a6361be208cda188c91f395221deb4fbd450bef"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Ds3_loop.ogg",
+   "bytes": 64451,
+   "sha256": "b347914bc6c8db3379a9c4593b118eeee5e7a50eb2c8a6e5740f07341bc51a17"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Ds4_loop.ogg",
+   "bytes": 68884,
+   "sha256": "5746e560e4d6ac47b277e1c516b317d51a3d1055df881cf219396f53c72534ba"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Ds5_loop.ogg",
+   "bytes": 78292,
+   "sha256": "3bed08bb2e70930e95c2d349c2d6e549b14fa0aa733bf05ccbb604825962f137"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_E2_loop.ogg",
+   "bytes": 51363,
+   "sha256": "9124cf3f0047140d3c01ed8e8a65d483581135a18afb1f07832a403706c399bf"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_E3_loop.ogg",
+   "bytes": 67760,
+   "sha256": "98d64e008cbcccde8159f0d428b7bfa9027acda29648f91a450def79240be184"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_E4_loop.ogg",
+   "bytes": 68835,
+   "sha256": "4a1e3d6d3258938ec650723e9c461c82ced7fe359131e6e832ab88528a633a90"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_E5_loop.ogg",
+   "bytes": 76660,
+   "sha256": "b7366fabfc3700ba36ed76fddb7ed805738e8055248d3ff0a456abc77ec09146"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_F2_loop.ogg",
+   "bytes": 39608,
+   "sha256": "6de266f2e2a50bcafd6d0a13775a765d0fdaba2ad33ab2fcf8475a28e2a1a0b8"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_F3_loop.ogg",
+   "bytes": 62273,
+   "sha256": "8568247d2a47435cbd3401ac6879db2277d4903127d4341d757f84953a8052ec"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_F4_loop.ogg",
+   "bytes": 68148,
+   "sha256": "c92cc6b503f0b002b2708f8113fb5d33a2ec178c03d7c9b0afc47a5807121387"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_F5_loop.ogg",
+   "bytes": 76513,
+   "sha256": "3354e015a14c8087525f098b444c07d7852e0f8a49e32fe3c5437b220d210313"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Fs2_loop.ogg",
+   "bytes": 44846,
+   "sha256": "9fcb5df49d34bf176fde0e751c945180a50bfd4a217031e889151223fa655e0c"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Fs3_loop.ogg",
+   "bytes": 61126,
+   "sha256": "5587d30017d4bd17b59d1b0571d57de5a7558df89b8bd55723d92de4f6dc6967"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Fs4_loop.ogg",
+   "bytes": 43010,
+   "sha256": "e1652ea6d4ee9d4fee367c5763cf77e93732f68aa8d11105fbc2bbf87191cb78"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Fs5_loop.ogg",
+   "bytes": 50518,
+   "sha256": "efa94efe70900ace1c40fada89c527eac9eef1584cfb03588764d2e7114847de"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_G2_loop.ogg",
+   "bytes": 42555,
+   "sha256": "544a7a63892b18738d66427cc9bd32bb0b91cf825099c46d0f9ff40e6141609a"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_G3_loop.ogg",
+   "bytes": 62168,
+   "sha256": "599d69efa7e34455a0f35de8474289443f7eea4accf0648994e7832a6d7b2144"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_G4_loop.ogg",
+   "bytes": 66875,
+   "sha256": "00a6bc1be7129cb3462f6d61d425908c641c8904b349702c1e1e9179cf7b3d42"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_G5_loop.ogg",
+   "bytes": 77577,
+   "sha256": "c1a093f0cd908ed79695814b2c84ee7f2c8f5533efe2a7e3b7b3af68e2ea7aa6"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Gs2_loop.ogg",
+   "bytes": 44619,
+   "sha256": "70901d082fbfc0463059d9abd4eae1dfac2e703faae7c03676bfb22997f1c183"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Gs3_loop.ogg",
+   "bytes": 62729,
+   "sha256": "c15c4d438a8a0726244220964757bbade6e0e3bd0c0c21a53c8656d4cc0296f6"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Gs4_loop.ogg",
+   "bytes": 67385,
+   "sha256": "27eabdc87801a2aff43884b85df2a8dbb172aa0bc4242462a09a2abd6f909e36"
+  },
+  {
+   "path": "harmonium/sustain-loop/harmonium_Gs5_loop.ogg",
+   "bytes": 74873,
+   "sha256": "e578b5f243580ef7fb68dcffbbba22eba16350b1b2dcb52f9b712b52eca76aa5"
+  },
+  {
+   "path": "piano/piano_A2.ogg",
+   "bytes": 77604,
+   "sha256": "4db3081d990fcee8caf4551457340444622949bd5d445a92362f91f93a72218e"
+  },
+  {
+   "path": "piano/piano_A3.ogg",
+   "bytes": 66519,
+   "sha256": "4cfbd6a6af40a0a35c965fa1e047affa41de07f1107a1d584c85481e75b2e1ee"
+  },
+  {
+   "path": "piano/piano_A4.ogg",
+   "bytes": 62238,
+   "sha256": "4ad2acf9c93c495ce04518295d42f145d153c734fdd8835caca1e51715c48474"
+  },
+  {
+   "path": "piano/piano_A5.ogg",
+   "bytes": 28604,
+   "sha256": "358ca65885f9960d8214c96fea189dfa4f2db44120c2b1d5bbbc17a5bee9a9f5"
+  },
+  {
+   "path": "piano/piano_As2.ogg",
+   "bytes": 76491,
+   "sha256": "af77deedb55f450a37591ddb296c99eb1743dcd1991d3dea93bad29c0218ee49"
+  },
+  {
+   "path": "piano/piano_As3.ogg",
+   "bytes": 36644,
+   "sha256": "a97f65297704f3f695a19f78f658de1ca2a9014bebbf55907f69c9ce7f2fbc4c"
+  },
+  {
+   "path": "piano/piano_As4.ogg",
+   "bytes": 51325,
+   "sha256": "ab8d73b55b5a63ea14feaecd24882c18b974745430098c8c470af402fd15eb93"
+  },
+  {
+   "path": "piano/piano_As5.ogg",
+   "bytes": 20436,
+   "sha256": "0397c80b368e9189db2533cfa54b58de6bd0cbc1cfb095f5d976017076294d71"
+  },
+  {
+   "path": "piano/piano_B2.ogg",
+   "bytes": 74557,
+   "sha256": "21e592d0519877cd984d294372e81b267decc536110cfb798a02c89179514413"
+  },
+  {
+   "path": "piano/piano_B3.ogg",
+   "bytes": 60686,
+   "sha256": "87a669c554813ba47cb0b32bddc198d98234c2299af276467d747be3355bfd2e"
+  },
+  {
+   "path": "piano/piano_B4.ogg",
+   "bytes": 50237,
+   "sha256": "73e3fcb089bf55d013e6f5f39d9942b1ea5ebbb9229e442709eba83f37b6d3b5"
+  },
+  {
+   "path": "piano/piano_B5.ogg",
+   "bytes": 25111,
+   "sha256": "59e253bc81e2c7554e84cac13aecda1ad84095acea1fe7a04100e0ba04a4d9bf"
+  },
+  {
+   "path": "piano/piano_C2.ogg",
+   "bytes": 69823,
+   "sha256": "bf5f1c8f8aec6ba29cb1b38236ae5647573f96c1da7d30da2b6476eaec9f24c1"
+  },
+  {
+   "path": "piano/piano_C3.ogg",
+   "bytes": 72689,
+   "sha256": "9cb54ce1309c68cdd918c1cf6eb9667dd597a7c129982a35c7daf9a05fb6f907"
+  },
+  {
+   "path": "piano/piano_C4.ogg",
+   "bytes": 62479,
+   "sha256": "8340909dec46fbdd46885b1c878baf968f05e6017d80cbcc0689d40105630199"
+  },
+  {
+   "path": "piano/piano_C5.ogg",
+   "bytes": 70130,
+   "sha256": "ca9c8a3637be42af022ae760c0fedd46326ab1d48dd91c33dbb24fe3e019aacd"
+  },
+  {
+   "path": "piano/piano_C6.ogg",
+   "bytes": 17828,
+   "sha256": "882358bd9b8d142b394443d23fec9dae11e0d6d4079cbc333ff1717043329b4e"
+  },
+  {
+   "path": "piano/piano_Cs2.ogg",
+   "bytes": 72740,
+   "sha256": "04cbc381ec792b28ec9a93b8ef8b271a7361bae68036f070ae3d9bf8c595be5e"
+  },
+  {
+   "path": "piano/piano_Cs3.ogg",
+   "bytes": 75594,
+   "sha256": "658a18bd89d211c45a2fe092bba005505032de75103b0fa05287afd9bc9ed034"
+  },
+  {
+   "path": "piano/piano_Cs4.ogg",
+   "bytes": 60454,
+   "sha256": "6611692f56a55919e9c5dac1858a803f43babe5752c4d83024e874d647127891"
+  },
+  {
+   "path": "piano/piano_Cs5.ogg",
+   "bytes": 19348,
+   "sha256": "d7b8b4ed8157c7b0fd5d85f88e1ea3ed040d06153332efd0718c3569a074619d"
+  },
+  {
+   "path": "piano/piano_D2.ogg",
+   "bytes": 70773,
+   "sha256": "56fd01b4664432ed68a4cff750ce121beca2ccec5f76ebfa3157ceca104d9b24"
+  },
+  {
+   "path": "piano/piano_D3.ogg",
+   "bytes": 74824,
+   "sha256": "3b44b2bfac4d4bf70d2199e9add24c557781a1570cc155824239f2303b47ec3d"
+  },
+  {
+   "path": "piano/piano_D4.ogg",
+   "bytes": 73653,
+   "sha256": "22078ba756ef1b25928c1482c8719315dec9d857ff39ec0dc12bea05550c69a9"
+  },
+  {
+   "path": "piano/piano_D5.ogg",
+   "bytes": 35782,
+   "sha256": "ff7e074823b2f54612d183b7017b446eb17c17ad4e8b794bbeffde1e3f3feb7d"
+  },
+  {
+   "path": "piano/piano_Ds2.ogg",
+   "bytes": 73122,
+   "sha256": "b445b2aea299331555039ee58680a8d9ae133541293f3ab89dd7c3db0170b4e9"
+  },
+  {
+   "path": "piano/piano_Ds3.ogg",
+   "bytes": 74218,
+   "sha256": "c6623f5ca43df1cdfc616672279c6b55c5e10448ef97fff910ee2289ff37cbe4"
+  },
+  {
+   "path": "piano/piano_Ds4.ogg",
+   "bytes": 72802,
+   "sha256": "ade952c53f028b728b6104a496628f59e8cfbc538c3360512567559e8fdca42e"
+  },
+  {
+   "path": "piano/piano_Ds5.ogg",
+   "bytes": 38388,
+   "sha256": "09fcae09b9061e8b60e0a63761577c731cd9c7c216b86f417c7e52a4e6a87368"
+  },
+  {
+   "path": "piano/piano_E2.ogg",
+   "bytes": 74455,
+   "sha256": "109f25b111d4bc9de67ed3d774f93b9d783c9e1e3ddbaf981249d2ee8e84c702"
+  },
+  {
+   "path": "piano/piano_E3.ogg",
+   "bytes": 71874,
+   "sha256": "0ff694d76d351287ac9adb599b21e21ef91868c06b6072379301227f6830dc04"
+  },
+  {
+   "path": "piano/piano_E4.ogg",
+   "bytes": 56028,
+   "sha256": "7e70b66b71dcebbb18e49db7c47954bf1e67c9b07ca202fa71839f654e959268"
+  },
+  {
+   "path": "piano/piano_E5.ogg",
+   "bytes": 36528,
+   "sha256": "92e3883436acb986d579604b6ec6d8636c9be10c9d9d41352c078aa6c14efd04"
+  },
+  {
+   "path": "piano/piano_F2.ogg",
+   "bytes": 69567,
+   "sha256": "fbf8361a94aed0b3b22ab35629381feca08b4cf40b6c3e0d40887b50c3b63e27"
+  },
+  {
+   "path": "piano/piano_F3.ogg",
+   "bytes": 70197,
+   "sha256": "7ca261df460cf3d293ebc94ae027327e15597dc20656303a98da4a3b8b9d64bc"
+  },
+  {
+   "path": "piano/piano_F4.ogg",
+   "bytes": 53017,
+   "sha256": "1bfadcf5bbfdfa2317925fef364636b255aa92c35cdfbf2e3eafe8b6c64f7015"
+  },
+  {
+   "path": "piano/piano_F5.ogg",
+   "bytes": 35226,
+   "sha256": "2026d077a58fdcee6b9f77828626b2217749662d9c538ae8a3e6a3233be8a452"
+  },
+  {
+   "path": "piano/piano_Fs2.ogg",
+   "bytes": 74069,
+   "sha256": "0f8e9c7f6a795f294945ddd32d8f5745bdaf67f1cb29170246e8ff87adac0746"
+  },
+  {
+   "path": "piano/piano_Fs3.ogg",
+   "bytes": 73975,
+   "sha256": "c36a40bfdb7b08cf9378549ca211bb3154a47529f644b355dc8b2d3c846d7a3f"
+  },
+  {
+   "path": "piano/piano_Fs4.ogg",
+   "bytes": 63781,
+   "sha256": "ffc6d4e74b8372792d97df6ccc8411c44875ecbd0a861b7ca3ff4b15ba089ccd"
+  },
+  {
+   "path": "piano/piano_Fs5.ogg",
+   "bytes": 51812,
+   "sha256": "94a47204fea16207eb200ac767d7084c93fe0e61ef831b886cf9e43deb1c3aa5"
+  },
+  {
+   "path": "piano/piano_G2.ogg",
+   "bytes": 74553,
+   "sha256": "046b001846dbf6675cb8f56f20a380f36a7584789752aca5b570658618f26265"
+  },
+  {
+   "path": "piano/piano_G3.ogg",
+   "bytes": 73364,
+   "sha256": "9201f7a298d57f52a516a1696440d58a265757a0874f314aaef3ecb919542142"
+  },
+  {
+   "path": "piano/piano_G4.ogg",
+   "bytes": 38138,
+   "sha256": "de566be3e50e9921c8e2748852f7d591a6b8463dad914587a717c5c2ffc7c2ab"
+  },
+  {
+   "path": "piano/piano_G5.ogg",
+   "bytes": 31992,
+   "sha256": "5ce450ba1fed769392649831a6d30b2b8d3276f5ec5b7c4e983838290df8e70c"
+  },
+  {
+   "path": "piano/piano_Gs2.ogg",
+   "bytes": 77154,
+   "sha256": "642873cfd3f0ef4dbefbba81ad7962d46e76cdbd47abf4634f1928f2660e22d0"
+  },
+  {
+   "path": "piano/piano_Gs3.ogg",
+   "bytes": 74611,
+   "sha256": "f1a8e626246828d71dab7df0e9231c0411ea913104f68728d83f6293149ba29f"
+  },
+  {
+   "path": "piano/piano_Gs4.ogg",
+   "bytes": 43995,
+   "sha256": "6f0ee680c8b0e8fcd9a1f4ab4247ed3102de708d3e5ef96d2d69f65ea5682eae"
+  },
+  {
+   "path": "piano/piano_Gs5.ogg",
+   "bytes": 29856,
+   "sha256": "2595084054a7026af8ded14d0baa56fad40b4257beec3a0a249417c2ef06eb61"
+  },
+  {
+   "path": "piano/velocity/piano_A2_hard.ogg",
+   "bytes": 73077,
+   "sha256": "982e70e80f7e822c25909a859cee6fe6f6bcc19f931225ceb4e0c0b7c2afd2f0"
+  },
+  {
+   "path": "piano/velocity/piano_A2_soft.ogg",
+   "bytes": 44415,
+   "sha256": "41de0b47e4444a2e5f9b6e9d639a3b42e01caafa0288d0c11296168c99257856"
+  },
+  {
+   "path": "piano/velocity/piano_A3_hard.ogg",
+   "bytes": 61644,
+   "sha256": "f845897d7fc60f6c2aaf73401ea75a22583171e1359b2e745c67ea92374751f1"
+  },
+  {
+   "path": "piano/velocity/piano_A3_soft.ogg",
+   "bytes": 38693,
+   "sha256": "38a99299a9577bc8a18a5602a030af20783778418806bf0342c9a7bcb03b04b3"
+  },
+  {
+   "path": "piano/velocity/piano_A4_hard.ogg",
+   "bytes": 58879,
+   "sha256": "ad9813b97d2b2c24c96bfa4df43908dea21a3c2422caca5f6d5a11ef47f88d23"
+  },
+  {
+   "path": "piano/velocity/piano_A4_soft.ogg",
+   "bytes": 36898,
+   "sha256": "2f22e9d5236929ec6ff8e7db08a01afad5192bc54753aec83d5a8a8edccf9ae4"
+  },
+  {
+   "path": "piano/velocity/piano_A5_hard.ogg",
+   "bytes": 27362,
+   "sha256": "ec2871435c57a6598a68a5971f8ab2fbf1d1a21262441f45b6c38a5d830df227"
+  },
+  {
+   "path": "piano/velocity/piano_A5_soft.ogg",
+   "bytes": 18000,
+   "sha256": "4e42d955bb19c4cdf715bf7493138384181f0749578ab28324e77c975e375c9d"
+  },
+  {
+   "path": "piano/velocity/piano_As2_hard.ogg",
+   "bytes": 77733,
+   "sha256": "dd0511d354ef78024d5c7e5bebeecf2fc250c2bdeeb36a730f4ea8e8e0ea62e0"
+  },
+  {
+   "path": "piano/velocity/piano_As2_soft.ogg",
+   "bytes": 44207,
+   "sha256": "82dd184e99ff8c05658015aa707222c96de6754394c66d57d9dc8bfdc90b2b3d"
+  },
+  {
+   "path": "piano/velocity/piano_As3_hard.ogg",
+   "bytes": 33452,
+   "sha256": "536d792172ef6d457bdbfce097df29965745a1fc29210fa3fe0549daa7a8d32b"
+  },
+  {
+   "path": "piano/velocity/piano_As3_soft.ogg",
+   "bytes": 22883,
+   "sha256": "c629b21806bd32259d5f09fefa23e6e33b24559979f7fcb4a10cd4ef6deee67f"
+  },
+  {
+   "path": "piano/velocity/piano_As4_hard.ogg",
+   "bytes": 48584,
+   "sha256": "8dcbdf8c2d19aac091dbd95a7ef8d0a7b8da16cdb3b64ff3590c9cb98df613a0"
+  },
+  {
+   "path": "piano/velocity/piano_As4_soft.ogg",
+   "bytes": 30071,
+   "sha256": "1b03f0fde9cb9e3071e9a9cc1a1871e0140a7d3c3c9f0ba94bb755c59f3aed02"
+  },
+  {
+   "path": "piano/velocity/piano_As5_hard.ogg",
+   "bytes": 19143,
+   "sha256": "40a02f3cad86921b0aac75f9fb7b4c668f66895e18c86ba17a323e8a826879c8"
+  },
+  {
+   "path": "piano/velocity/piano_As5_soft.ogg",
+   "bytes": 13452,
+   "sha256": "65ddde6330597ec96d95948242042b2f005d38e5d69864fc43a54fae7673bd40"
+  },
+  {
+   "path": "piano/velocity/piano_B2_hard.ogg",
+   "bytes": 70541,
+   "sha256": "7d86831f670d52487aca3ddbe32a9325c1194856dc67c342a3271088603f128d"
+  },
+  {
+   "path": "piano/velocity/piano_B2_soft.ogg",
+   "bytes": 45185,
+   "sha256": "cdc8253aa96779813aec01ce515c897c9b39665e907e6d7dc49282a5199cf1e0"
+  },
+  {
+   "path": "piano/velocity/piano_B3_hard.ogg",
+   "bytes": 55997,
+   "sha256": "3cbf4913d23120e057a4d30875d1836c3ec7cb2757fd5a67e73f084c2847fcdb"
+  },
+  {
+   "path": "piano/velocity/piano_B3_soft.ogg",
+   "bytes": 35214,
+   "sha256": "64255e8185611e5231c9bfc590d4e9b6963b52531c4a094ce13245c53f9e1f45"
+  },
+  {
+   "path": "piano/velocity/piano_B4_hard.ogg",
+   "bytes": 48650,
+   "sha256": "42f03445add3a922936bd8d7c259b3b11c2db4268eeebb7ad61b143c5f16211c"
+  },
+  {
+   "path": "piano/velocity/piano_B4_soft.ogg",
+   "bytes": 31305,
+   "sha256": "31579f34b199258d8aa9389c92496320a76300e65556c8f6c0e3c76c980e5b36"
+  },
+  {
+   "path": "piano/velocity/piano_B5_hard.ogg",
+   "bytes": 23924,
+   "sha256": "23d601481acfb31a4dfc7d3f1f50cb7a71fab6a92611d367040b07ee31a1a207"
+  },
+  {
+   "path": "piano/velocity/piano_B5_soft.ogg",
+   "bytes": 15814,
+   "sha256": "6c79bdf36cac4ee082ae211fac40c27121ad3cdc6d9df1e74b64c82ba0e28ded"
+  },
+  {
+   "path": "piano/velocity/piano_C2_hard.ogg",
+   "bytes": 66278,
+   "sha256": "f22fa5820080b37bb50ccf74e76f35572b00685499d73ee9a4c7c9616afaebf3"
+  },
+  {
+   "path": "piano/velocity/piano_C2_soft.ogg",
+   "bytes": 41376,
+   "sha256": "b0c9a0ac2219a05749795a56a1ff166bb621511b5368f61084cad196534b5d9d"
+  },
+  {
+   "path": "piano/velocity/piano_C3_hard.ogg",
+   "bytes": 67615,
+   "sha256": "0b5aeada93beac9d42574155474f5c643d988bba57df0d3cc9c1361007b4d20f"
+  },
+  {
+   "path": "piano/velocity/piano_C3_soft.ogg",
+   "bytes": 43124,
+   "sha256": "76910d3b1d7f6737faa8d43e9a932fd308bfe7dbb9c385d79e4cb159e5a2c443"
+  },
+  {
+   "path": "piano/velocity/piano_C4_hard.ogg",
+   "bytes": 57838,
+   "sha256": "fb2b4cdc6c86262dac22eabe5cfc4d773808ba1881effb90011d33b9dfa09c0b"
+  },
+  {
+   "path": "piano/velocity/piano_C4_soft.ogg",
+   "bytes": 36952,
+   "sha256": "717c68c9dba5a624fc111467c3690af763d7a34b86fd6c2d60485d36002dd9be"
+  },
+  {
+   "path": "piano/velocity/piano_C5_hard.ogg",
+   "bytes": 66634,
+   "sha256": "a3c2536ccc8e76850cd20bcb3a1602b91690e7607d1885f0f5f6dc2dd53e9286"
+  },
+  {
+   "path": "piano/velocity/piano_C5_soft.ogg",
+   "bytes": 40325,
+   "sha256": "65131873f19b947f18dcc5c8c47e5b32e2464002506ad031dd8ffebd87ad42c2"
+  },
+  {
+   "path": "piano/velocity/piano_C6_hard.ogg",
+   "bytes": 16962,
+   "sha256": "a4eb2e7975f01a5ed3f4d21730c46ca81833bfdef0526a896cabd23eb4527961"
+  },
+  {
+   "path": "piano/velocity/piano_C6_soft.ogg",
+   "bytes": 12106,
+   "sha256": "0495a462c1c3e9569e61b01ed79875a3fdc03d3555db6d4c5dfda833912b11cf"
+  },
+  {
+   "path": "piano/velocity/piano_Cs2_hard.ogg",
+   "bytes": 74502,
+   "sha256": "a8dc4a48a79a842fe6cbe28e3f853a34fc2c889c222bd44e1cc3f3f70ed5244c"
+  },
+  {
+   "path": "piano/velocity/piano_Cs2_soft.ogg",
+   "bytes": 43330,
+   "sha256": "7d31654f4cabc769c25357891fb8f0e1ca0561bbac05a4801bc5a42472820193"
+  },
+  {
+   "path": "piano/velocity/piano_Cs3_hard.ogg",
+   "bytes": 70311,
+   "sha256": "a8b3141d99cf8c343eb2c0e2b8d9d7ff47bb24a498680018e432a6d388aa1ff5"
+  },
+  {
+   "path": "piano/velocity/piano_Cs3_soft.ogg",
+   "bytes": 43950,
+   "sha256": "a3ff2d763eb4db1d02f3be1a0b8fc3ee612395450d523e1cc21a0f04b6e52f41"
+  },
+  {
+   "path": "piano/velocity/piano_Cs4_hard.ogg",
+   "bytes": 55292,
+   "sha256": "bc47a3ed740584a50772afba4e1265fb7c996f1588ee1695beaac41c876dca1f"
+  },
+  {
+   "path": "piano/velocity/piano_Cs4_soft.ogg",
+   "bytes": 35575,
+   "sha256": "39aeb1ac909e646f972d94a1eef523ddb08d06ad682d93cf4c6fa70c742b455b"
+  },
+  {
+   "path": "piano/velocity/piano_Cs5_hard.ogg",
+   "bytes": 17908,
+   "sha256": "88d67ca0509ca08a9b2d8da2605d3305e56d291eedcf99dc1337f60fbf8fab92"
+  },
+  {
+   "path": "piano/velocity/piano_Cs5_soft.ogg",
+   "bytes": 13595,
+   "sha256": "e8e1e5370ffd6fa0d471730997be9d39cfcaf43fe42bfc0ad10a9276f68f005d"
+  },
+  {
+   "path": "piano/velocity/piano_D2_hard.ogg",
+   "bytes": 66840,
+   "sha256": "aad4eeee47b5c14808a7415b49c3acac5a3b8004163117c768be33af6d68cd04"
+  },
+  {
+   "path": "piano/velocity/piano_D2_soft.ogg",
+   "bytes": 41288,
+   "sha256": "cee25b58167f29f2f5493b65a805a0f71e378fe52c5f68275ca8fe0436071a21"
+  },
+  {
+   "path": "piano/velocity/piano_D3_hard.ogg",
+   "bytes": 70493,
+   "sha256": "2b3f70dc6ab038148aa0867709f35c9b7f66cb8119ad13f8051c499eb2d3e3c6"
+  },
+  {
+   "path": "piano/velocity/piano_D3_soft.ogg",
+   "bytes": 42867,
+   "sha256": "66d011eb52485c607c0a62f9413bda0fd248ed766714f51c3bcc0d2fa308c35c"
+  },
+  {
+   "path": "piano/velocity/piano_D4_hard.ogg",
+   "bytes": 67361,
+   "sha256": "e99638bb9f4a3d1fb823963c7ff2712a6e7e8e5022f211ff519af6a820fd0ea2"
+  },
+  {
+   "path": "piano/velocity/piano_D4_soft.ogg",
+   "bytes": 42568,
+   "sha256": "d23adba59e5f447ea701722c0265061ee2c8468ddf5206947137e803739fa116"
+  },
+  {
+   "path": "piano/velocity/piano_D5_hard.ogg",
+   "bytes": 33303,
+   "sha256": "5cbb72a3a2f975d31ac12c04db777db773c748a24c6cc6ea8d9d4297791aa8d3"
+  },
+  {
+   "path": "piano/velocity/piano_D5_soft.ogg",
+   "bytes": 22355,
+   "sha256": "82c901e6da4f305f9a9a26aeda0307231ea87e747f3f371e7ce386f61ea219ae"
+  },
+  {
+   "path": "piano/velocity/piano_Ds2_hard.ogg",
+   "bytes": 70210,
+   "sha256": "2f42b1c4e361784ce41eb551ce9813111f4ab10293e459604245de1da7ed6355"
+  },
+  {
+   "path": "piano/velocity/piano_Ds2_soft.ogg",
+   "bytes": 41354,
+   "sha256": "2c5b066180af46b6f84d169eebb06a4a43a3b3e5631690bd085c34e218e167f0"
+  },
+  {
+   "path": "piano/velocity/piano_Ds3_hard.ogg",
+   "bytes": 69953,
+   "sha256": "3d3e3c54b8482d67a4f87ba03d3f433e0f1dafe4f86aad1252fa6110efa01f11"
+  },
+  {
+   "path": "piano/velocity/piano_Ds3_soft.ogg",
+   "bytes": 42565,
+   "sha256": "6618a670420a9ea4c54354ebbb5458b88dce8a8f5e801103738b7eca5ef49067"
+  },
+  {
+   "path": "piano/velocity/piano_Ds4_hard.ogg",
+   "bytes": 67321,
+   "sha256": "ff270d1e9c139ea69ad9d3bce6ad147c41341a7c7a057d0397db0ec2173226b5"
+  },
+  {
+   "path": "piano/velocity/piano_Ds4_soft.ogg",
+   "bytes": 42375,
+   "sha256": "91f8d1a021088b5d82d3f12215d9b5613f39ced2ae9b0e4d013979ab7e65cf79"
+  },
+  {
+   "path": "piano/velocity/piano_Ds5_hard.ogg",
+   "bytes": 38143,
+   "sha256": "b1c1d5cf37ea9e2d88b62d8b6d2f9eddfab5f8c00e12d31f05e67704a6a93229"
+  },
+  {
+   "path": "piano/velocity/piano_Ds5_soft.ogg",
+   "bytes": 23320,
+   "sha256": "f393ba4b87b923fde7822859343f399de2607bcf453d6e3af1528cff3e22d17e"
+  },
+  {
+   "path": "piano/velocity/piano_E2_hard.ogg",
+   "bytes": 71289,
+   "sha256": "dad919a06c553132f1bad387b24cec5106e3465235458f993a8b527d7cd2b284"
+  },
+  {
+   "path": "piano/velocity/piano_E2_soft.ogg",
+   "bytes": 42299,
+   "sha256": "a799607eefec19c848ff136e3e8ae9848aa5b522737db6c483a1f7dc2fa4c648"
+  },
+  {
+   "path": "piano/velocity/piano_E3_hard.ogg",
+   "bytes": 67197,
+   "sha256": "9cea64b6d041f8cb5d7a0d0bf88c92054da9d63f2ffba0c27168ff3b3c6caf18"
+  },
+  {
+   "path": "piano/velocity/piano_E3_soft.ogg",
+   "bytes": 41846,
+   "sha256": "ce33a2bde68d1ae0890cb817a76be1a277f6a281b0c3a4df590dc52a0581f335"
+  },
+  {
+   "path": "piano/velocity/piano_E4_hard.ogg",
+   "bytes": 52542,
+   "sha256": "8ab9583c2fa86103c6456d682de5bf4ea9a0cdb96b6f41a3e84b58ea793086fa"
+  },
+  {
+   "path": "piano/velocity/piano_E4_soft.ogg",
+   "bytes": 32179,
+   "sha256": "08c5c61280a9fd8bf9f5331fc82022ab126b25a6b875f226f497f9f1496e9e24"
+  },
+  {
+   "path": "piano/velocity/piano_E5_hard.ogg",
+   "bytes": 35129,
+   "sha256": "97642d20e5678c29b2c9c5bd29b750306b716e6f39ae09b8bc729715555bca5a"
+  },
+  {
+   "path": "piano/velocity/piano_E5_soft.ogg",
+   "bytes": 21055,
+   "sha256": "09c969c23f7c4199dd78829686016e98590b6371d1a01b3b0b0addddcf1798f6"
+  },
+  {
+   "path": "piano/velocity/piano_F2_hard.ogg",
+   "bytes": 65606,
+   "sha256": "bcb80f49c8b8b9e33c230b777562cdf8150b494e9ca436c7e7dd601696ad2d0a"
+  },
+  {
+   "path": "piano/velocity/piano_F2_soft.ogg",
+   "bytes": 40154,
+   "sha256": "cfab531e956748e26752193dfc449d6a74b5f40c1ec836615baedac36884d5e6"
+  },
+  {
+   "path": "piano/velocity/piano_F3_hard.ogg",
+   "bytes": 64927,
+   "sha256": "1f31e9e5f4922bd85326aad0f10e11015cc399cb3a0c881dcdd1a68987cf8343"
+  },
+  {
+   "path": "piano/velocity/piano_F3_soft.ogg",
+   "bytes": 41505,
+   "sha256": "e8cb35335cb5bfd333b26a0ac01e8cfcd088ffb5f0a7416c00bdd33d9286ef45"
+  },
+  {
+   "path": "piano/velocity/piano_F4_hard.ogg",
+   "bytes": 50195,
+   "sha256": "95129462960ce9495fa7f673236f753cdfc3d1b3fdff528e0e270ccf19881437"
+  },
+  {
+   "path": "piano/velocity/piano_F4_soft.ogg",
+   "bytes": 30101,
+   "sha256": "25901ef75c223e606cf400636ed88072a072310d37366c97f102dbeea00ae605"
+  },
+  {
+   "path": "piano/velocity/piano_F5_hard.ogg",
+   "bytes": 33430,
+   "sha256": "9be83eb70d6a6849e7aa7767c6a84db5a805f5872f12f363bc14427753af7226"
+  },
+  {
+   "path": "piano/velocity/piano_F5_soft.ogg",
+   "bytes": 21011,
+   "sha256": "4f3f4c6a3abe6be9fecddf81ed124a3aa5da4d136330e8707c321ab2f62f0e13"
+  },
+  {
+   "path": "piano/velocity/piano_Fs2_hard.ogg",
+   "bytes": 74392,
+   "sha256": "c5586623f49a45e24d5040687c4d398a19e5e0b5ec4296fd2c7813e198368869"
+  },
+  {
+   "path": "piano/velocity/piano_Fs2_soft.ogg",
+   "bytes": 42314,
+   "sha256": "116c9f3473c83cf40c2bda815af0caf89cdf77ac927519fc288287f23ceb6756"
+  },
+  {
+   "path": "piano/velocity/piano_Fs3_hard.ogg",
+   "bytes": 73932,
+   "sha256": "9fabaf23af8d8cb59f0feb086b7e1c1cf0df4ad34564e9d7be734ca23a4d2087"
+  },
+  {
+   "path": "piano/velocity/piano_Fs3_soft.ogg",
+   "bytes": 41786,
+   "sha256": "c323e301102d845879b2727bf726977f9057ba5db512218a6d344d65c032ab60"
+  },
+  {
+   "path": "piano/velocity/piano_Fs4_hard.ogg",
+   "bytes": 61983,
+   "sha256": "b5c847ea1f051bd6473b7a2dd2c311af148490b3e5ef753c37e989fba651854d"
+  },
+  {
+   "path": "piano/velocity/piano_Fs4_soft.ogg",
+   "bytes": 36738,
+   "sha256": "4fe42339faaa5c52967bb16d207f296d2db3b58603e41972c244bf21e47f081a"
+  },
+  {
+   "path": "piano/velocity/piano_Fs5_hard.ogg",
+   "bytes": 49963,
+   "sha256": "8191e3ced7f54c4ad6c43aa55b185ae9a99c2f50f1167a119f72b851290db627"
+  },
+  {
+   "path": "piano/velocity/piano_Fs5_soft.ogg",
+   "bytes": 29367,
+   "sha256": "69a42eeefe738a25e7d5ab0384d9eda643efa03df993bc55c9063988446714cb"
+  },
+  {
+   "path": "piano/velocity/piano_G2_hard.ogg",
+   "bytes": 70647,
+   "sha256": "110639546ef9f3b4e2793b8210426d2ec3a2d5e03ba5e729e3540105db21e96d"
+  },
+  {
+   "path": "piano/velocity/piano_G2_soft.ogg",
+   "bytes": 43276,
+   "sha256": "558a74a6a738d2d77d3b27cbfa6e6ae06241cffb6dcfd14155f920c41a110553"
+  },
+  {
+   "path": "piano/velocity/piano_G3_hard.ogg",
+   "bytes": 68401,
+   "sha256": "e9f20db0586538a2132dea8bee9ba8847aef207bde32e689ea322f7dd98d6aad"
+  },
+  {
+   "path": "piano/velocity/piano_G3_soft.ogg",
+   "bytes": 42385,
+   "sha256": "bf06e7ca4dcccbf834f57ad38efe80d200d4c64eb9b3cfc72afe0468b7c62afd"
+  },
+  {
+   "path": "piano/velocity/piano_G4_hard.ogg",
+   "bytes": 38168,
+   "sha256": "ba436749d6e5e06f4c57d720013891381345873bb66f2ee235464bf6b3f3272b"
+  },
+  {
+   "path": "piano/velocity/piano_G4_soft.ogg",
+   "bytes": 23171,
+   "sha256": "412cd708bab5373afe1a0b25f4b1622cd3f7c3361322325daaa46df91c39724b"
+  },
+  {
+   "path": "piano/velocity/piano_G5_hard.ogg",
+   "bytes": 30424,
+   "sha256": "3a44bd3d8b87abf7bc4e3e279ac8ab97095a66262923d83f7d35337fe0fc4497"
+  },
+  {
+   "path": "piano/velocity/piano_G5_soft.ogg",
+   "bytes": 19691,
+   "sha256": "6851cfc447a17d7fbb629dba49f6b303c813e7616858c408bfc19bbfdc6ffb02"
+  },
+  {
+   "path": "piano/velocity/piano_Gs2_hard.ogg",
+   "bytes": 72192,
+   "sha256": "bb591f400192dd1f96a383ebcd0aca01d39eeb2df64859ed6322d308bc92d558"
+  },
+  {
+   "path": "piano/velocity/piano_Gs2_soft.ogg",
+   "bytes": 43713,
+   "sha256": "29845f3debecc71a402ffd9f04b41c0bbe52787dc8a56bac38d2ebd764e828b3"
+  },
+  {
+   "path": "piano/velocity/piano_Gs3_hard.ogg",
+   "bytes": 68976,
+   "sha256": "939548f2973419a49d5bb828ff2547755e081aca5929d4f8f3885b5fb37b9e2d"
+  },
+  {
+   "path": "piano/velocity/piano_Gs3_soft.ogg",
+   "bytes": 42421,
+   "sha256": "435c5dd340640fd09500673ce039ee01b8c78c21d7be4d4ca9ce3f4032506c05"
+  },
+  {
+   "path": "piano/velocity/piano_Gs4_hard.ogg",
+   "bytes": 40895,
+   "sha256": "37fc7bb46ec0973779758f8ba3f3f39c8d662fb0a7134978897d70062faf82b5"
+  },
+  {
+   "path": "piano/velocity/piano_Gs4_soft.ogg",
+   "bytes": 26529,
+   "sha256": "c357ed553ee4290c38df79666b7082b25602e7b637d1ebbd006243e41a7c1f7b"
+  },
+  {
+   "path": "piano/velocity/piano_Gs5_hard.ogg",
+   "bytes": 28195,
+   "sha256": "93a89598e62d5a7674540851321e76b6fd3907d5b0e94ba4aa7892d0d1eb661e"
+  },
+  {
+   "path": "piano/velocity/piano_Gs5_soft.ogg",
+   "bytes": 18385,
+   "sha256": "bae6159ab9c878282376a361b3151803c0f3b49e9e0092aed5844f8b74cafd2a"
+  },
+  {
+   "path": "tabla/tabla_dha.wav",
+   "bytes": 63568,
+   "sha256": "c88309066a12c9dbee524cb112ca7f37802efe950509943be09a0037eddaa207"
+  },
+  {
+   "path": "tabla/tabla_dha_ajaysm.wav",
+   "bytes": 17516,
+   "sha256": "a1365626dc6e3d80aeb03a534ebf9c88879c2c4e4833b2a321837a17ac7fcb06"
+  },
+  {
+   "path": "tabla/tabla_dhe_ajaysm.wav",
+   "bytes": 13398,
+   "sha256": "51f1b04e5a8cac2dd26a8ed20dcc5f9576ef409f758098e0bc8b1cd7f5de2210"
+  },
+  {
+   "path": "tabla/tabla_dhec.wav",
+   "bytes": 28752,
+   "sha256": "3d575313d7dcddb80b1e9dd89d0e36558f6c801803aa7204af3bbdbff0e1853a"
+  },
+  {
+   "path": "tabla/tabla_dhec_ajaysm.wav",
+   "bytes": 13322,
+   "sha256": "9a8304472b1bef5a3c15d00d78f52753713f412831139ae207fb16df74b0c541"
+  },
+  {
+   "path": "tabla/tabla_dhen_ajaysm.wav",
+   "bytes": 19850,
+   "sha256": "41412762cebb491c77fb2b8050024aef76172fbcebb10d035629904b03cc5254"
+  },
+  {
+   "path": "tabla/tabla_dhi.wav",
+   "bytes": 52226,
+   "sha256": "cb2805dcc7c983b161a10fb0b6101d0bd4a6fdcd77edb0551f7af752ee97daba"
+  },
+  {
+   "path": "tabla/tabla_dhin.wav",
+   "bytes": 206416,
+   "sha256": "6f7acda68245a9b3855a8448b14939de46df69e05830378c3c0ffdcb30724c1c"
+  },
+  {
+   "path": "tabla/tabla_dhin_ajaysm.wav",
+   "bytes": 29464,
+   "sha256": "e6edf057f0896c74b89f151a9f3d1551963bfc1a920de0f4e9a54f43537f48a1"
+  },
+  {
+   "path": "tabla/tabla_dhun.wav",
+   "bytes": 237648,
+   "sha256": "248b7e0963553c57b0c06516b19956eff32bc28de6b9006ff41689eee12a78c1"
+  },
+  {
+   "path": "tabla/tabla_dhun_ajaysm.wav",
+   "bytes": 21404,
+   "sha256": "9802ca79b092d6004f72df8982ec748f6f04ea3dd5bd0583adcc94ec352122f5"
+  },
+  {
+   "path": "tabla/tabla_ga_ajaysm.wav",
+   "bytes": 10760,
+   "sha256": "d98d6eec5aa9f16977f1edd5aa556d7b65a40666b91aacc5348defa2688c5754"
+  },
+  {
+   "path": "tabla/tabla_ghe.wav",
+   "bytes": 210950,
+   "sha256": "cd37672866317f8804dd8f60da8ac90b92099c1552a81036dcc4e1ac1bedb405"
+  },
+  {
+   "path": "tabla/tabla_ghe1.wav",
+   "bytes": 52226,
+   "sha256": "6d4ae6e427a9d87418dd6da25803e8d2437c58bdb8a99e76b6ecfbc8f07b2707"
+  },
+  {
+   "path": "tabla/tabla_ghe2.wav",
+   "bytes": 234756,
+   "sha256": "ec5ccdc2647c850b06120d175e16945e146e71e86814e7b183a9f2fc16eefedf"
+  },
+  {
+   "path": "tabla/tabla_ghe3.wav",
+   "bytes": 210950,
+   "sha256": "cd37672866317f8804dd8f60da8ac90b92099c1552a81036dcc4e1ac1bedb405"
+  },
+  {
+   "path": "tabla/tabla_ghe4.wav",
+   "bytes": 70296,
+   "sha256": "4a620cedd620beea6291e430d140691c7d6d4115d1ce1cfe0528e3b0ab10853b"
+  },
+  {
+   "path": "tabla/tabla_ghe5.wav",
+   "bytes": 314076,
+   "sha256": "8c7a2029a993a42c05004117e35810de76bfa7307491cf2d5580a676bcf28ee6"
+  },
+  {
+   "path": "tabla/tabla_ghe6.wav",
+   "bytes": 317700,
+   "sha256": "ec18a52e8d9a418fce9f650e7112a05cb58c1862167773be7be1eec86e225db8"
+  },
+  {
+   "path": "tabla/tabla_ghe7.wav",
+   "bytes": 188646,
+   "sha256": "1c16e4f6ba1f5de53950e0b8c5bed57a6b92ae1df6d50765cbf3c77a6cd9ed94"
+  },
+  {
+   "path": "tabla/tabla_ghe8.wav",
+   "bytes": 51394,
+   "sha256": "e6e23854f4baf86b7f88ec2e2bfe421e995e7722e5c45ab69cbf85c84a5e57bb"
+  },
+  {
+   "path": "tabla/tabla_ka_ajaysm.wav",
+   "bytes": 8562,
+   "sha256": "5683d5a7be01f13a01f3c15161afd0ad66cb44c7220a8da939e16eb90ff3c441"
+  },
+  {
+   "path": "tabla/tabla_kat_ajaysm.wav",
+   "bytes": 16878,
+   "sha256": "b1bcaa407aa7456b284a03ae2ac7eab7c91b108bd8fc18ccb50509f23e11291a"
+  },
+  {
+   "path": "tabla/tabla_ke.wav",
+   "bytes": 3910,
+   "sha256": "90ade78cfa053d5bec88237aacbae722ef3d3585b246a38f4b172ce73e4bc55a"
+  },
+  {
+   "path": "tabla/tabla_ke2.wav",
+   "bytes": 3964,
+   "sha256": "31196225ca497d97e409c4636c7741360246c27e5487337f92f53c204e1b5443"
+  },
+  {
+   "path": "tabla/tabla_ke3.wav",
+   "bytes": 6758,
+   "sha256": "533ee5a5524b20f51feb0abe0646965cb994cdd8c330097444d7a0a4a93c3d34"
+  },
+  {
+   "path": "tabla/tabla_loop_4bars_90bpm.ogg",
+   "bytes": 210588,
+   "sha256": "552934bd10af28138334fb0a9b34ecb150f4da26e37bf60314eb5fc7e323125c"
+  },
+  {
+   "path": "tabla/tabla_loop_4bars_90bpm.wav",
+   "bytes": 1882936,
+   "sha256": "5f696910c5a760c982330678c0794e04c058583c637471bbfa666b5743b7194b"
+  },
+  {
+   "path": "tabla/tabla_na.wav",
+   "bytes": 63568,
+   "sha256": "c35c7daceefb461e4facf3c8169c3842289e4b85287f4e8e77860b4011046abd"
+  },
+  {
+   "path": "tabla/tabla_na_ajaysm.wav",
+   "bytes": 24840,
+   "sha256": "36c33511fd489d6e5fb9ffe9972c465ad15ed22a2faad6f6f41065200c210c68"
+  },
+  {
+   "path": "tabla/tabla_na_open.wav",
+   "bytes": 131408,
+   "sha256": "154978418c2146d600d83655138b2d234f15cc1d98656c44b80b4aa78f411de8"
+  },
+  {
+   "path": "tabla/tabla_na_sharp.wav",
+   "bytes": 20880,
+   "sha256": "5f95d6dc713f0877457e5ca55d998e283e6912f0fba6fd6d3b0f011c86215768"
+  },
+  {
+   "path": "tabla/tabla_ne_ajaysm.wav",
+   "bytes": 18476,
+   "sha256": "b4ac6f2585465b9201b962dfb486148eb99f0e4907d3950f2743c8eb9fd2cf81"
+  },
+  {
+   "path": "tabla/tabla_re.wav",
+   "bytes": 24912,
+   "sha256": "9ff6543b581caf7f0b1ccde5a41f48ddf2c74f9715e3c63139dceda1b746364e"
+  },
+  {
+   "path": "tabla/tabla_re_ajaysm.wav",
+   "bytes": 12242,
+   "sha256": "a4349e4308dba481627e3c150c84df896f2b2ebdbba546ddac4cc9eb6280eaaf"
+  },
+  {
+   "path": "tabla/tabla_taal_dadra_100bpm.ogg",
+   "bytes": 57441,
+   "sha256": "eac5e35172643aaebd68d58eaddbfddeeaa58f402eafa19467e43f7480818b05"
+  },
+  {
+   "path": "tabla/tabla_taal_dadra_100bpm.wav",
+   "bytes": 635084,
+   "sha256": "df90cda6379cf9c61eda2ae5d7a07087548d17c923636192813360f080db5cd2"
+  },
+  {
+   "path": "tabla/tabla_taal_ektaal_80bpm.ogg",
+   "bytes": 94729,
+   "sha256": "3b2599a47147c579a1dfcc8fe0e02c57bf4001e35927cfd5401c722a38642e76"
+  },
+  {
+   "path": "tabla/tabla_taal_ektaal_80bpm.wav",
+   "bytes": 793844,
+   "sha256": "4b638042f8cdc714e3fdc6e75ef56ff99f92839d5e32a333eb440e239fc0fe40"
+  },
+  {
+   "path": "tabla/tabla_taal_jhaptaal_90bpm.ogg",
+   "bytes": 71561,
+   "sha256": "4794aeda3d0f83db1159ec3be80e8675ee8dbbef0f349d08062672439cb9eb3d"
+  },
+  {
+   "path": "tabla/tabla_taal_jhaptaal_90bpm.wav",
+   "bytes": 588044,
+   "sha256": "3a80a22ea76bb9ea44b85243fbdbc4918db1ff03cfa88130b5ef2aaad184059b"
+  },
+  {
+   "path": "tabla/tabla_taal_keherwa_100bpm.ogg",
+   "bytes": 66034,
+   "sha256": "ab57cecbc773240f9bcde410c678e4e99ef9b9b035104213b345b8baca37e19e"
+  },
+  {
+   "path": "tabla/tabla_taal_keherwa_100bpm.wav",
+   "bytes": 846764,
+   "sha256": "bdca1df3d033626727f38651076b0394f3f9717578d9f23e79f8bc51a2f9e7c8"
+  },
+  {
+   "path": "tabla/tabla_taal_keherwa_real_bayan.wav",
+   "bytes": 1060804,
+   "sha256": "2a26d93611fde2bd23827eb557cf9bda87efa13319aa1b37d0cdfb5257081dfd"
+  },
+  {
+   "path": "tabla/tabla_taal_rupak_90bpm.ogg",
+   "bytes": 50763,
+   "sha256": "804e129235e339840cb5fef4d6e8cbf1d214371bbcadbcb77b94785f5e0a5b53"
+  },
+  {
+   "path": "tabla/tabla_taal_rupak_90bpm.wav",
+   "bytes": 411644,
+   "sha256": "bf634de7d62bfde8812c1dc33b58b1fda56bc91909df39ee17174af48899be20"
+  },
+  {
+   "path": "tabla/tabla_taal_teen_taal_80bpm.ogg",
+   "bytes": 177917,
+   "sha256": "872683ac05745d18205089f466a0e8c6fbc894cd5c29fab3d70bee90bae6cb37"
+  },
+  {
+   "path": "tabla/tabla_taal_teen_taal_80bpm.wav",
+   "bytes": 2116844,
+   "sha256": "8ac25f75af019807750b07d1d66f2773449457002171398e824ae10c5fc1bef7"
+  },
+  {
+   "path": "tabla/tabla_tak_ajaysm.wav",
+   "bytes": 11154,
+   "sha256": "35e9a88c1d1190e8969b5dba116486712c870512f71f4ece5ae6b53afb64afcc"
+  },
+  {
+   "path": "tabla/tabla_tas.wav",
+   "bytes": 98128,
+   "sha256": "794f1a84fd52e4640bd7c755b7c3c612a8778c03383b5f412581ea2e3dc33dcd"
+  },
+  {
+   "path": "tabla/tabla_tas2.wav",
+   "bytes": 126544,
+   "sha256": "c6fcc78262a53b6ad839450e7d88975273fc74f179a3bbf03b24067cd370737d"
+  },
+  {
+   "path": "tabla/tabla_tas3.wav",
+   "bytes": 109136,
+   "sha256": "9894f0b5d99e739373281b4218d3d65851178a7096e952e75b9cffb3c3f109b3"
+  },
+  {
+   "path": "tabla/tabla_te.wav",
+   "bytes": 15708,
+   "sha256": "832776905269cea747ff7122724a0e2978fcd3245cca7560a3c1487afb454672"
+  },
+  {
+   "path": "tabla/tabla_te2.wav",
+   "bytes": 29392,
+   "sha256": "35f9251b2ffcae58b0842781157c316d47eb673854ae37bb63d5441308c7c94e"
+  },
+  {
+   "path": "tabla/tabla_te_ajaysm.wav",
+   "bytes": 7506,
+   "sha256": "a6f75aef64400b2d705416e4c07135e7d9d48b9648ca022c14fa68e2e41ba96b"
+  },
+  {
+   "path": "tabla/tabla_te_m.wav",
+   "bytes": 25552,
+   "sha256": "4702c97236983f393c28a14ad24f40c8dd9f3540b4bc495326748a268da0a136"
+  },
+  {
+   "path": "tabla/tabla_te_ne.wav",
+   "bytes": 13584,
+   "sha256": "ec6666dd6d0371b4f71d7a00054472950e686195c0e57a3001a48e7bd1ffbebf"
+  },
+  {
+   "path": "tabla/tabla_tin_ajaysm.wav",
+   "bytes": 28194,
+   "sha256": "864841d0ed26d53899a756df45747d79f57b6c24794f936e7bb881a05c0b2130"
+  },
+  {
+   "path": "tabla/tabla_tit_ajaysm.wav",
+   "bytes": 10148,
+   "sha256": "e457f23c70d9c6049ae0076dcec1fe4520457f40d302b064d2efae2bbeb6e77d"
+  },
+  {
+   "path": "tabla/tabla_tun.wav",
+   "bytes": 206326,
+   "sha256": "226e23edd067b5e99a2f5a6c93264f1d741a73619fad3d717ccf78bc61884279"
+  },
+  {
+   "path": "tabla/tabla_tun2.wav",
+   "bytes": 237648,
+   "sha256": "4e95a4577da7aec8e4193a0f9101e33f131d99f3ec55ff52433dce6a301f2f9b"
+  },
+  {
+   "path": "tabla/tabla_tun3.wav",
+   "bytes": 184912,
+   "sha256": "6cb046334d1182ed024db10e7008b4abf506c625f1571cbf4594a48b7f2ea71f"
+  },
+  {
+   "path": "tabla/tabla_tun_ajaysm.wav",
+   "bytes": 21330,
+   "sha256": "788433b7b7acdd999f12d85db90e38d9dd3921ca31ed49b92e4976393ba76364"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dha_rr2.wav",
+   "bytes": 220578,
+   "sha256": "809c734a3c468487745b54d0b64e1c35816233e2edb1de2d6cc6b1e9bc9ceef5"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dha_rr3.wav",
+   "bytes": 70296,
+   "sha256": "ff264aab07c0e45b5fb17bbbd1e8d2d1d4f5cd75c0d1815d94aaa6386a73a831"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dhi_rr2.wav",
+   "bytes": 220578,
+   "sha256": "ae670a832aa1561b883b7059a7a82e2812f949115b45009f10087e786a6c1d69"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dhi_rr3.wav",
+   "bytes": 70296,
+   "sha256": "4a9ced2153b2bf8b070886017e2e7912818b32bd78f59b88166b45b559bb2eba"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dhin_rr2.wav",
+   "bytes": 220578,
+   "sha256": "f7f7dac3f50f4563b1c5aa571e152f41ee7166601d337d8b79e9f9fdc555082d"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dhin_rr3.wav",
+   "bytes": 220578,
+   "sha256": "877c1e3269a3b235cbf7dfe0cd8d1ec92a8cabc17a9404defc62f08386ce277e"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dhun_rr2.wav",
+   "bytes": 220578,
+   "sha256": "0b89c85a3f467117e259bb71d03c3ba87d00ba0dc39343e37fc154ab2976bbfe"
+  },
+  {
+   "path": "tabla/round-robin/tabla_dhun_rr3.wav",
+   "bytes": 220578,
+   "sha256": "da4d25b8a4fa0f61d589749d65eed7c19958bd13decf20dfb6188a7a3d1ca1cb"
+  },
+  {
+   "path": "tabla/velocity/tabla_dha_hard.wav",
+   "bytes": 63568,
+   "sha256": "c7896451c6a792d90a0a4e55873e281a81328138ffdae276d28af6593d0b24ed"
+  },
+  {
+   "path": "tabla/velocity/tabla_dha_soft.wav",
+   "bytes": 63568,
+   "sha256": "929e26b0145ff5e4906aa3a2c8a23ca518c9ae52cceaeaf05432b806b7028e08"
+  },
+  {
+   "path": "tabla/velocity/tabla_dhin_hard.wav",
+   "bytes": 132378,
+   "sha256": "525dd31681d4aa68896af30f07a71ff79f3c8e32b2e7e6d422996d7e94762a31"
+  },
+  {
+   "path": "tabla/velocity/tabla_dhin_soft.wav",
+   "bytes": 132378,
+   "sha256": "687c038d8871dc4901d7d8b96b0463b9f054abbf522815ab516794b639ca47b8"
+  },
+  {
+   "path": "tabla/velocity/tabla_ghe_hard.wav",
+   "bytes": 132378,
+   "sha256": "39626511869d886ccff9b842ad2898ca7cb23c267b9311fbb2523e10503572ec"
+  },
+  {
+   "path": "tabla/velocity/tabla_ghe_soft.wav",
+   "bytes": 132378,
+   "sha256": "2fbffd3f35bbdbda823122c9abcfd5137160fbf8c9f5933a5a1aa0de887bee06"
+  },
+  {
+   "path": "tabla/velocity/tabla_ke_hard.wav",
+   "bytes": 3910,
+   "sha256": "ffee0226f4b6b0b7a3939f28776085e1840bb8716e8f6b6f31c94d8c9d4bb408"
+  },
+  {
+   "path": "tabla/velocity/tabla_ke_soft.wav",
+   "bytes": 3910,
+   "sha256": "96838a805ff2f46616bf4237c562281a1d82fc3e14ce13c6515dd628b5e703d0"
+  },
+  {
+   "path": "tabla/velocity/tabla_na_hard.wav",
+   "bytes": 63568,
+   "sha256": "4a813db745084761f40b442c81d822a0730520951b18e0c19bb55c086ad3c4f9"
+  },
+  {
+   "path": "tabla/velocity/tabla_na_soft.wav",
+   "bytes": 63568,
+   "sha256": "a7c778dab7ad8c294d9be7302dcfd8662e16a34bd2062bc418037e7e63f39f15"
+  },
+  {
+   "path": "tabla/velocity/tabla_tas_hard.wav",
+   "bytes": 98128,
+   "sha256": "157972e7f01d80e433c1fdb01180208d1e6f627503e4ba72eecc08cb81edef6a"
+  },
+  {
+   "path": "tabla/velocity/tabla_tas_soft.wav",
+   "bytes": 98128,
+   "sha256": "884b6e1a890429f6b926f4a2e5d3dcfa76c1385b1505d0e9b0b51ae4839e1056"
+  },
+  {
+   "path": "tabla/velocity/tabla_te_hard.wav",
+   "bytes": 15708,
+   "sha256": "3e0f663a2007929b72918173b26f2333b5d3edf069bf6aadfbabf6b80e648d65"
+  },
+  {
+   "path": "tabla/velocity/tabla_te_soft.wav",
+   "bytes": 15708,
+   "sha256": "1c9fef6a37eaf35b9f2fc73cc5c2c7b938334fcffae5ed24c1ad625d53d9d319"
+  },
+  {
+   "path": "tabla/velocity/tabla_tin_ajaysm_hard.wav",
+   "bytes": 28194,
+   "sha256": "6d7d9126bba28f882260247a2baba1c3df375433fb745ddf5d00f345a3b20409"
+  },
+  {
+   "path": "tabla/velocity/tabla_tin_ajaysm_soft.wav",
+   "bytes": 28194,
+   "sha256": "ec6032eab910e22a7308233336747a266faadda1a031a9d14c23f221b3a9d116"
+  },
+  {
+   "path": "tabla/velocity/tabla_tun_hard.wav",
+   "bytes": 132378,
+   "sha256": "3d7ed78b875a1559cc43b082cc7adbb3d365516539ca3d0e7dbc817fc5db332d"
+  },
+  {
+   "path": "tabla/velocity/tabla_tun_soft.wav",
+   "bytes": 132378,
+   "sha256": "68da943ec3bcc65286b94ae21617a80cd1410681251e8a1ec0cfd416e95c8382"
+  }
+ ],
+ "v4_records": [
+  {
+   "file": "guitar/guitar_chord_C7.ogg",
+   "source": "Guitar-TECHS https://zenodo.org/records/14963133",
+   "license": "CC BY 4.0",
+   "sha256": "403ccc2f62b86914152b45bae117cc58fd6aa94ef0d0142ca83eea7a7f7956da",
+   "bytes": 43576
+  },
+  {
+   "file": "guitar/guitar_chord_G7.ogg",
+   "source": "Guitar-TECHS https://zenodo.org/records/14963133",
+   "license": "CC BY 4.0",
+   "sha256": "1b458996397ee9c8e0467fae42ffcacbb3bdbba97a17a6e2e86755a2579c58fb",
+   "bytes": 42484
+  },
+  {
+   "file": "guitar/guitar_chord_Bdim.ogg",
+   "source": "Guitar-TECHS https://zenodo.org/records/14963133",
+   "license": "CC BY 4.0",
+   "sha256": "dccac6d0a17221c4887549007e95feacb7ff76d1deb2020cb036db4cc3e8c0cf",
+   "bytes": 41978
+  }
+ ]
 }

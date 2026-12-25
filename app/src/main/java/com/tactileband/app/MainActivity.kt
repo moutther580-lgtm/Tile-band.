@@ -68,6 +68,7 @@ class MainActivity : ComponentActivity() {
     private var inKeyboardCheckUi = false
     private var hapticsEnabled = true
     private var tanpuraDroneEnabled = false
+    private var currentTanpuraTuning = CompanionPlayer.TanpuraTuning.PA_SA
     private var audioFocusRequest: AudioFocusRequest? = null
     private var noisyReceiverRegistered = false
 
@@ -174,7 +175,7 @@ class MainActivity : ComponentActivity() {
             override fun onRootChanged(rootMidi: Int) {
                 rootChangedCallback?.invoke(rootMidi)
                 if (inPlayModeUi && tanpuraDroneEnabled) {
-                    companion.startTanpura(rootMidi)
+                    companion.startTanpura(rootMidi, currentTanpuraTuning)
                 }
                 activityScope.launch {
                     settingsRepo.setRootMidi(rootMidi)
@@ -546,12 +547,12 @@ class MainActivity : ComponentActivity() {
                                 state = AboutCreditsUiState(
                                     credits = listOf(
                                         CreditUiState("Founder", "Moutar Rasool"),
-                                        CreditUiState("Harmonium sounds", "donyaquick / Yale Euterpea, Freesound 330410, CC BY 3.0"),
+                                        CreditUiState("Harmonium sounds", "donyaquick / Yale Euterpea (Freesound 330410, CC BY 3.0) and cabled_mess (Freesound, CC0 1.0); Ds5-C6 pitch-shifted from octave below"),
                                         CreditUiState("Piano sounds", "VSCO 2 / Brosowsky, CC BY 3.0"),
                                         CreditUiState("Guitar sounds", "University of Iowa / Brosowsky, CC BY 3.0"),
-                                        CreditUiState("Tabla sounds", "Freesound CC0 bols and ajaysm, CC BY 4.0"),
-                                        CreditUiState("Metronome clicks", "looppool, Freesound 13113 via Sonic Pi, CC0"),
-                                        CreditUiState("Tanpura drone", "Synthesized for TactileBand (harmonic pluck model)"),
+                                        CreditUiState("Tabla sounds", "mmiron / Sonic Pi CC0 bols, ajaysm (CC BY 4.0), and afleetingspeck bayan keherwa (CC0 1.0)"),
+                                        CreditUiState("Tanpura drones", "Sankalp Gulati (sankalp), Freesound 155272 and 155274, CC BY 4.0"),
+                                        CreditUiState("Metronome clicks", "looppool, Freesound 13113 via Sonic Pi, CC0 1.0"),
                                     ),
                                     licencesAvailable = true,
                                 ),
@@ -566,6 +567,7 @@ class MainActivity : ComponentActivity() {
                                 onSetupChange = { next ->
                                     setup = next
                                     tanpuraDroneEnabled = next.drone
+                                    currentTanpuraTuning = toCompanionTanpura(next.tanpuraTuning)
                                     companion.tanpuraVolume =
                                         (settings.masterVolume / 100f) * (next.tanpuraVolume / 100f)
                                     companion.tablaLoopVolume =
@@ -607,6 +609,7 @@ class MainActivity : ComponentActivity() {
                                 onStartPlaying = {
                                     requestAudioFocus()
                                     tanpuraDroneEnabled = setup.drone
+                                    currentTanpuraTuning = toCompanionTanpura(setup.tanpuraTuning)
                                     companion.tanpuraVolume =
                                         (settings.masterVolume / 100f) * (setup.tanpuraVolume / 100f)
                                     companion.tablaLoopVolume =
@@ -628,7 +631,7 @@ class MainActivity : ComponentActivity() {
                                             altShortcutsEnabled = settings.altShortcuts,
                                         )
                                     }
-                                    if (setup.drone) companion.startTanpura(rootMidi)
+                                    if (setup.drone) companion.startTanpura(rootMidi, currentTanpuraTuning)
                                     val taal = toCompanionTaal(setup.tablaLoop)
                                     if (taal != CompanionPlayer.TaalLoop.OFF) {
                                         companion.startTablaLoop(taal)
@@ -817,11 +820,19 @@ class MainActivity : ComponentActivity() {
         return (sustainFactor * reverbFactor).coerceIn(0.4f, 3.0f)
     }
 
+    private fun toCompanionTanpura(option: TanpuraTuningOption): CompanionPlayer.TanpuraTuning = when (option) {
+        TanpuraTuningOption.PA_SA -> CompanionPlayer.TanpuraTuning.PA_SA
+        TanpuraTuningOption.MA_SA -> CompanionPlayer.TanpuraTuning.MA_SA
+    }
+
     private fun toCompanionTaal(option: TablaLoopOption): CompanionPlayer.TaalLoop = when (option) {
         TablaLoopOption.OFF -> CompanionPlayer.TaalLoop.OFF
         TablaLoopOption.KEHERWA -> CompanionPlayer.TaalLoop.KEHERWA
         TablaLoopOption.DADRA -> CompanionPlayer.TaalLoop.DADRA
         TablaLoopOption.TEENTAAL -> CompanionPlayer.TaalLoop.TEENTAAL
+        TablaLoopOption.JHAPTAAL -> CompanionPlayer.TaalLoop.JHAPTAAL
+        TablaLoopOption.RUPAK -> CompanionPlayer.TaalLoop.RUPAK
+        TablaLoopOption.EKTAAL -> CompanionPlayer.TaalLoop.EKTAAL
     }
 
     private fun rootMidiFromSetup(baseNoteSa: String, octave: OctaveRange, capo: Int): Int {
