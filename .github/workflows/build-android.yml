@@ -1,10 +1,14 @@
 name: Build Android
+
 on: [push, workflow_dispatch]
+
 permissions:
   contents: read
+
 concurrency:
   group: build-${{ github.ref }}
   cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -12,10 +16,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
-        with: {distribution: temurin, java-version: '17'}
+        with:
+          distribution: temurin
+          java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
       - run: chmod +x gradlew
-      - run: ./gradlew assembleDebug bundleRelease --stacktrace
+      - run: ./gradlew testDebugUnitTest assembleDebug bundleRelease --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: TactileBand-debug-apk

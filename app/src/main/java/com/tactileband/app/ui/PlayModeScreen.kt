@@ -1,5 +1,6 @@
 package com.tactileband.app.ui
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -19,6 +20,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
@@ -40,15 +42,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 
 /**
- * Play Mode. Exit Play Mode is always top-right (56dp), Stop All Sound is
- * always full-width above the bottom status line, and the status line is at
- * the very bottom. This screen never announces anything by itself: status
- * updates silently, and speech happens only through screen-reader focus or
- * the parent's explicit Alt+T handling. No drawer is available here.
- *
- * Touch: press starts a note ([onKeyDown]), release ends it ([onKeyUp]).
- * Screen-reader double-tap activation calls [onKeyActivate], which the parent
- * plays as a full-length note, or toggles the latch when Latch Mode is on.
+ * Play Mode. No navigation drawer anywhere here. Exit Play Mode sits top-right
+ * (56dp), Stop All Sound sits full-width above the bottom status line. Zero
+ * emoji glyphs, zero auto-TTS while playing.
  */
 @Composable
 fun PlayModeScreen(
@@ -65,32 +61,53 @@ fun PlayModeScreen(
     onRetry: () -> Unit = {},
 ) {
     val instrument = state.instrument
-    Column(modifier = modifier.fillMaxSize()) {
-        // Top bar: instrument heading left, Exit always top-right.
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 16.dp, vertical = 8.dp),
-            verticalAlignment = Alignment.CenterVertically,
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+    ) {
+        Surface(
+            color = MaterialTheme.colorScheme.surface,
+            tonalElevation = 1.dp,
+            modifier = Modifier.fillMaxWidth(),
         ) {
-            Text(
-                text = instrument.displayName,
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.Bold,
+            Row(
                 modifier = Modifier
-                    .weight(1f)
-                    .semantics { heading() },
-            )
-            OutlinedButton(
-                onClick = onExitPlayMode,
-                modifier = Modifier
-                    .heightIn(min = PrimaryActionHeight)
-                    .widthIn(min = MinTouchTarget)
-                    .semantics {
-                        contentDescription =
-                            "Exit Play Mode, return to ${instrument.displayName} setup"
-                    },
-            ) { Text("✕ Exit Play Mode") }
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 10.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        text = instrument.displayName,
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onSurface,
+                        modifier = Modifier.semantics { heading() },
+                    )
+                    if (state.rangeLabel != null) {
+                        Text(
+                            text = state.rangeLabel,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+                OutlinedButton(
+                    onClick = onExitPlayMode,
+                    shape = RoundedCornerShape(12.dp),
+                    border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.outline),
+                    modifier = Modifier
+                        .heightIn(min = PrimaryActionHeight)
+                        .widthIn(min = MinTouchTarget)
+                        .semantics {
+                            contentDescription =
+                                "Exit Play Mode, return to ${instrument.displayName} setup"
+                        },
+                ) {
+                    Text("Exit", fontWeight = FontWeight.Bold)
+                }
+            }
         }
 
         if (state.errorMessage != null) {
@@ -106,7 +123,7 @@ fun PlayModeScreen(
                 modifier = Modifier
                     .weight(1f)
                     .fillMaxWidth()
-                    .padding(horizontal = 8.dp, vertical = 8.dp),
+                    .padding(horizontal = 10.dp, vertical = 12.dp),
             ) {
                 when (state.layout) {
                     PlayLayout.KEYBOARD_STRIP -> KeyboardStrip(
@@ -135,68 +152,81 @@ fun PlayModeScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 4.dp),
+                    .padding(horizontal = 16.dp, vertical = 6.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 OutlinedButton(
                     onClick = onOctaveDown,
                     enabled = state.canOctaveDown,
+                    shape = RoundedCornerShape(12.dp),
                     modifier = Modifier
+                        .weight(1f)
                         .heightIn(min = MinTouchTarget)
                         .semantics {
                             contentDescription = "Octave Down" +
                                 if (!state.canOctaveDown) ", unavailable, lowest octave" else ""
                         },
-                ) { Text("− Octave Down") }
-                Text(
-                    text = state.rangeLabel,
-                    style = MaterialTheme.typography.bodyLarge,
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier.weight(1f),
-                )
+                ) { Text("Octave Down") }
                 OutlinedButton(
                     onClick = onOctaveUp,
                     enabled = state.canOctaveUp,
+                    shape = RoundedCornerShape(12.dp),
                     modifier = Modifier
+                        .weight(1f)
                         .heightIn(min = MinTouchTarget)
                         .semantics {
                             contentDescription = "Octave Up" +
                                 if (!state.canOctaveUp) ", unavailable, highest octave" else ""
                         },
-                ) { Text("Octave Up +") }
+                ) { Text("Octave Up") }
             }
         }
 
-        // Latch row: indicator text and toggle are the same row.
-        Row(
+        // Latch toggle row.
+        Surface(
+            color = MaterialTheme.colorScheme.surface,
+            shape = RoundedCornerShape(12.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 16.dp, vertical = 4.dp),
-            verticalAlignment = Alignment.CenterVertically,
         ) {
-            Text(
-                text = if (state.latchMode) "Latch Mode: On" else "Latch Mode: Off",
-                style = MaterialTheme.typography.bodyLarge,
-                fontWeight = FontWeight.SemiBold,
-                modifier = Modifier.weight(1f),
-            )
-            OutlinedButton(
-                onClick = onToggleLatch,
+            Row(
                 modifier = Modifier
-                    .heightIn(min = MinTouchTarget)
-                    .semantics {
-                        contentDescription = "Latch Mode, notes continue after release"
-                        role = Role.Switch
-                        stateDescription = if (state.latchMode) "On" else "Off"
-                    },
+                    .fillMaxWidth()
+                    .padding(horizontal = 14.dp, vertical = 8.dp),
+                verticalAlignment = Alignment.CenterVertically,
             ) {
-                Text(if (state.latchMode) "✓ Latch Mode On" else "Latch Mode Off")
+                Text(
+                    text = if (state.latchMode) "Latch Mode: On" else "Latch Mode: Off",
+                    style = MaterialTheme.typography.bodyLarge,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.weight(1f),
+                )
+                OutlinedButton(
+                    onClick = onToggleLatch,
+                    shape = RoundedCornerShape(10.dp),
+                    modifier = Modifier
+                        .heightIn(min = MinTouchTarget)
+                        .semantics {
+                            contentDescription = "Latch Mode, notes continue after release"
+                            role = Role.Switch
+                            stateDescription = if (state.latchMode) "On" else "Off"
+                        },
+                ) {
+                    Text(if (state.latchMode) "Turn Off" else "Turn On")
+                }
             }
         }
 
         Button(
             onClick = onStopAllSound,
+            shape = RoundedCornerShape(14.dp),
+            colors = ButtonDefaults.buttonColors(
+                containerColor = MaterialTheme.colorScheme.error,
+                contentColor = MaterialTheme.colorScheme.onError,
+            ),
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = PrimaryActionHeight)
@@ -206,17 +236,21 @@ fun PlayModeScreen(
                 },
         ) {
             Text(
-                text = "■ Stop All Sound",
+                text = "Stop All Sound",
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold,
             )
         }
 
-        // Bottom status line: silent updates only, focusable on request.
-        Surface(color = MaterialTheme.colorScheme.surfaceVariant, modifier = Modifier.fillMaxWidth()) {
+        // Bottom status line: silent updates only, truthful keyboard state.
+        Surface(
+            color = MaterialTheme.colorScheme.surfaceVariant,
+            modifier = Modifier.fillMaxWidth(),
+        ) {
             Text(
                 text = state.statusLine,
                 style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier
                     .fillMaxWidth()
                     .heightIn(min = MinTouchTarget)
@@ -240,7 +274,7 @@ private fun PlayErrorPanel(
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .padding(16.dp),
+            .padding(20.dp),
         verticalArrangement = Arrangement.Center,
     ) {
         Text(
@@ -258,6 +292,7 @@ private fun PlayErrorPanel(
         Spacer(Modifier.height(16.dp))
         Button(
             onClick = onRetry,
+            shape = RoundedCornerShape(14.dp),
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = PrimaryActionHeight),
@@ -265,6 +300,7 @@ private fun PlayErrorPanel(
         Spacer(Modifier.height(8.dp))
         OutlinedButton(
             onClick = onExitPlayMode,
+            shape = RoundedCornerShape(14.dp),
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = PrimaryActionHeight)
@@ -276,7 +312,6 @@ private fun PlayErrorPanel(
     }
 }
 
-/** Harmonium / piano strip. Keys are at least 56dp wide and scroll sideways. */
 @Composable
 private fun KeyboardStrip(
     keys: List<PlayKeyUiState>,
@@ -288,7 +323,8 @@ private fun KeyboardStrip(
         modifier = Modifier
             .fillMaxSize()
             .horizontalScroll(rememberScrollState()),
-        horizontalArrangement = Arrangement.spacedBy(4.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+        verticalAlignment = Alignment.Bottom,
     ) {
         keys.forEach { key ->
             PlayKey(
@@ -297,14 +333,13 @@ private fun KeyboardStrip(
                 onKeyUp = onKeyUp,
                 onKeyActivate = onKeyActivate,
                 modifier = Modifier
-                    .width(56.dp)
-                    .height(if (key.isShortKey) 180.dp else 260.dp),
+                    .width(62.dp)
+                    .height(if (key.isShortKey) 190.dp else 280.dp),
             )
         }
     }
 }
 
-/** Tabla pads / guitar chord pads: two rows of four, large targets. */
 @Composable
 private fun PadGrid(
     keys: List<PlayKeyUiState>,
@@ -314,7 +349,7 @@ private fun PadGrid(
 ) {
     Column(
         modifier = Modifier.fillMaxSize(),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         keys.chunked(4).forEach { rowKeys ->
             Row(
@@ -340,7 +375,6 @@ private fun PadGrid(
     }
 }
 
-/** Guitar strings: full-width rows, at least 56dp high. */
 @Composable
 private fun StringRows(
     keys: List<PlayKeyUiState>,
@@ -375,25 +409,30 @@ private fun PlayKey(
     onKeyActivate: (String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val shape = RoundedCornerShape(8.dp)
+    val shape = RoundedCornerShape(14.dp)
     val container = when {
         key.isActive -> MaterialTheme.colorScheme.primary
-        key.isLatched -> MaterialTheme.colorScheme.primaryContainer
+        key.isLatched -> MaterialTheme.colorScheme.secondaryContainer
         key.isShortKey -> MaterialTheme.colorScheme.surfaceVariant
         else -> MaterialTheme.colorScheme.surface
     }
     val content = when {
         key.isActive -> MaterialTheme.colorScheme.onPrimary
-        key.isLatched -> MaterialTheme.colorScheme.onPrimaryContainer
+        key.isLatched -> MaterialTheme.colorScheme.onSecondaryContainer
         else -> MaterialTheme.colorScheme.onSurface
+    }
+    val borderColor = when {
+        key.isActive -> MaterialTheme.colorScheme.primary
+        key.isLatched -> MaterialTheme.colorScheme.secondary
+        else -> MaterialTheme.colorScheme.outlineVariant
     }
     Box(
         modifier = modifier
             .clip(shape)
             .background(container)
             .border(
-                width = if (key.isLatched || key.isActive) 3.dp else 1.dp,
-                color = MaterialTheme.colorScheme.outline,
+                width = if (key.isLatched || key.isActive) 2.5.dp else 1.dp,
+                color = borderColor,
                 shape = shape,
             )
             .pointerInput(key.id) {
@@ -418,14 +457,14 @@ private fun PlayKey(
                     true
                 }
             }
-            .padding(6.dp),
+            .padding(8.dp),
         contentAlignment = Alignment.BottomCenter,
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            if (key.isLatched) {
+            if (key.isLatched || key.isActive) {
                 Text(
-                    text = "● Latched",
-                    style = MaterialTheme.typography.labelLarge,
+                    text = if (key.isLatched) "Latched" else "Playing",
+                    style = MaterialTheme.typography.bodyMedium,
                     fontWeight = FontWeight.Bold,
                     color = content,
                     textAlign = TextAlign.Center,
@@ -439,10 +478,11 @@ private fun PlayKey(
                 textAlign = TextAlign.Center,
             )
             if (key.keyboardKey != null) {
+                Spacer(Modifier.height(2.dp))
                 Text(
-                    text = "· ${key.keyboardKey}",
+                    text = key.keyboardKey,
                     style = MaterialTheme.typography.bodyMedium,
-                    color = content,
+                    color = content.copy(alpha = 0.85f),
                     textAlign = TextAlign.Center,
                 )
             }

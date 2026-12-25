@@ -1,9 +1,9 @@
-TactileBand - Extra / Tanpura drone
-==================================
-STATUS: MISSING - no tanpura audio file included in this pass.
-
-Why: the one clearly safe source found needs a Freesound login to download
-the original file, and no direct CC0/CC-BY download was verified.
+TactileBand - Extra / Tanpura drone & Metronome
+================================================
+STATUS (v1.1, 2026-12-25): Synthesized tanpura loop (tanpura_C_pa_sa.ogg)
+and CC0 metronome clicks (metronome_click.wav, metronome_accent.wav) are
+INCLUDED. See the v1.1 update section below for full provenance.
+Real acoustic tanpura recording upgrade notes remain below as reference.
 Unclear-license drone sites (open-access but no CC license stated) were
 deliberately NOT used.
 

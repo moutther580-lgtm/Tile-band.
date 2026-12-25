@@ -57,6 +57,13 @@ enum class StrumDirection(val label: String) {
 
 enum class TouchResponse(val label: String) { SOFT("Soft"), NORMAL("Normal"), FIRM("Firm") }
 
+enum class TablaLoopOption(val label: String) {
+    OFF("Off"),
+    KEHERWA("Keherwa"),
+    DADRA("Dadra"),
+    TEENTAAL("Teentaal"),
+}
+
 /** Settings screen state. Defaults follow the locked UI specification. */
 data class SettingsUiState(
     val keyboardStatus: KeyboardStatus = KeyboardStatus.TOUCH_MODE,
@@ -98,7 +105,12 @@ data class InstrumentSetupUiState(
     val baseNoteSa: String = "C",
     val octave: OctaveRange = OctaveRange.MIDDLE,
     val drone: Boolean = false,
+    val coupler: Boolean = false,
     val bellowsSustain: RingLength = RingLength.MEDIUM,
+    // Background companion loops (Riyaz) and separate mixer volumes
+    val tablaLoop: TablaLoopOption = TablaLoopOption.OFF,
+    val tanpuraVolume: Int = 45,
+    val tablaLoopVolume: Int = 50,
     // Tabla (leftHandedTabla is the same setting as in Settings; keep in sync)
     val leftHandedTabla: Boolean = false,
     val tablaTuning: String = "C",
@@ -241,8 +253,8 @@ fun defaultPlayKeys(
         chord("V", "S", "Chord five, select then strum"),
         chord("IV", "D", "Chord four, select then strum"),
         chord("I", "F", "Chord one, select then strum"),
-        chord("vii°", "Q", "Chord seven diminished, select then strum"),
-        chord("♭VII", "W", "Flat seven chord, select then strum"),
+        chord("vii dim", "Q", "Chord seven diminished, select then strum"),
+        chord("bVII", "W", "Flat seven chord, select then strum"),
         chord("iii", "E", "Chord three, select then strum"),
         chord("ii", "R", "Chord two, select then strum"),
         PlayKeyUiState("strum-down", "Downstroke", "J", "Downstroke, keyboard key J"),

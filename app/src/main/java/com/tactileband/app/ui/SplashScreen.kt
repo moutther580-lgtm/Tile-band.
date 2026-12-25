@@ -1,24 +1,19 @@
 package com.tactileband.app.ui
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -26,12 +21,12 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 
 /**
- * Splash: logo, app name, tagline. No buttons, menu or advertising.
- * Timing (1.5–2s), the welcome chord and routing are the parent's job;
- * [onTap] lets the parent silence the chord on first tap and skip on second.
+ * Splash: brief, calm, silent opening screen with the TactileBand logo,
+ * name, and plain-English tagline. No ads, no login, no sounds, no emojis.
  */
 @Composable
 fun SplashScreen(
@@ -47,49 +42,47 @@ fun SplashScreen(
             .clickable(role = Role.Button, onClick = onTap)
             .semantics {
                 contentDescription = if (welcomeChordPlaying) {
-                    "TactileBand splash, double-tap to silence welcome chord"
+                    "TactileBand, double-tap to continue"
                 } else {
-                    "TactileBand splash"
+                    "TactileBand, double-tap to continue"
                 }
             }
-            .padding(24.dp),
+            .padding(32.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
     ) {
-        Box(
-            modifier = Modifier
-                .size(120.dp)
-                .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.primaryContainer)
-                .border(3.dp, MaterialTheme.colorScheme.primary, CircleShape),
-            contentAlignment = Alignment.Center,
-        ) {
-            Text(
-                text = "♪",
-                style = MaterialTheme.typography.displayLarge,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
-                modifier = Modifier.semantics { contentDescription = "" },
-            )
-        }
-        Spacer(Modifier.height(24.dp))
+        TactileBandLogo(
+            size = 112.dp,
+            spokenDescription = "",
+        )
+        Spacer(Modifier.height(28.dp))
         Text(
             text = "TactileBand",
-            style = MaterialTheme.typography.headlineLarge,
+            style = MaterialTheme.typography.displayLarge,
             fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.onBackground,
             modifier = Modifier.semantics {
                 heading()
                 contentDescription = "TactileBand"
             },
         )
-        Spacer(Modifier.height(8.dp))
+        Spacer(Modifier.height(10.dp))
         Text(
-            text = "Play by touch or keyboard",
+            text = "Accessible musical instruments by keyboard or touch",
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+        )
+        Spacer(Modifier.height(28.dp))
+        Text(
+            text = "Tap anywhere to begin",
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.primary,
         )
         if (isLoading) {
-            Spacer(Modifier.height(32.dp))
+            Spacer(Modifier.height(24.dp))
             CircularProgressIndicator(
+                color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier.semantics { contentDescription = "Loading instruments" },
             )
             Spacer(Modifier.height(12.dp))

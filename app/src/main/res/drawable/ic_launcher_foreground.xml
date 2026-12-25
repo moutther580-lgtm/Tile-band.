@@ -1,4 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-<path android:fillColor="#FFB300" android:pathData="M30,30h10v48h-10zM49,30h10v48h-10zM68,30h10v48h-10z"/>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle acoustic arc above tactile keys -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#E9B949"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:pathData="M34,37 Q54,23 74,37" />
+    <!-- Key 1 (Left hand outer) -->
+    <path
+        android:fillColor="#F6F2E9"
+        android:pathData="M29,48 A3,3 0 0,1 32,45 H36 A3,3 0 0,1 39,48 V72 A3,3 0 0,1 36,75 H32 A3,3 0 0,1 29,72 Z" />
+    <!-- Key 2 (F tactile anchor) -->
+    <path
+        android:fillColor="#E9B949"
+        android:pathData="M43,43 A3,3 0 0,1 46,40 H50 A3,3 0 0,1 53,43 V72 A3,3 0 0,1 50,75 H46 A3,3 0 0,1 43,72 Z" />
+    <!-- Raised bump on F anchor -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#0B4F46"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M45.5,65 H50.5" />
+    <!-- Key 3 (J tactile anchor) -->
+    <path
+        android:fillColor="#E9B949"
+        android:pathData="M57,43 A3,3 0 0,1 60,40 H64 A3,3 0 0,1 67,43 V72 A3,3 0 0,1 64,75 H60 A3,3 0 0,1 57,72 Z" />
+    <!-- Raised bump on J anchor -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#0B4F46"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M59.5,65 H64.5" />
+    <!-- Key 4 (Right hand outer) -->
+    <path
+        android:fillColor="#F6F2E9"
+        android:pathData="M71,48 A3,3 0 0,1 74,45 H78 A3,3 0 0,1 81,48 V72 A3,3 0 0,1 78,75 H74 A3,3 0 0,1 71,72 Z" />
 </vector>

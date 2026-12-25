@@ -1,5 +1,8 @@
 package com.tactileband.app.ui
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -8,7 +11,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
@@ -33,11 +38,8 @@ private val NOTE_NAMES = listOf(
 )
 
 /**
- * Instrument Setup for one instrument. Changes save immediately through
- * [onSetupChange]. Start Playing is full-width, at least 56dp high, pinned at
- * the bottom and last in focus order. Touch Mode and Bluetooth warnings never
- * block it; loading / load failure / no audio output disable it with a spoken
- * reason and offer Retry and Back to Home.
+ * Instrument Setup for one instrument. No navigation drawer button here
+ * (Home screen only). Changes save immediately via [onSetupChange].
  */
 @Composable
 fun SetupScreen(
@@ -45,40 +47,43 @@ fun SetupScreen(
     onSetupChange: (InstrumentSetupUiState) -> Unit,
     onStartPlaying: () -> Unit,
     onBack: () -> Unit,
-    onMenuClick: () -> Unit,
     modifier: Modifier = Modifier,
+    onOpenKeyboardCheck: () -> Unit = {},
+    onOpenKeyGuide: () -> Unit = {},
     onRetry: () -> Unit = {},
 ) {
     val instrument = state.instrument
-    Column(modifier = modifier.fillMaxSize()) {
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+    ) {
         TactileTopBar(
             title = "${instrument.displayName} Setup",
             onBack = onBack,
             backContentDescription = "Back to Home",
-            onMenuClick = onMenuClick,
         )
         KeyboardStatusLine(status = state.keyboardStatus)
-        if (state.audioRouteMessage != null) {
-            Text(
-                text = state.audioRouteMessage,
-                style = MaterialTheme.typography.bodyMedium,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
-            )
-        }
         Column(
             modifier = Modifier
                 .weight(1f)
                 .verticalScroll(rememberScrollState())
                 .padding(bottom = 16.dp),
         ) {
+            if (state.audioRouteMessage != null) {
+                NoticeCard(
+                    text = state.audioRouteMessage,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp),
+                )
+            }
+            Spacer(Modifier.height(6.dp))
             when (instrument) {
                 Instrument.HARMONIUM -> HarmoniumControls(state, onSetupChange)
                 Instrument.TABLA -> TablaControls(state, onSetupChange)
                 Instrument.PIANO -> PianoControls(state, onSetupChange)
                 Instrument.GUITAR -> GuitarControls(state, onSetupChange)
             }
+            TactileDivider(Modifier.padding(vertical = 8.dp))
             VolumeSliderRow(
                 label = "${instrument.displayName} Volume",
                 description = "Volume for ${instrument.displayName} only",
@@ -99,34 +104,92 @@ fun SetupScreen(
                 checked = state.latchMode,
                 onCheckedChange = { onSetupChange(state.copy(latchMode = it)) },
             )
+            TactileDivider(Modifier.padding(vertical = 8.dp))
+            SectionHeading(
+                text = "Background Companion",
+                modifier = Modifier.padding(horizontal = 16.dp),
+            )
+            SwitchRow(
+                label = "Tanpura Drone",
+                description = "Plays a soft Sa-Pa tanpura loop tuned to your selected root note",
+                checked = state.drone,
+                onCheckedChange = { onSetupChange(state.copy(drone = it)) },
+            )
+            if (state.drone) {
+                VolumeSliderRow(
+                    label = "Tanpura Volume",
+                    description = "Separate volume for the background tanpura drone",
+                    valuePercent = state.tanpuraVolume,
+                    onValueChange = { onSetupChange(state.copy(tanpuraVolume = it)) },
+                )
+            }
+            OptionSelector(
+                label = "Tabla Loop",
+                description = "Background rhythmic loop for practice and riyaz",
+                options = TablaLoopOption.entries,
+                selected = state.tablaLoop,
+                optionLabel = { it.label },
+                onSelected = { onSetupChange(state.copy(tablaLoop = it)) },
+            )
+            if (state.tablaLoop != TablaLoopOption.OFF) {
+                VolumeSliderRow(
+                    label = "Tabla Loop Volume",
+                    description = "Separate volume for the background tabla loop",
+                    valuePercent = state.tablaLoopVolume,
+                    onValueChange = { onSetupChange(state.copy(tablaLoopVolume = it)) },
+                )
+            }
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                OutlinedButton(
+                    onClick = onOpenKeyboardCheck,
+                    shape = RoundedCornerShape(12.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .heightIn(min = MinTouchTarget)
+                        .semantics { contentDescription = "Open Keyboard Check" },
+                ) { Text("Keyboard Check") }
+                OutlinedButton(
+                    onClick = onOpenKeyGuide,
+                    shape = RoundedCornerShape(12.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .heightIn(min = MinTouchTarget)
+                        .semantics { contentDescription = "Open Key Guide" },
+                ) { Text("Key Guide") }
+            }
             Text(
                 text = state.savedMessage,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
             )
             when (state.loadState) {
                 LoadState.LOADING -> Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 16.dp, vertical = 8.dp)
+                        .padding(horizontal = 16.dp, vertical = 10.dp)
                         .semantics(mergeDescendants = true) {
                             contentDescription = "Loading ${instrument.displayName} sounds"
                             liveRegion = LiveRegionMode.Polite
                         },
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    CircularProgressIndicator()
+                    CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+                    Spacer(Modifier.width(12.dp))
                     Text(
                         text = "Loading ${instrument.displayName} sounds",
                         style = MaterialTheme.typography.bodyLarge,
-                        modifier = Modifier.padding(start = 12.dp),
                     )
                 }
                 LoadState.ERROR -> SetupErrorPanel(
                     heading = "Sound could not load",
-                    body = "The ${instrument.displayName} sounds did not load. " +
-                        "Check your volume and try again, or choose another instrument.",
+                    body = "Some ${instrument.displayName} sounds did not load. " +
+                        "Tap Retry to try again, or go back and choose another instrument.",
                     onRetry = onRetry,
                     onBackToHome = onBack,
                 )
@@ -139,29 +202,36 @@ fun SetupScreen(
                 LoadState.READY -> Unit
             }
         }
-        Button(
-            onClick = onStartPlaying,
-            enabled = state.loadState == LoadState.READY,
-            modifier = Modifier
-                .fillMaxWidth()
-                .heightIn(min = PrimaryActionHeight)
-                .padding(horizontal = 16.dp, vertical = 12.dp)
-                .semantics {
-                    contentDescription = when (state.loadState) {
-                        LoadState.READY -> "Start Playing ${instrument.displayName}"
-                        LoadState.LOADING ->
-                            "Start Playing ${instrument.displayName}, sounds loading, please wait"
-                        LoadState.ERROR, LoadState.NO_AUDIO ->
-                            "Start Playing ${instrument.displayName}, unavailable, " +
-                                "sound failed to load, use Retry above"
-                    }
-                },
+        Surface(
+            color = MaterialTheme.colorScheme.surface,
+            tonalElevation = 2.dp,
+            modifier = Modifier.fillMaxWidth(),
         ) {
-            Text(
-                text = "Start Playing",
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold,
-            )
+            Button(
+                onClick = onStartPlaying,
+                enabled = state.loadState == LoadState.READY,
+                shape = RoundedCornerShape(14.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = PrimaryActionHeight)
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
+                    .semantics {
+                        contentDescription = when (state.loadState) {
+                            LoadState.READY -> "Start Playing ${instrument.displayName}"
+                            LoadState.LOADING ->
+                                "Start Playing ${instrument.displayName}, sounds loading, please wait"
+                            LoadState.ERROR, LoadState.NO_AUDIO ->
+                                "Start Playing ${instrument.displayName}, unavailable, " +
+                                    "sound failed to load, use Retry above"
+                        }
+                    },
+            ) {
+                Text(
+                    text = "Start Playing",
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                )
+            }
         }
     }
 }
@@ -174,16 +244,19 @@ private fun SetupErrorPanel(
     onBackToHome: () -> Unit,
 ) {
     Surface(
-        color = MaterialTheme.colorScheme.surfaceVariant,
+        color = MaterialTheme.colorScheme.errorContainer,
+        shape = RoundedCornerShape(16.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.error),
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp, vertical = 8.dp),
     ) {
         Column(Modifier.padding(16.dp)) {
             Text(
-                text = "⚠ $heading",
+                text = heading,
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onErrorContainer,
                 modifier = Modifier.semantics {
                     heading()
                     contentDescription = heading
@@ -191,16 +264,21 @@ private fun SetupErrorPanel(
                 },
             )
             Spacer(Modifier.height(8.dp))
-            BodyText(body)
+            Text(
+                text = body,
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onErrorContainer,
+            )
             Spacer(Modifier.height(12.dp))
-            Row {
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 Button(
                     onClick = onRetry,
+                    shape = RoundedCornerShape(12.dp),
                     modifier = Modifier.heightIn(min = PrimaryActionHeight),
                 ) { Text("Retry") }
-                Spacer(Modifier.padding(horizontal = 8.dp))
                 OutlinedButton(
                     onClick = onBackToHome,
+                    shape = RoundedCornerShape(12.dp),
                     modifier = Modifier
                         .heightIn(min = PrimaryActionHeight)
                         .semantics { contentDescription = "Back to Home" },
@@ -217,11 +295,12 @@ private fun NoteStepper(
     value: String,
     onValueChange: (String) -> Unit,
 ) {
-    val index = NOTE_NAMES.indexOf(value).coerceAtLeast(0)
+    val normalized = value.replace("#", " sharp")
+    val index = NOTE_NAMES.indexOf(normalized).coerceAtLeast(0)
     StepperRow(
         label = label,
         description = description,
-        valueLabel = value,
+        valueLabel = NOTE_NAMES[index],
         canDecrease = index > 0,
         canIncrease = index < NOTE_NAMES.lastIndex,
         onDecrease = { onValueChange(NOTE_NAMES[index - 1]) },
@@ -248,12 +327,6 @@ private fun HarmoniumControls(
         optionLabel = { it.label },
         onSelected = { onChange(state.copy(octave = it)) },
     )
-    SwitchRow(
-        label = "Drone",
-        description = "Sa drone while playing",
-        checked = state.drone,
-        onCheckedChange = { onChange(state.copy(drone = it)) },
-    )
     OptionSelector(
         label = "Bellows Sustain",
         description = "How long notes ring after release",
@@ -261,6 +334,12 @@ private fun HarmoniumControls(
         selected = state.bellowsSustain,
         optionLabel = { it.label },
         onSelected = { onChange(state.copy(bellowsSustain = it)) },
+    )
+    SwitchRow(
+        label = "Harmonium Coupler",
+        description = "Adds a subtle upper-octave reed layer for a fuller tone",
+        checked = state.coupler,
+        onCheckedChange = { onChange(state.copy(coupler = it)) },
     )
     ReverbSelector(state, onChange)
 }
@@ -276,41 +355,23 @@ private fun TablaControls(
         checked = state.leftHandedTabla,
         onCheckedChange = { onChange(state.copy(leftHandedTabla = it)) },
     )
-    if (state.leftHandedTabla) {
-        Text(
-            text = "Dayan moves to the left hand keys A S D F. Bayan moves to J K L semicolon.",
-            style = MaterialTheme.typography.bodyMedium,
-            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
-        )
+    val layoutSummary = if (state.leftHandedTabla) {
+        "Left-handed layout active. Left hand plays dayan (D Tin, F Na, S Tun, R Te, E Re, W TiTa). Right hand plays bayan (J Ge, K Ke). Combined: G Dhin, H Dha."
+    } else {
+        "Right-handed layout active. Left hand plays bayan (D Ke, F Ge). Right hand plays dayan (J Na, K Tin, L Tun, U Te, I Re, O TiTa). Combined: G Dha, H Dhin."
     }
+    NoticeCard(
+        text = layoutSummary,
+        modifier = Modifier
+            .padding(horizontal = 16.dp, vertical = 6.dp)
+            .semantics(mergeDescendants = true) { contentDescription = layoutSummary },
+    )
     NoteStepper(
         label = "Tuning, Dayan Pitch",
         description = "Pitch of the dayan drum",
         value = state.tablaTuning,
         onValueChange = { onChange(state.copy(tablaTuning = it)) },
     )
-    val layoutSummary = if (state.leftHandedTabla) {
-        "Pad layout, left-handed. Left hand: Na, Tin, Tun, Ti. Right hand: Ka, Ke, Ge, Ghe."
-    } else {
-        "Pad layout, right-handed. Left hand: Ka, Ke, Ge, Ghe. Right hand: Na, Tin, Tun, Ti."
-    }
-    Surface(
-        color = MaterialTheme.colorScheme.surfaceVariant,
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(horizontal = 16.dp, vertical = 8.dp)
-            .semantics(mergeDescendants = true) { contentDescription = layoutSummary },
-    ) {
-        Column(Modifier.padding(16.dp)) {
-            Text(
-                text = "Pad Layout Preview",
-                style = MaterialTheme.typography.bodyLarge,
-                fontWeight = FontWeight.SemiBold,
-            )
-            Spacer(Modifier.height(4.dp))
-            Text(text = layoutSummary, style = MaterialTheme.typography.bodyMedium)
-        }
-    }
     ReverbSelector(state, onChange)
 }
 

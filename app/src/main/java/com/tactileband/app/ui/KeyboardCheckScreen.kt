@@ -1,5 +1,6 @@
 package com.tactileband.app.ui
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -35,15 +36,14 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 
 /**
- * Keyboard Check. Physical key events are captured by the parent, which feeds
- * [KeyboardCheckUiState] back in. On-screen caps are readable status elements,
- * not buttons, because pressing them is not the test.
+ * Keyboard Check: safe test screen where pressing any external key shows and
+ * optionally speaks what it does. No navigation drawer button here (Home
+ * screen only). Zero emoji glyphs.
  */
 @Composable
 fun KeyboardCheckScreen(
     state: KeyboardCheckUiState,
     onBack: () -> Unit,
-    onMenuClick: () -> Unit,
     onClear: () -> Unit,
     onDone: () -> Unit,
     modifier: Modifier = Modifier,
@@ -52,35 +52,42 @@ fun KeyboardCheckScreen(
     val testedCount = HOME_ROW_KEYS.count { it in state.testedKeys }
     val disconnected = state.keyboardStatus == KeyboardStatus.TOUCH_MODE
 
-    Column(modifier = modifier.fillMaxSize()) {
-        TactileTopBar(title = "Keyboard Check", onBack = onBack, onMenuClick = onMenuClick)
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+    ) {
+        TactileTopBar(title = "Keyboard Check", onBack = onBack, backContentDescription = "Back to Home")
         KeyboardStatusLine(status = state.keyboardStatus)
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = 16.dp, vertical = 8.dp),
+                .padding(horizontal = 16.dp, vertical = 14.dp),
         ) {
             if (disconnected && testedCount == 0) {
                 Surface(
-                    color = MaterialTheme.colorScheme.surfaceVariant,
+                    shape = RoundedCornerShape(16.dp),
+                    color = MaterialTheme.colorScheme.surface,
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                     modifier = Modifier.fillMaxWidth(),
                 ) {
                     Column(Modifier.padding(16.dp)) {
                         Text(
-                            text = "No keyboard connected",
+                            text = "No external keyboard detected",
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
                             modifier = Modifier.semantics { heading() },
                         )
                         Spacer(Modifier.height(8.dp))
                         BodyText(
-                            "Connect a Bluetooth or USB keyboard, then press a key. " +
-                                "You can also play by touch without a keyboard.",
+                            "Connect a Bluetooth or USB-OTG keyboard, then press any key. " +
+                                "You can also play everything using touch controls.",
                         )
                         Spacer(Modifier.height(12.dp))
                         Button(
                             onClick = onContinueInTouchMode,
+                            shape = RoundedCornerShape(12.dp),
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .heightIn(min = PrimaryActionHeight),
@@ -90,21 +97,16 @@ fun KeyboardCheckScreen(
                 Spacer(Modifier.height(16.dp))
             } else {
                 BodyText(
-                    "Press A S D F and J K L semicolon on your keyboard. " +
-                        "Each key lights up here when it works.",
+                    "Press A S D F and J K L semicolon on your external keyboard. " +
+                        "Each key updates below when it is detected.",
                 )
                 if (disconnected) {
-                    Text(
-                        text = "Keyboard disconnected. Tested results are kept.",
-                        style = MaterialTheme.typography.bodyLarge,
-                        fontWeight = FontWeight.SemiBold,
-                        modifier = Modifier.padding(vertical = 8.dp),
-                    )
+                    Spacer(Modifier.height(6.dp))
+                    NoticeCard("Keyboard disconnected. Your tested results are kept.")
                 }
-                Spacer(Modifier.height(8.dp))
+                Spacer(Modifier.height(10.dp))
             }
 
-            // Eight key caps in home-row order, two rows of four.
             HOME_ROW_KEYS.chunked(4).forEach { rowKeys ->
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -123,38 +125,42 @@ fun KeyboardCheckScreen(
             }
 
             val lastKey = state.lastKeyPressed
-            Text(
-                text = "Last key pressed: ${lastKey ?: "None"}",
-                style = MaterialTheme.typography.bodyLarge,
+            Surface(
+                shape = RoundedCornerShape(14.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = MinTouchTarget)
-                    .padding(vertical = 8.dp)
-                    .semantics {
-                        contentDescription = if (lastKey == null) {
-                            "Last key pressed, none yet"
-                        } else {
-                            "Last key pressed, $lastKey"
-                        }
-                    },
-            )
-            Text(
-                text = "Tested $testedCount of 8 keys",
-                style = MaterialTheme.typography.bodyLarge,
-                fontWeight = FontWeight.SemiBold,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .heightIn(min = MinTouchTarget)
-                    .padding(vertical = 4.dp),
-            )
+                    .padding(vertical = 8.dp),
+            ) {
+                Column(Modifier.padding(14.dp)) {
+                    Text(
+                        text = "Last key pressed: ${lastKey ?: "None"}",
+                        style = MaterialTheme.typography.bodyLarge,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .semantics {
+                                contentDescription = if (lastKey == null) {
+                                    "Last key pressed, none yet"
+                                } else {
+                                    "Last key pressed, $lastKey"
+                                }
+                            },
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        text = "Tested $testedCount of 8 home-row keys",
+                        style = MaterialTheme.typography.bodyMedium,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                }
+            }
             if (testedCount == 8) {
-                Text(
-                    text = "All home-row keys are working. You are ready to play.",
-                    style = MaterialTheme.typography.bodyLarge,
-                    fontWeight = FontWeight.Bold,
+                NoticeCard(
+                    text = "All 8 home-row keys are working. You are ready to play.",
                     modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(vertical = 8.dp)
+                        .padding(vertical = 6.dp)
                         .semantics { liveRegion = LiveRegionMode.Polite },
                 )
             }
@@ -166,23 +172,25 @@ fun KeyboardCheckScreen(
             ) {
                 OutlinedButton(
                     onClick = onClear,
+                    shape = RoundedCornerShape(12.dp),
                     modifier = Modifier
                         .weight(1f)
-                        .heightIn(min = MinTouchTarget)
+                        .heightIn(min = PrimaryActionHeight)
                         .semantics { contentDescription = "Clear, reset tested keys" },
                 ) { Text("Clear") }
                 Button(
                     onClick = onDone,
+                    shape = RoundedCornerShape(12.dp),
                     modifier = Modifier
                         .weight(1f)
                         .heightIn(min = PrimaryActionHeight)
-                        .semantics { contentDescription = "Done, return to previous screen" },
+                        .semantics { contentDescription = "Done, return to Home" },
                 ) { Text("Done") }
             }
             Spacer(Modifier.height(16.dp))
             BodyText(
-                "Backspace stops sound. Backspace twice exits Play Mode. " +
-                    "Full shortcuts are in Key Guide (ASDF - JKL;).",
+                "Backspace stops all sound. Backspace twice exits Play Mode. " +
+                    "Full shortcuts are listed in Key Guide.",
             )
         }
     }
@@ -195,7 +203,7 @@ private fun KeyCap(
     pressedNow: Boolean,
     modifier: Modifier = Modifier,
 ) {
-    val shape = RoundedCornerShape(8.dp)
+    val shape = RoundedCornerShape(12.dp)
     val spokenKey = if (key == ";") "semicolon" else key
     val description = when {
         pressedNow -> "Key $spokenKey, pressed now"
@@ -204,18 +212,22 @@ private fun KeyCap(
     }
     Box(
         modifier = modifier
-            .sizeIn(minWidth = MinTouchTarget, minHeight = 72.dp)
+            .sizeIn(minWidth = MinTouchTarget, minHeight = 76.dp)
             .clip(shape)
             .background(
                 when {
                     pressedNow -> MaterialTheme.colorScheme.primary
                     tested -> MaterialTheme.colorScheme.primaryContainer
-                    else -> MaterialTheme.colorScheme.surfaceVariant
+                    else -> MaterialTheme.colorScheme.surface
                 },
             )
             .border(
-                width = if (pressedNow || tested) 3.dp else 1.dp,
-                color = MaterialTheme.colorScheme.outline,
+                width = if (pressedNow || tested) 2.dp else 1.dp,
+                color = when {
+                    pressedNow -> MaterialTheme.colorScheme.primary
+                    tested -> MaterialTheme.colorScheme.primary
+                    else -> MaterialTheme.colorScheme.outlineVariant
+                },
                 shape = shape,
             )
             .semantics(mergeDescendants = true) { contentDescription = description }
@@ -227,24 +239,24 @@ private fun KeyCap(
                 text = key,
                 style = MaterialTheme.typography.headlineMedium,
                 fontWeight = FontWeight.Bold,
-                color = if (pressedNow) {
-                    MaterialTheme.colorScheme.onPrimary
-                } else {
-                    MaterialTheme.colorScheme.onSurface
+                color = when {
+                    pressedNow -> MaterialTheme.colorScheme.onPrimary
+                    tested -> MaterialTheme.colorScheme.onPrimaryContainer
+                    else -> MaterialTheme.colorScheme.onSurface
                 },
                 textAlign = TextAlign.Center,
             )
             Text(
                 text = when {
                     pressedNow -> "Pressed"
-                    tested -> "✓ Working"
-                    else -> "Not tested"
+                    tested -> "Working"
+                    else -> "Untested"
                 },
                 style = MaterialTheme.typography.bodyMedium,
-                color = if (pressedNow) {
-                    MaterialTheme.colorScheme.onPrimary
-                } else {
-                    MaterialTheme.colorScheme.onSurfaceVariant
+                color = when {
+                    pressedNow -> MaterialTheme.colorScheme.onPrimary
+                    tested -> MaterialTheme.colorScheme.onPrimaryContainer
+                    else -> MaterialTheme.colorScheme.onSurfaceVariant
                 },
                 textAlign = TextAlign.Center,
             )

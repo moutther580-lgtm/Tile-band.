@@ -30,6 +30,8 @@ data class SampleRequest(
     val gain: Float = 1.0f,
     /** Higher wins when voices must be stolen. Held/latched notes use high priority. */
     val priority: Int = 1,
+    /** Short anti-click fade-in ramp in milliseconds (0 = instant attack). */
+    val fadeInMs: Long = 0L,
 )
 
 enum class StrumStyle(val spacingMs: Long) {
@@ -92,6 +94,9 @@ interface AudioEngine {
 
     /** Duck instrument audio while an Alt info answer speaks; restore with false. */
     fun setSpeechDucked(ducked: Boolean)
+
+    /** Unload samples from other instrument folders to keep RAM low on budget phones. */
+    fun unloadOtherBanks(keepFolder: String) {}
 
     /** Free all native/pool resources. Engine must be re-created (or re-loaded) before reuse. */
     fun release()

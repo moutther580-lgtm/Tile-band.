@@ -71,6 +71,8 @@ class KeyEventRouter(
         /** Root/octave hit the C3..C5 clamp: double-tick earcon/haptic, no speech. */
         fun onLimitReached() {}
         fun onUnmappedKey(keyCode: Int) {}
+        /** Called on each musical note/stroke/strum start for optional subtle haptics. */
+        fun onNotePlayed() {}
     }
 
     var listener: Listener? = null
@@ -86,12 +88,16 @@ class KeyEventRouter(
     private var latchMode = false
     private var tablaTempoBpm = 100
     private var tablaTala = "Keherwa"
+    private var harmoniumCoupler = false
+    private var releaseTailMultiplier = 1.0f
+    private var altShortcutsEnabled = true
 
     private var expressionHeld = false
     private var switchArmedUntilMs = 0L
     private var panicWindowUntilMs = 0L
     private var lastAltAnswer: String? = null
     private var armedChord: PlayableKey? = null
+    private val roundRobinCounters = HashMap<String, Int>()
 
     private class HeldVoice(
         val keyCode: Int,
@@ -136,6 +142,9 @@ class KeyEventRouter(
         masterVolume: Float = 0.8f,
         tablaTempoBpm: Int = 100,
         tablaTala: String = "Keherwa",
+        harmoniumCoupler: Boolean = false,
+        releaseTailMultiplier: Float = 1.0f,
+        altShortcutsEnabled: Boolean = true,
     ) {
         silenceAll()
         instrument = definition
@@ -144,10 +153,14 @@ class KeyEventRouter(
         this.latchMode = latchMode
         this.tablaTempoBpm = tablaTempoBpm
         this.tablaTala = tablaTala
+        this.harmoniumCoupler = harmoniumCoupler
+        this.releaseTailMultiplier = releaseTailMultiplier.coerceIn(0.4f, 3.0f)
+        this.altShortcutsEnabled = altShortcutsEnabled
         armedChord = defaultChord(definition)
         hasPlayedInput = false
         inPlayMode = true
         audio.masterVolume = masterVolume
+        audio.unloadOtherBanks(definition.folder)
         preload(definition)
         publish()
         speech.speakStartPlaying()
@@ -198,6 +211,18 @@ class KeyEventRouter(
         audio.masterVolume = volume
     }
 
+    fun setHarmoniumCoupler(enabled: Boolean) {
+        harmoniumCoupler = enabled
+    }
+
+    fun setReleaseTailMultiplier(multiplier: Float) {
+        releaseTailMultiplier = multiplier.coerceIn(0.4f, 3.0f)
+    }
+
+    fun setAltShortcutsEnabled(enabled: Boolean) {
+        altShortcutsEnabled = enabled
+    }
+
     fun shiftOctave(deltaOctaves: Int) {
         changeRoot(deltaOctaves * 12)
     }
@@ -215,6 +240,7 @@ class KeyEventRouter(
 
         val alt = event.isAltPressed &&
             keyCode != KeyEvent.KEYCODE_ALT_LEFT && keyCode != KeyEvent.KEYCODE_ALT_RIGHT
+        val accent = event.isShiftPressed
 
         return when (event.action) {
             KeyEvent.ACTION_DOWN -> {
@@ -222,7 +248,7 @@ class KeyEventRouter(
                     // Auto-repeat ignored completely: no retrigger, no state change.
                     wouldConsume(keyCode, alt)
                 } else {
-                    handleKeyDown(keyCode, alt)
+                    handleKeyDown(keyCode, alt, accent)
                 }
             }
             KeyEvent.ACTION_UP -> handleKeyUp(keyCode, alt)
@@ -262,11 +288,11 @@ class KeyEventRouter(
 
     // --- Key down -----------------------------------------------------------
 
-    private fun handleKeyDown(keyCode: Int, alt: Boolean): Boolean {
+    private fun handleKeyDown(keyCode: Int, alt: Boolean, accent: Boolean = false): Boolean {
         // Alt is the information modifier: answers only, never a note.
         if (alt) {
             if (switchArmed()) cancelSwitch()
-            if (keyCode in PhysicalKey.ALT_INFO_KEYS) speakAltAnswer(keyCode)
+            if (altShortcutsEnabled && keyCode in PhysicalKey.ALT_INFO_KEYS) speakAltAnswer(keyCode)
             // Other Alt combos do nothing: no sound, no focus move, no speech.
             return true
         }
@@ -331,7 +357,7 @@ class KeyEventRouter(
                 } else {
                     if (held.containsKey(keyCode)) return true // duplicate down
                     hasPlayedInput = true
-                    playKey(playable)
+                    playKey(playable, accent)
                     publish()
                     true
                 }
@@ -371,43 +397,76 @@ class KeyEventRouter(
 
     // --- Playing --------------------------------------------------------------
 
-    private fun playKey(playable: PlayableKey) {
+    private fun playKey(playable: PlayableKey, accent: Boolean = false) {
         when {
-            playable.isMelodic -> playMelodic(playable)
-            playable.isBol -> playBol(playable)
+            playable.isMelodic -> playMelodic(playable, accent)
+            playable.isBol -> playBol(playable, accent)
             playable.isChordArm -> armChord(playable)
-            playable.isStrum -> playStrum(playable)
+            playable.isStrum -> playStrum(playable, accent)
         }
     }
 
-    private fun playMelodic(playable: PlayableKey) {
+    private fun playMelodic(playable: PlayableKey, accent: Boolean) {
         if (latchMode && instrument.latchable && latched.containsKey(playable.keyCode)) {
             val voice = latched.remove(playable.keyCode)!!
             voice.handles.forEach { audio.stop(it, fadeMs = releaseFadeMs()) }
             held[playable.keyCode] = HeldVoice(playable.keyCode, playable.id, emptyList())
             return
         }
-        val resolved = SampleResolver.melodicNote(instrument, rootMidi, playable.semitoneOffset!!)
-        val handle = audio.play(
+        val offset = playable.semitoneOffset!!
+        val fadeIn = if (instrument.category == InstrumentCategory.MELODIC_SUSTAINED) 4L else 0L
+        val velocityGain = if (accent) 1.0f else 0.86f
+        val resolved = SampleResolver.melodicNote(instrument, rootMidi, offset)
+        val handles = ArrayList<VoiceHandle>(2)
+        val primaryHandle = audio.play(
             SampleRequest(
                 instrumentFolder = resolved.folder,
                 fileName = resolved.fileName,
                 rate = resolved.rate,
                 loop = resolved.loop,
-                gain = 0.9f,
+                gain = velocityGain,
                 priority = 2,
+                fadeInMs = fadeIn,
             )
         )
-        val voice = HeldVoice(playable.keyCode, playable.id, listOf(handle))
+        handles.add(primaryHandle)
+        // Harmonium Coupler: adds a subtle upper-octave reed layer for rich full tone.
+        if (harmoniumCoupler && instrument.category == InstrumentCategory.MELODIC_SUSTAINED) {
+            val upper = SampleResolver.melodicNote(instrument, rootMidi, offset + 12)
+            val couplerHandle = audio.play(
+                SampleRequest(
+                    instrumentFolder = upper.folder,
+                    fileName = upper.fileName,
+                    rate = upper.rate,
+                    loop = upper.loop,
+                    gain = velocityGain * 0.36f,
+                    priority = 1,
+                    fadeInMs = fadeIn,
+                )
+            )
+            if (couplerHandle != VoiceHandle.NONE) handles.add(couplerHandle)
+        }
+        val voice = HeldVoice(playable.keyCode, playable.id, handles)
         held[playable.keyCode] = voice
         if (latchMode && instrument.latchable) latched[playable.keyCode] = voice
+        listener?.onNotePlayed()
     }
 
-    private fun playBol(playable: PlayableKey) {
-        // One-shot stroke; genuine re-presses retrigger as a new voice.
-        val resolved = SampleResolver.bol(instrument, playable, bent = expressionHeld)
+    private fun playBol(playable: PlayableKey, accent: Boolean) {
+        // Real round-robin across alternate takes of the same bol so repeats feel human.
+        val takeIndex = roundRobinCounters[playable.id] ?: 0
+        roundRobinCounters[playable.id] = takeIndex + 1
+        val resolved = SampleResolver.bol(
+            instrument, playable, bent = expressionHeld, roundRobinIndex = takeIndex,
+        )
+        val velocityGain = if (accent) 1.0f else 0.86f
         val handle = audio.play(
-            SampleRequest(resolved.folder, resolved.fileName, rate = resolved.rate, gain = 1.0f)
+            SampleRequest(
+                resolved.folder,
+                resolved.fileName,
+                rate = resolved.rate,
+                gain = velocityGain,
+            )
         )
         val voice = HeldVoice(playable.keyCode, playable.id, listOf(handle), bendable = playable.bendable)
         held[playable.keyCode] = voice
@@ -415,6 +474,7 @@ class KeyEventRouter(
             bendVoices.add(voice)
             if (bendVoices.size > 32) bendVoices.removeAt(0)
         }
+        listener?.onNotePlayed()
     }
 
     private fun armChord(playable: PlayableKey) {
@@ -422,9 +482,10 @@ class KeyEventRouter(
         held[playable.keyCode] = HeldVoice(playable.keyCode, playable.id, emptyList())
         // Chord change damps previous ringing unless Space let-ring is held.
         if (!expressionHeld) dampGuitarRinging()
+        listener?.onNotePlayed()
     }
 
-    private fun playStrum(playable: PlayableKey) {
+    private fun playStrum(playable: PlayableKey, accent: Boolean) {
         if (latchMode && instrument.latchable && latched.containsKey(playable.keyCode)) {
             val voice = latched.remove(playable.keyCode)!!
             voice.handles.forEach { audio.stop(it, fadeMs = 120L) }
@@ -444,8 +505,9 @@ class KeyEventRouter(
             else -> StrumStyle.DOWNSTROKE
         }
         val ordered = if (style == StrumStyle.UPSTROKE) strings.reversed() else strings
+        val stringGain = if (accent) 0.62f else 0.50f
         val requests = ordered.map { s ->
-            SampleRequest(s.folder, s.fileName, rate = s.rate, gain = 0.55f, priority = 1)
+            SampleRequest(s.folder, s.fileName, rate = s.rate, gain = stringGain, priority = 1)
         }
         val handles = audio.strum(requests, style)
         val voice = HeldVoice(playable.keyCode, playable.id, handles)
@@ -453,6 +515,7 @@ class KeyEventRouter(
         held[playable.keyCode] = voice
         guitarRinging.add(voice)
         if (latchMode && instrument.latchable) latched[playable.keyCode] = voice
+        listener?.onNotePlayed()
     }
 
     private fun releaseVoice(voice: HeldVoice, fromDisconnect: Boolean = false) {
@@ -470,10 +533,13 @@ class KeyEventRouter(
         }
     }
 
-    private fun releaseFadeMs(): Long = when (instrument.category) {
-        InstrumentCategory.MELODIC_SUSTAINED -> 120L // reed closing
-        InstrumentCategory.MELODIC_PERCUSSIVE -> 250L // piano damping, not a chop
-        else -> 80L
+    private fun releaseFadeMs(): Long {
+        val base = when (instrument.category) {
+            InstrumentCategory.MELODIC_SUSTAINED -> 130L // reed closing
+            InstrumentCategory.MELODIC_PERCUSSIVE -> 260L // piano damping, not a chop
+            else -> 80L
+        }
+        return (base * releaseTailMultiplier).toLong().coerceIn(40L, 1200L)
     }
 
     private fun dampGuitarRinging() {
@@ -551,6 +617,7 @@ class KeyEventRouter(
         instrument = next
         armedChord = defaultChord(next)
         hasPlayedInput = true
+        audio.unloadOtherBanks(next.folder)
         preload(next)
         publish()
         speech.speakInstrumentName(next.name) // brief name, allowed transition speech

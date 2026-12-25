@@ -59,20 +59,53 @@ object PhysicalKey {
         else -> null
     }
 
+    private val BUILT_IN_DEVICE_HINTS = listOf(
+        "virtual", "gpio", "pmic", "power", "volume", "headset", "jack",
+        "button", "touch", "fingerprint", "hall", "sensor", "avrcp",
+        "uinput", "remote", "hbtp", "fpc", "goodix", "synaptics",
+    )
+
     /**
-     * Only hardware keyboard events are musical input; the software
-     * keyboard never plays notes. A virtual device id or a touchscreen
-     * source is rejected; unknown-source hardware (some Bluetooth
-     * keyboards) is accepted by device id.
+     * True only when [device] is a real external physical QWERTY/alphabetic
+     * keyboard (Bluetooth or USB-OTG). Built-in phone buttons (volume, power,
+     * back, fingerprint, headset media keys, and virtual keyboards) return false.
+     */
+    fun isExternalAlphabeticKeyboard(device: InputDevice?): Boolean {
+        if (device == null) return false
+        if (device.id == KeyCharacterMap.VIRTUAL_KEYBOARD || device.isVirtual) return false
+        val sources = device.sources
+        val hasKeyboardSource = (sources and InputDevice.SOURCE_KEYBOARD) == InputDevice.SOURCE_KEYBOARD
+        if (!hasKeyboardSource) return false
+        if ((sources and InputDevice.SOURCE_TOUCHSCREEN) == InputDevice.SOURCE_TOUCHSCREEN) return false
+        if (device.keyboardType != InputDevice.KEYBOARD_TYPE_ALPHABETIC) return false
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.Q) {
+            return device.isExternal
+        }
+        val nameLower = device.name.orEmpty().lowercase()
+        return BUILT_IN_DEVICE_HINTS.none { nameLower.contains(it) }
+    }
+
+    /** Checks all currently attached input devices via Android InputManager. */
+    fun hasExternalKeyboard(inputManager: android.hardware.input.InputManager): Boolean {
+        return inputManager.inputDeviceIds.any { id ->
+            isExternalAlphabeticKeyboard(inputManager.getInputDevice(id))
+        }
+    }
+
+    /**
+     * Only events from an external physical alphabetic keyboard count as
+     * musical keyboard input. Virtual keyboards, touchscreens, volume/power
+     * buttons, and headset buttons return false.
      */
     fun isHardwareKeyboard(event: KeyEvent): Boolean {
         if (event.deviceId == KeyCharacterMap.VIRTUAL_KEYBOARD) return false
+        if (event.keyCode in FORBIDDEN_KEYS) return false
         val source = event.source
-        if (source and InputDevice.SOURCE_TOUCHSCREEN == InputDevice.SOURCE_TOUCHSCREEN) {
+        if ((source and InputDevice.SOURCE_TOUCHSCREEN) == InputDevice.SOURCE_TOUCHSCREEN) {
             return false
         }
-        return source and InputDevice.SOURCE_KEYBOARD == InputDevice.SOURCE_KEYBOARD ||
-            event.deviceId >= 0
+        val device = event.device ?: return false
+        return isExternalAlphabeticKeyboard(device)
     }
 
     /** Plain-English physical key name for Keyboard Check and the Key Guide. */

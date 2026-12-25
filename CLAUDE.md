@@ -249,9 +249,13 @@ Exact order, top to bottom:
 2. **Status line directly below the top bar:** Plain-English live status,
    for example keyboard connected or not detected, current instrument, root
    note, and octave. Truthful only (Hard Constraint 9).
-3. **Numbered instrument list:** 1 Harmonium, 2 Tabla, 3 Piano, 4 Guitar,
-   in that order, each a large labelled row/button. Numbers are visible and
-   spoken, matching the Enter + 1–4 keyboard switching.
+3. **Instrument list (locked order):** Harmonium, Tabla, Piano, Guitar,
+   in that order, each a large labelled card/button with a clean native
+   instrument icon (no visible 1–4 number boxes or numeric title prefixes).
+   *Founder decision (2026-12-25):* visible 1–4 boxes removed for a clean
+   native look; permanent instrument numbering and `Enter + 1–4` switching
+   remain intact and are stated in accessibility descriptions and the
+   on-screen hint.
 
 - Selecting an instrument goes to Setup for that instrument (Section 6.6),
   never straight into sound without the Start Playing flow.
@@ -511,8 +515,9 @@ Home row, left to right:
 - **Top row altered notes:** W = komal Re, E = komal Ga, T = tivra Ma,
   U = komal Dha, I = komal Ni. These sit physically between/above their
   neighbouring home-row notes, like black keys.
-- **Bottom row lower octave:** Z X C V play lower Sa Re Ga Ma, and
-  N M , . play lower Pa Dha Ni Upper Sa, physically below the home row.
+- **Bottom row lower octave:** Z X C V play lower Sa Re Ga Ma, N and B are
+  an unmapped gap mirroring G and H, and M , . / play lower Pa Dha Ni and Sa,
+  physically below the home row.
 - Root note (Sa) and octave follow Section 8.3 arrows and Settings. All
   notes transpose together; the sargam relationships never change.
 - **Space expression:** Sustain/let-ring behaviour as defined in the
@@ -702,7 +707,8 @@ push and pull request via GitHub Actions.
   strings, no auto-TTS paths).
 - **UI/Compose tests:** screen order, drawer order with About & Credits
   last, Home top bar with hamburger top-right and status line below,
-  numbered instruments, Setup to Start Playing flow, Play Mode Exit and
+  instruments in locked order (clean icons, no visible 1–4 boxes),
+  Setup to Start Playing flow, Play Mode Exit and
   Stop presence, onboarding 3 screens with Skip/Back/Next.
 - **Accessibility checks:** labels on all controls, focus order, touch
   target sizes, large-font layout, contrast in light/dark themes.
@@ -843,7 +849,7 @@ below is true:
 - [ ] Touch fallback parity: every affected playable action works by touch
       with correct labels; Exit and Stop always present in Play Mode.
 - [ ] Screen order intact: Splash, Onboarding (3), Home (top bar, hamburger
-      top-right, status line below, numbered instruments), Drawer (Home,
+      top-right, status line below, instruments in locked order), Drawer (Home,
       Settings, Keyboard Check, Key Guide, About & Credits last), Settings,
       Setup, Play Mode (Exit + Stop).
 - [ ] Free/offline intact: no ads, accounts, paywalls, backend, web wrapper,

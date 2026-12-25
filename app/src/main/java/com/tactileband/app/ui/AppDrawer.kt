@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.DrawerValue
@@ -29,9 +30,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
 /**
- * Drawer content: exactly Home, Settings, Keyboard Check,
- * Key Guide (ASDF - JKL;), About & Credits — in that order, About & Credits
- * last, nothing else. [currentDestination] is null when opened from Setup.
+ * Drawer content: Home, Settings, Keyboard Check, Key Guide (ASDF - JKL;),
+ * About & Credits — always in that exact order, About & Credits last.
  */
 @Composable
 fun AppDrawerContent(
@@ -44,27 +44,35 @@ fun AppDrawerContent(
         Column(
             modifier = Modifier
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = 12.dp, vertical = 8.dp),
+                .padding(horizontal = 16.dp, vertical = 16.dp),
         ) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Text(
-                    text = "TactileBand",
-                    style = MaterialTheme.typography.titleLarge,
-                    fontWeight = FontWeight.Bold,
-                    modifier = Modifier
-                        .weight(1f)
-                        .padding(horizontal = 8.dp)
-                        .semantics { heading() },
-                )
-                IconTextButton(
-                    symbol = "✕",
-                    contentDescription = "Close menu",
+                TactileBandLogo(size = 44.dp)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        text = "TactileBand",
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier.semantics { heading() },
+                    )
+                    Text(
+                        text = "Offline instrument studio",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                VectorIconButton(
+                    icon = TopBarIcon.CLOSE,
+                    contentDescription = "Close navigation drawer",
                     onClick = onClose,
                 )
             }
+            Spacer(Modifier.height(16.dp))
+            TactileDivider()
             Spacer(Modifier.height(12.dp))
             DrawerDestination.entries.forEach { destination ->
                 val isCurrent = destination == currentDestination
@@ -73,7 +81,7 @@ fun AppDrawerContent(
                         Text(
                             text = destination.label,
                             style = MaterialTheme.typography.bodyLarge,
-                            fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
+                            fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Medium,
                         )
                     },
                     selected = isCurrent,
@@ -94,13 +102,14 @@ fun AppDrawerContent(
 }
 
 /**
- * Modal drawer wrapper driven by a simple [isOpen] flag so the parent keeps
- * navigation state. Never wrap Play Mode in this: the drawer is unavailable
- * while playing.
+ * Modal drawer wrapper. Swipe gestures are enabled only on Home via
+ * [gesturesEnabled] so users never accidentally pull open the drawer from
+ * Setup, Settings, Keyboard Check, Key Guide, About, or Play Mode.
  */
 @Composable
 fun TactileBandModalDrawer(
     isOpen: Boolean,
+    gesturesEnabled: Boolean,
     currentDestination: DrawerDestination?,
     onDestinationSelected: (DrawerDestination) -> Unit,
     onClose: () -> Unit,
@@ -119,7 +128,7 @@ fun TactileBandModalDrawer(
     ModalNavigationDrawer(
         drawerState = drawerState,
         modifier = modifier,
-        gesturesEnabled = true,
+        gesturesEnabled = gesturesEnabled,
         drawerContent = {
             AppDrawerContent(
                 currentDestination = currentDestination,

@@ -99,20 +99,51 @@ val PianoDefinition = InstrumentDefinition(
 
 private fun bol(
     keyCode: Int, keyLabel: String, id: String, label: String,
-    spoken: String, file: String, bendable: Boolean = false,
-) = PlayableKey(keyCode, keyLabel, id, label, spoken, sampleFile = file, bendable = bendable)
+    spoken: String, file: String, alternates: List<String> = emptyList(),
+    bendable: Boolean = false,
+) = PlayableKey(
+    keyCode, keyLabel, id, label, spoken,
+    sampleFile = file,
+    alternateSampleFiles = alternates,
+    bendable = bendable,
+)
 
 /** Right-handed tabla. Ge on the F bump, Na on the J bump. A, S, ; unmapped. */
 private fun tablaKeysRightHanded(): List<PlayableKey> = listOf(
-    bol(KeyEvent.KEYCODE_F, "F", "ge", "Ge", "Ge, also called Ghe", "tabla_ghe.wav", bendable = true),
-    bol(KeyEvent.KEYCODE_D, "D", "ke", "Ke", "Ke, also called Kat", "tabla_ke.wav"),
-    bol(KeyEvent.KEYCODE_J, "J", "na", "Na", "Na, also called Ta", "tabla_na.wav"),
+    bol(
+        KeyEvent.KEYCODE_F, "F", "ge", "Ge", "Ge, also called Ghe", "tabla_ghe.wav",
+        alternates = listOf("tabla_ghe2.wav", "tabla_ghe4.wav", "tabla_ghe6.wav"),
+        bendable = true,
+    ),
+    bol(
+        KeyEvent.KEYCODE_D, "D", "ke", "Ke", "Ke, also called Kat", "tabla_ke.wav",
+        alternates = listOf("tabla_ke2.wav", "tabla_ke3.wav"),
+    ),
+    bol(
+        KeyEvent.KEYCODE_J, "J", "na", "Na", "Na, also called Ta", "tabla_na.wav",
+        alternates = listOf("tabla_na_open.wav", "tabla_na_sharp.wav"),
+    ),
     bol(KeyEvent.KEYCODE_K, "K", "tin", "Tin", "Tin", "tabla_tin_ajaysm.wav"),
-    bol(KeyEvent.KEYCODE_L, "L", "tun", "Tun", "Tun", "tabla_tun.wav"),
-    bol(KeyEvent.KEYCODE_G, "G", "dha", "Dha", "Dha", "tabla_dha.wav"),
-    bol(KeyEvent.KEYCODE_H, "H", "dhin", "Dhin", "Dhin", "tabla_dhin_ajaysm.wav"),
-    bol(KeyEvent.KEYCODE_U, "U", "te", "Te", "Te", "tabla_te.wav"),
-    bol(KeyEvent.KEYCODE_I, "I", "re", "Re", "Re", "tabla_re.wav"),
+    bol(
+        KeyEvent.KEYCODE_L, "L", "tun", "Tun", "Tun", "tabla_tun.wav",
+        alternates = listOf("tabla_tun2.wav", "tabla_tun_ajaysm.wav"),
+    ),
+    bol(
+        KeyEvent.KEYCODE_G, "G", "dha", "Dha", "Dha", "tabla_dha.wav",
+        alternates = listOf("tabla_dha_ajaysm.wav"),
+    ),
+    bol(
+        KeyEvent.KEYCODE_H, "H", "dhin", "Dhin", "Dhin", "tabla_dhin_ajaysm.wav",
+        alternates = listOf("tabla_dhin.wav"),
+    ),
+    bol(
+        KeyEvent.KEYCODE_U, "U", "te", "Te", "Te", "tabla_te.wav",
+        alternates = listOf("tabla_te2.wav", "tabla_te_m.wav", "tabla_te_ne.wav"),
+    ),
+    bol(
+        KeyEvent.KEYCODE_I, "I", "re", "Re", "Re", "tabla_re.wav",
+        alternates = listOf("tabla_re_ajaysm.wav"),
+    ),
     bol(KeyEvent.KEYCODE_O, "O", "tita", "TiTa", "TiTa", "tabla_tit_ajaysm.wav"),
 )
 
@@ -154,7 +185,7 @@ val TablaDefinition = InstrumentDefinition(
         "U Te, I Re, O TiTa. Space bends the bayan. Backspace twice exits",
     tempoAnswer = "Tabla tempo is set in Setup", // live answer built by Alt info
     latchable = false,
-    sampleFiles = tablaKeysRightHanded().mapNotNull { it.sampleFile }.distinct(),
+    sampleFiles = tablaKeysRightHanded().flatMap { it.allBolSamples }.distinct(),
     maxVoices = 16,
 )
 

@@ -48,6 +48,7 @@ class SoundPoolAudioEngine(context: Context) : AudioEngine {
         var pending: Runnable? = null,  // scheduled strum start
         var autoStop: Runnable? = null, // muted-strum damping
         var fade: Runnable? = null,
+        var fadeIn: Runnable? = null,   // anti-click fade-in ramp
     )
 
     // sampleKey "folder/file" -> SoundPool soundId (0 = failed to load)
@@ -200,6 +201,7 @@ class SoundPoolAudioEngine(context: Context) : AudioEngine {
         for (voice in snapshot) {
             cancelScheduled(voice)
             voice.fade?.let { handler.removeCallbacks(it) }
+            voice.fadeIn?.let { handler.removeCallbacks(it) }
             if (voice.streamId != 0) soundPool.stop(voice.streamId)
         }
     }
@@ -238,15 +240,61 @@ class SoundPoolAudioEngine(context: Context) : AudioEngine {
             if (id == 0 || pendingLoads.containsKey(id)) 0 else id
         }
         if (soundId == 0) return false
-        val volume = effectiveVolume(request.gain)
+        val targetVolume = effectiveVolume(request.gain)
+        val initialVolume = if (request.fadeInMs > 0L) targetVolume * 0.08f else targetVolume
         val streamId = soundPool.play(
-            soundId, volume, volume, request.priority,
+            soundId, initialVolume, initialVolume, request.priority,
             if (request.loop) -1 else 0,
             request.rate.coerceIn(0.5f, 2.0f),
         )
         if (streamId == 0) return false
         synchronized(this) { voice.streamId = streamId }
+        if (request.fadeInMs > 0L) {
+            val steps = 3
+            val stepMs = (request.fadeInMs / steps).coerceAtLeast(1L)
+            var step = 0
+            val rampIn = object : Runnable {
+                override fun run() {
+                    if (released) return
+                    step++
+                    val active = synchronized(this@SoundPoolAudioEngine) {
+                        voices[voice.handle.id]?.streamId == streamId && voice.fade == null
+                    }
+                    if (!active) return
+                    if (step >= steps) {
+                        val v = effectiveVolume(voice.gain)
+                        soundPool.setVolume(streamId, v, v)
+                        synchronized(this@SoundPoolAudioEngine) { voice.fadeIn = null }
+                    } else {
+                        val fraction = step.toFloat() / steps
+                        val v = effectiveVolume(voice.gain) * (0.08f + 0.92f * fraction)
+                        soundPool.setVolume(streamId, v, v)
+                        handler.postDelayed(this, stepMs)
+                    }
+                }
+            }
+            synchronized(this) { voice.fadeIn = rampIn }
+            handler.postDelayed(rampIn, stepMs)
+        }
         return true
+    }
+
+    override fun unloadOtherBanks(keepFolder: String) {
+        if (released) return
+        synchronized(this) {
+            val prefix = "$keepFolder/"
+            val toRemove = soundIds.keys.filter { !it.startsWith(prefix) }
+            for (key in toRemove) {
+                val id = soundIds.remove(key) ?: 0
+                if (id != 0) {
+                    pendingLoads.remove(id)
+                    try {
+                        soundPool.unload(id)
+                    } catch (_: Exception) {
+                    }
+                }
+            }
+        }
     }
 
     private fun effectiveVolume(gain: Float): Float {
@@ -268,9 +316,11 @@ class SoundPoolAudioEngine(context: Context) : AudioEngine {
     private fun cancelScheduled(voice: Voice) {
         voice.pending?.let { handler.removeCallbacks(it) }
         voice.autoStop?.let { handler.removeCallbacks(it) }
+        voice.fadeIn?.let { handler.removeCallbacks(it) }
         synchronized(this) {
             voice.pending = null
             voice.autoStop = null
+            voice.fadeIn = null
         }
     }
 

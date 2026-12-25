@@ -18,4 +18,5 @@ dependencies {
  implementation("androidx.datastore:datastore:1.1.1")
  implementation("androidx.datastore:datastore-preferences:1.1.1")
  implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+ testImplementation("junit:junit:4.13.2")
 }

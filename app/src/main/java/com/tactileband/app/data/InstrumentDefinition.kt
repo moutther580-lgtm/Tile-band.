@@ -48,6 +48,8 @@ data class PlayableKey(
     val semitoneOffset: Int? = null,
     /** Percussion: default sample file inside the instrument folder. */
     val sampleFile: String? = null,
+    /** Percussion: optional alternate takes of the same stroke for round-robin realism. */
+    val alternateSampleFiles: List<String> = emptyList(),
     /** Percussion: true for bayan strokes the Space bend affects (Ge). */
     val bendable: Boolean = false,
     /** Guitar chord arm: degree label, e.g. "I", "vi", "bVII", "vii°". */
@@ -62,6 +64,9 @@ data class PlayableKey(
     val isBol: Boolean get() = sampleFile != null
     val isChordArm: Boolean get() = chordDegree != null
     val isStrum: Boolean get() = strum != null
+    /** All distinct sample files for this bol (primary first, then alternates). */
+    val allBolSamples: List<String>
+        get() = listOfNotNull(sampleFile).plus(alternateSampleFiles).distinct()
 }
 
 data class InstrumentDefinition(
@@ -101,7 +106,7 @@ data class InstrumentDefinition(
     fun keyByCode(keyCode: Int, leftHanded: Boolean = false): PlayableKey? =
         keysFor(leftHanded).firstOrNull { it.keyCode == keyCode }
 
-    /** "1, Harmonium" — spoken label form used on Home and Alt+I. */
+    /** "1, Harmonium" — spoken label form used by Alt+I. */
     val numberedName: String get() = "$number, $name"
 }
 
@@ -136,13 +141,22 @@ object SampleResolver {
         )
     }
 
-    fun bol(definition: InstrumentDefinition, key: PlayableKey, bent: Boolean): ResolvedSample =
-        ResolvedSample(
+    fun bol(
+        definition: InstrumentDefinition,
+        key: PlayableKey,
+        bent: Boolean,
+        roundRobinIndex: Int = 0,
+    ): ResolvedSample {
+        val pool = key.allBolSamples
+        require(pool.isNotEmpty()) { "Bol key ${key.id} has no sample file" }
+        val chosen = pool[Math.floorMod(roundRobinIndex, pool.size)]
+        return ResolvedSample(
             folder = definition.folder,
-            fileName = requireNotNull(key.sampleFile) { "Bol key ${key.id} has no sample file" },
+            fileName = chosen,
             // Bayan bend: controlled playback-rate rise inside the engine.
             rate = if (bent && key.bendable) BEND_RATE else 1.0f,
         )
+    }
 
     /**
      * Guitar chord voicing as single-note samples, low to high, so every

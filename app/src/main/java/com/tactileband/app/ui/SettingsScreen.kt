@@ -1,5 +1,6 @@
 package com.tactileband.app.ui
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -25,16 +26,14 @@ import androidx.compose.ui.unit.dp
 private enum class ResetKind { INSTRUMENT_SETUPS, ALL_SETTINGS }
 
 /**
- * Settings: locked groups Audio, Accessibility, Keyboard, Play and
- * Instruments, General, in exact item order. Every change applies and saves
- * immediately via [onSettingsChange]; there is no Save button.
+ * Settings: Audio, Accessibility, Keyboard, Play and Instruments, General.
+ * No navigation drawer button here (Home screen only). Zero emoji glyphs.
  */
 @Composable
 fun SettingsScreen(
     state: SettingsUiState,
     onSettingsChange: (SettingsUiState) -> Unit,
     onBack: () -> Unit,
-    onMenuClick: () -> Unit,
     onShowOnboardingAgain: () -> Unit,
     onResetInstrumentSetups: () -> Unit,
     onResetAllSettings: () -> Unit,
@@ -43,8 +42,12 @@ fun SettingsScreen(
 ) {
     var pendingReset by remember { mutableStateOf<ResetKind?>(null) }
 
-    Column(modifier = modifier.fillMaxSize()) {
-        TactileTopBar(title = "Settings", onBack = onBack, onMenuClick = onMenuClick)
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background),
+    ) {
+        TactileTopBar(title = "Settings", onBack = onBack, backContentDescription = "Back to Home")
         KeyboardStatusLine(status = state.keyboardStatus)
         Column(
             modifier = Modifier
@@ -52,7 +55,6 @@ fun SettingsScreen(
                 .verticalScroll(rememberScrollState())
                 .padding(bottom = 24.dp),
         ) {
-            // Group 1 — Audio
             SectionHeading("Audio", Modifier.padding(horizontal = 16.dp))
             VolumeSliderRow(
                 label = "Master Volume",
@@ -60,12 +62,6 @@ fun SettingsScreen(
                 valuePercent = state.masterVolume,
                 onValueChange = { onSettingsChange(state.copy(masterVolume = it)) },
                 onValueChangeFinished = onMasterVolumePreview,
-            )
-            SwitchRow(
-                label = "Mute Welcome Chord",
-                description = "Silence the chord on the opening screen",
-                checked = state.muteWelcomeChord,
-                onCheckedChange = { onSettingsChange(state.copy(muteWelcomeChord = it)) },
             )
             SwitchRow(
                 label = "Low-Latency Mode",
@@ -85,15 +81,13 @@ fun SettingsScreen(
                 onCheckedChange = { onSettingsChange(state.copy(wiredHeadphonesWarning = it)) },
             )
             if (state.bluetoothAudioConnected && state.wiredHeadphonesWarning) {
-                Text(
-                    text = "⚠ Bluetooth audio connected. Delay is possible; wired headphones are recommended.",
-                    style = MaterialTheme.typography.bodyMedium,
+                NoticeCard(
+                    text = "Bluetooth audio connected. Sound delay is possible; wired headphones are recommended.",
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
                 )
             }
             TactileDivider(Modifier.padding(top = 8.dp))
 
-            // Group 2 — Accessibility
             SectionHeading("Accessibility", Modifier.padding(horizontal = 16.dp))
             SwitchRow(
                 "Large Text", "Make text larger throughout the app", state.largeText,
@@ -113,11 +107,6 @@ fun SettingsScreen(
                 { onSettingsChange(state.copy(vibrationFeedback = it)) },
             )
             SwitchRow(
-                "Focus Highlight", "Show a strong outline on the focused item",
-                state.focusHighlight,
-                { onSettingsChange(state.copy(focusHighlight = it)) },
-            )
-            SwitchRow(
                 "Keep Screen Awake in Play Mode",
                 "Prevent the screen turning off while playing",
                 state.keepScreenAwakeInPlayMode,
@@ -125,11 +114,10 @@ fun SettingsScreen(
             )
             TactileDivider(Modifier.padding(top = 8.dp))
 
-            // Group 3 — Keyboard
             SectionHeading("Keyboard", Modifier.padding(horizontal = 16.dp))
             SwitchRow(
                 label = "Alt Shortcuts",
-                description = "Alt shortcuts in Play Mode: Alt+I, Alt+S, Alt+O, Alt+T, Alt+L, Alt+R, Alt+H",
+                description = "Alt info keys in Play Mode: Alt+I, Alt+S, Alt+O, Alt+T, Alt+L, Alt+R, Alt+H",
                 checked = state.altShortcuts,
                 onCheckedChange = { onSettingsChange(state.copy(altShortcuts = it)) },
                 extraSpokenNote = if (!state.altShortcuts) {
@@ -139,16 +127,11 @@ fun SettingsScreen(
                 },
             )
             if (!state.altShortcuts) {
-                Text(
+                NoticeCard(
                     text = "Backspace stops all sound. Backspace twice exits Play Mode.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
                 )
             }
-            SwitchRow(
-                "Key Repeat", "Repeat notes while a key is held", state.keyRepeat,
-                { onSettingsChange(state.copy(keyRepeat = it)) },
-            )
             SwitchRow(
                 "Announce Pressed Keys in Keyboard Check",
                 "Speak each key during Keyboard Check only",
@@ -157,7 +140,6 @@ fun SettingsScreen(
             )
             TactileDivider(Modifier.padding(top = 8.dp))
 
-            // Group 4 — Play and Instruments
             SectionHeading("Play and Instruments", Modifier.padding(horizontal = 16.dp))
             SwitchRow(
                 "Left-Handed Tabla", "Swap tabla sides for left-handed playing",
@@ -183,11 +165,10 @@ fun SettingsScreen(
             )
             TactileDivider(Modifier.padding(top = 8.dp))
 
-            // Group 5 — General
             SectionHeading("General", Modifier.padding(horizontal = 16.dp))
             ActionRow(
-                label = "Show Onboarding Again",
-                description = "Replay the three welcome pages",
+                label = "Show Tutorial Again",
+                description = "Replay the three onboarding tutorial pages",
                 onClick = onShowOnboardingAgain,
             )
             ActionRow(
